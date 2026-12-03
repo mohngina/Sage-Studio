@@ -387,7 +387,7 @@ break
 default:s=null}s=A.U(s,t.N)
 return s},
 bbF(){var s=A.dx().b,r=s==null?null:s.canvasKitVariant
-s=A.beA(A.b4Q(B.RY,r==null?"auto":r))
+s=A.beA(A.b4Q(B.RX,r==null?"auto":r))
 return new A.V(s,new A.aL6(),A.W(s).i("V<1,q>"))},
 bdR(a,b){return b+a},
 a5b(){var s=0,r=A.p(t.m),q,p,o,n
@@ -1733,11 +1733,11 @@ aQy(a){var s=!1
 if($.b5().gcK()===B.b3||$.b5().gcK()===B.co)if(a!=null)s=a===".SF Pro Text"||a===".SF Pro Display"||a===".SF UI Text"||a===".SF UI Display"
 return s},
 aXX(){if(A.aZr())return B.tz
-if($.b5().gcK()===B.b3||$.b5().gcK()===B.co)return B.QU
+if($.b5().gcK()===B.b3||$.b5().gcK()===B.co)return B.QT
 throw A.f(A.as("Should only be called on Mac or iOS."))},
 bd3(){if(A.aZr())return B.tz
 if($.b5().gcK()===B.b3||$.b5().gcK()===B.co)return A.aXX()
-return B.QR},
+return B.QQ},
 aYU(a,b){var s,r,q,p,o=new A.cC("")
 A.aYx(a,o)
 if(!A.aQz(a)&&!A.aQy(a)){s=b==null
@@ -11957,8 +11957,8 @@ break
 case 4:s=l.a
 s===$&&A.a()
 s=A.bS(s,200)
-r=A.bS(A.a9L(l,B.tF,B.QX),24)
-q=A.bS(A.a9L(l,B.tF,B.Sh),32)
+r=A.bS(A.a9L(l,B.tF,B.QW),24)
+q=A.bS(A.a9L(l,B.tF,B.Sg),32)
 p=A.bS(l.a,10)
 o=A.bS(l.a,12)
 l.d===$&&A.a()
@@ -21191,7 +21191,7 @@ r.toString
 A.ed(r)
 q=a.h(0,"swipeEdge")
 q.toString
-return new A.pu(s,r,B.RP[A.ex(q)])},
+return new A.pu(s,r,B.RO[A.ex(q)])},
 GJ:function GJ(a,b){this.a=a
 this.b=b},
 pu:function pu(a,b,c){this.a=a
@@ -23610,7 +23610,7 @@ if(a.as!==q)return q?-1:1
 return 0},
 b4D(a,b){var s=A.W(b).i("V<1,et>")
 s=A.U(new A.V(b,new A.aaG(),s),s.i("ac.E"))
-return A.b3U(!0,s,a,B.Sx,!0,B.Ln,null)},
+return A.b3U(!0,s,a,B.Sw,!0,B.Ln,null)},
 aOs(a){var s
 try{a.ef()}catch(s){a.UR()}a.w=B.a8V
 try{a.bB(A.bev())}catch(s){}},
@@ -24291,7 +24291,7 @@ _.as=!0
 _.at=!1
 _.$ti=d},
 R9(a,b){var s
-if(a.j(0,b))return new A.Os(B.Sy)
+if(a.j(0,b))return new A.Os(B.Sx)
 s=A.b([],t.fJ)
 A.cf()
 a.oW(new A.afg(b,A.aD(t.u),s))
@@ -27810,7 +27810,7 @@ _.a=e
 _.b=f},
 adD:function adD(){},
 b4V(a){var s=new A.abp(a)
-return new A.mR(A.aT(a.h(0,"id")),A.by(a.h(0,"friendly_name")),B.b.un(B.TH,new A.abl(a),new A.abm()),B.b.un(B.RS,new A.abn(a),new A.abo()),s.$1("created_at"),s.$1("updated_at"))},
+return new A.mR(A.aT(a.h(0,"id")),A.by(a.h(0,"friendly_name")),B.b.un(B.TH,new A.abl(a),new A.abm()),B.b.un(B.RR,new A.abn(a),new A.abo()),s.$1("created_at"),s.$1("updated_at"))},
 li:function li(a,b){this.a=a
 this.b=b},
 kd:function kd(a,b){this.a=a
@@ -30592,7 +30592,7 @@ b7o(a){return A.aPi(a)},
 aPi(a){var s,r=A.aT(a.h(0,"id")),q=A.aT(a.h(0,"product_id")),p=B.e.dO(A.ed(a.h(0,"rating"))),o=A.mb(a.h(0,"title")),n=a.h(0,"body")
 n=J.ab(n==null?"":n)
 s=a.h(0,"reviewer_name")
-return new A.hC(r,q,p,o,n,J.ab(s==null?"":s),B.b.un(B.T3,new A.aly(a),new A.alz()),J.d(a.h(0,"verified_purchase"),!0),A.aQr(a.h(0,"created_at")))},
+return new A.hC(r,q,p,o,n,J.ab(s==null?"":s),B.b.un(B.T2,new A.aly(a),new A.alz()),J.d(a.h(0,"verified_purchase"),!0),A.aQr(a.h(0,"created_at")))},
 bd2(a){var s
 switch(a){case"paid":s=B.ep
 break
@@ -32064,7 +32064,7 @@ return b},
 Bm(a){var s=$.ch().ER(a)
 return s==null?$.aRg().h(0,a):s},
 mv(a){var s,r,q,p,o,n
-for(s=a.length,r=0;r<2;++r){q=B.S6[r]
+for(s=a.length,r=0;r<2;++r){q=B.S5[r]
 p="-"+q
 if(B.d.fB(a,p)){o=B.d.X(a,0,s-p.length)
 n=$.ch().ER(o)
@@ -33063,7 +33063,7 @@ zY(){var s=this.as
 s===$&&A.a()
 return s},
 zZ(a,b,c,d){var s,r,q,p
-if(a<0||b<0)return B.Su
+if(a<0||b<0)return B.St
 s=this.a
 s===$&&A.a()
 s=s.a
@@ -33082,7 +33082,7 @@ l.push(new A.eZ(n[0],n[1],n[2],n[3],B.n6[m]))}return l},
 dg(a){var s,r,q=this.a
 q===$&&A.a()
 s=q.a.getGlyphPositionAtCoordinate(a.a,a.b)
-r=B.RR[J.aF(s.affinity.value)]
+r=B.RQ[J.aF(s.affinity.value)]
 return new A.al(J.aF(s.pos),r)},
 QE(a){var s=this.a
 s===$&&A.a()
@@ -33866,7 +33866,7 @@ arN(a,b,c){var s,r,q,p,o,n,m,l=this.aiK(c.c)
 for(s=l.length,r=A.W(a).i("az<1>"),q=r.i("z.E"),p=0;p<s;++p){o=A.U(new A.az(a,new A.abA(l[p],b),r),q)
 if(o.length!==0)return B.b.gY(this.V2(o,b))}n=this.V2(a,b)
 if(n.length===1)return B.b.gY(n)
-for(p=0;p<7;++p){m=A.b5_(n,new A.abB(B.R6[p]))
+for(p=0;p<7;++p){m=A.b5_(n,new A.abB(B.R5[p]))
 if(m!=null)return m}return B.b.gY(n)},
 aiK(a){var s,r,q
 if(B.jT.an(a)){s=B.jT.h(0,a)
@@ -35339,7 +35339,7 @@ if(c.b){q=t.f
 b=q.a(q.a(B.cQ.hv(a4)).h(0,"data"))
 a=A.by(b.h(0,"message"))
 if(a!=null&&a.length!==0){a0=A.aOW(b,"assertiveness")
-c.a.a0s(a,B.QS[a0==null?0:a0])}}a1.fJ(a5,B.cQ.c9(!0))
+c.a.a0s(a,B.QR[a0==null?0:a0])}}a1.fJ(a5,B.cQ.c9(!0))
 return
 case"flutter/navigation":q=a1.gd6().b
 p=t.e8
@@ -36895,7 +36895,7 @@ j(a,b){if(b==null)return!1
 if(!(b instanceof A.rh))return!1
 return b.d===this.d&&b.b==this.b&&A.iw(b.c,this.c)},
 gv(a){var s=this,r=s.c
-return A.T(s.d,s.a,s.b,A.bM(r==null?B.St:r),B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a)},
+return A.T(s.d,s.a,s.b,A.bM(r==null?B.Ss:r),B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a)},
 $ijl:1}
 A.oR.prototype={
 acS(a,b,c,d){var s=this,r=A.b3t(a,s,"BackendImage",new A.aaT(),new A.aaU(),t.ay,t.u2)
@@ -39052,7 +39052,7 @@ if(r.f!==B.rC){r.f=B.rC
 r.Xc()}}return r.d.a.a80(a)},
 Xc(){var s,r
 for(s=this.w,r=0;r<s.length;++r)s[r].$1(this.f)},
-a8_(a){if(B.b.n(B.Sl,a))return this.f===B.jr
+a8_(a){if(B.b.n(B.Sk,a))return this.f===B.jr
 return!1}}
 A.abg.prototype={
 $0(){return new A.dA(Date.now(),0,!1)},
@@ -40764,7 +40764,7 @@ o=A.ex(s.h(0,"textAlignIndex"))
 n=A.ex(s.h(0,"textDirectionIndex"))
 m=A.hn(s.h(0,"fontWeightIndex"))
 l=m!=null?A.aZa(m):"normal"
-p=new A.asj(new A.aaB(A.afy(s,"fontSize"),l,A.by(s.h(0,"fontFamily")),B.QN[o],B.n6[n],A.afy(s,"letterSpacing"),A.afy(s,"wordSpacing"),A.afy(s,"lineHeight")))
+p=new A.asj(new A.aaB(A.afy(s,"fontSize"),l,A.by(s.h(0,"fontFamily")),B.QM[o],B.n6[n],A.afy(s,"letterSpacing"),A.afy(s,"wordSpacing"),A.afy(s,"lineHeight")))
 break
 case"TextInput.clearClient":p=B.IS
 break
@@ -46714,7 +46714,7 @@ if(s==null||s.length<a)s=this.c=new Uint8Array(a)
 return J.dL(B.L.gbv(s),s.byteOffset,a)}}
 A.avc.prototype={
 A(a,b){this.IQ(b,0,J.bG(b),!1)},
-aD(){this.IQ(B.Ss,0,0,!0)}}
+aD(){this.IQ(B.Sr,0,0,!0)}}
 A.auR.prototype={
 IQ(a,b,c,d){var s=this.b.NI(a,b,c,d)
 if(s!=null)this.a.A(0,A.hF(s,0,null))
@@ -49280,7 +49280,7 @@ return this.ax},
 a1L(){var s,r,q,p,o=this
 if(o.ax==null&&o.at!=null){if(o.as===8){s=o.at.Q1()
 r=A.QB(B.TI)
-q=A.QB(B.QP)
+q=A.QB(B.QO)
 s=A.Rb(s,0,null,0)
 p=A.aV0(null)
 q=new A.afc(s,p,r,q)
@@ -49923,7 +49923,7 @@ if(n!==0)m.f1(p-B.PK[o],n);--q
 o=A.aX9(q)
 m.tm(o,b)
 n=B.jF[o]
-if(n!==0)m.f1(q-B.QL[o],n)}}while(s<m.aB)}m.tm(256,a)
+if(n!==0)m.f1(q-B.QK[o],n)}}while(s<m.aB)}m.tm(256,a)
 m.a0=a[513]},
 a7J(){var s,r,q,p
 for(s=this.p2,r=0,q=0;r<7;){s===$&&A.a()
@@ -51185,7 +51185,7 @@ h=r[4]
 g=r[5]
 f=r[6]
 e=r[7]
-for(d=l,q=0;q<64;++q,e=f,f=g,g=h,h=b,i=j,j=k,k=d,d=a){c=(e+(((h>>>6|h<<26)^(h>>>11|h<<21)^(h>>>25|h<<7))>>>0)>>>0)+(((h&g^~h&f)>>>0)+(B.R8[q]+s[q]>>>0)>>>0)>>>0
+for(d=l,q=0;q<64;++q,e=f,f=g,g=h,h=b,i=j,j=k,k=d,d=a){c=(e+(((h>>>6|h<<26)^(h>>>11|h<<21)^(h>>>25|h<<7))>>>0)>>>0)+(((h&g^~h&f)>>>0)+(B.R7[q]+s[q]>>>0)>>>0)>>>0
 b=i+c>>>0
 a=c+((((d>>>2|d<<30)^(d>>>13|d<<19)^(d>>>22|d<<10))>>>0)+((d&k^d&j^k&j)>>>0)>>>0)>>>0}r.$flags&2&&A.Y(r)
 r[0]=d+l>>>0
@@ -52150,7 +52150,7 @@ r=A.x1(B.WD,B.l,r==null?1:r)
 r.toString
 q=p.am(q.gu())
 if(q==null)q=1
-return A.aWA(A.aVr(null,B.o,new A.wQ(q,B.RJ,new A.e7(B.GN,this.e)),s,1,B.a0X),r)}}
+return A.aWA(A.aVr(null,B.o,new A.wQ(q,B.RI,new A.e7(B.GN,this.e)),s,1,B.a0X),r)}}
 A.Mn.prototype={
 l(){var s=this,r=s.bU$
 if(r!=null)r.L(s.giw())
@@ -55344,7 +55344,7 @@ A.yM.prototype={
 K(){return"_CornerId."+this.b}}
 A.nY.prototype={}
 A.wR.prototype={
-mi(){var s,r,q,p=this,o=A.bcV(B.Sa,new A.aiB(p,p.b.gaX().a8(0,p.a.gaX()))),n=p.a
+mi(){var s,r,q,p=this,o=A.bcV(B.S9,new A.aiB(p,p.b.gaX().a8(0,p.a.gaX()))),n=p.a
 n.toString
 s=o.a
 r=p.rP(n,s)
@@ -58974,7 +58974,7 @@ A.aFC.prototype={
 $0(){return A.b([],t.q1)},
 $S:648}
 A.XL.prototype={
-gRE(){return B.Rl},
+gRE(){return B.Rk},
 a12(a){var s,r=this
 switch(a.a){case 0:s=r.d.ax
 break
@@ -59671,7 +59671,7 @@ return s.b}}
 A.kS.prototype={
 K(){return"_ListTileSlot."+this.b}}
 A.Zw.prototype={
-gRE(){return B.S_},
+gRE(){return B.RZ},
 a12(a){var s,r=this
 switch(a.a){case 0:s=r.d
 break
@@ -59978,7 +59978,7 @@ r.f=s.d},
 $S:0}
 A.RH.prototype={
 H(a){var s=this.c.a1(0,new A.j(0,40.95))
-return A.aVr(A.OY(null,B.KD,!0),B.t,new A.wQ(1,B.SX,new A.e7(B.GM,B.G)),s,1.25,B.a0Y)}}
+return A.aVr(A.OY(null,B.KD,!0),B.t,new A.wQ(1,B.SW,new A.e7(B.GM,B.G)),s,1.25,B.a0Y)}}
 A.rZ.prototype={
 K(){return"MaterialType."+this.b}}
 A.DR.prototype={
@@ -60418,7 +60418,7 @@ $3(a,b,c){return new A.qA(b,this.a,!1,c,null)},
 $S:158}
 A.Sp.prototype={
 ae6(a){var s=t.Tr
-s=A.U(new A.V(B.S7,new A.akk(a),s),s.i("ac.E"))
+s=A.U(new A.V(B.S6,new A.akk(a),s),s.i("ac.E"))
 return s},
 j(a,b){if(b==null)return!1
 if(this===b)return!0
@@ -66740,7 +66740,7 @@ gXP(){var s=this.f
 return s==null?this.f=this.a.c.a1g():s},
 gON(){var s,r,q,p=this,o=p.gjl(),n=p.r
 if(n!=null&&o.j(0,p.w))return n
-if(!isFinite(o.a)||!isFinite(o.b))s=B.Sv
+if(!isFinite(o.a)||!isFinite(o.b))s=B.Su
 else if(o.j(0,B.l))s=p.gXP()
 else{r=p.gXP()
 q=A.W(r).i("V<1,pe>")
@@ -76714,7 +76714,7 @@ $1(a){return a.d5()},
 $S:377}
 A.a6t.prototype={
 tH(a,b){var s=this.gavS(),r=A.aPH(a)
-$.cm().B_(r,new A.Wz(new A.fb(s,new A.a6u(),s.$ti.i("fb<1,jG>")),b.a,b.b,!1,b.d,b.e,b.f,b.r,b.w,b.x,!0,b.z,b.Q,b.as,b.at,!0,B.J,B.Sz,null,!1))
+$.cm().B_(r,new A.Wz(new A.fb(s,new A.a6u(),s.$ti.i("fb<1,jG>")),b.a,b.b,!1,b.d,b.e,b.f,b.r,b.w,b.x,!0,b.z,b.Q,b.as,b.at,!0,B.J,B.Sy,null,!1))
 return r}}
 A.a6u.prototype={
 $1(a){return a.gi5()},
@@ -76764,7 +76764,7 @@ break
 case 1:return A.n(q,r)}})
 return A.o($async$JZ,r)},
 aic(a,b){var s,r,q,p
-if(a===b)return B.SD
+if(a===b)return B.SC
 s=A.b([],t.QP)
 if(a==null)s.push(b)
 else{r=B.b.h5(B.hv,a)
@@ -78929,7 +78929,7 @@ A.nk.prototype={}
 A.SS.prototype={
 mW(a,b){var s,r,q,p,o,n=$.a2.rx$.d.c
 if(n==null||n.e==null)return!1
-for(s=t.G,r=0;r<2;++r){q=B.Sn[r]
+for(s=t.G,r=0;r<2;++r){q=B.Sm[r]
 p=n.e
 p.toString
 o=A.aNK(p,q,s)
@@ -79041,7 +79041,7 @@ this.ix()}}
 A.qc.prototype={
 k(a){return"Entry#"+A.bz(this)+"("+this.d.k(0)+")"}}
 A.AH.prototype={
-aa(){return new A.HZ(A.aD(t.me),B.SG,null,null)},
+aa(){return new A.HZ(A.aD(t.me),B.SF,null,null)},
 aGv(a,b){return this.w.$2(a,b)},
 aCl(a,b){return this.x.$2(a,b)}}
 A.HZ.prototype={
@@ -79264,7 +79264,7 @@ r=m.gamZ()
 q=m.a
 q=q.ch
 q.toString
-p=A.aUU(B.o,r,s,q,A.aZw(),m.gaoG(),l,m.gap6(),B.SE,!0,"nav",B.a74)
+p=A.aUU(B.o,r,s,q,A.aZw(),m.gaoG(),l,m.gap6(),B.SD,!0,"nav",B.a74)
 k.a=p
 s=p}else m.a.toString
 if(s!=null)k.a=A.b59(!0,s,"Navigator Scope",!0,l,l,l,l)
@@ -81014,7 +81014,7 @@ q.bx()
 q.cu$.A(0,s.gaow())
 s.e=q}return q},
 gWJ(){var s=this.f
-return s===$?this.f=new A.axR(1,B.QJ,B.cu):s},
+return s===$?this.f=new A.axR(1,B.QI,B.cu):s},
 ghl(){var s=this.z
 s=s==null?null:$.cm().d===s
 return s===!0},
@@ -81760,7 +81760,7 @@ h.LY()
 r=h.gaj4()
 q=q.yE
 h.e!==$&&A.ai()
-h.e=new A.Ub(f,new A.cs(B.Vl,l),new A.rV(),p,B.d9,0,k,h.galK(),h.galM(),r,B.d9,0,j,h.galE(),h.galG(),r,i,B.SA,s,g.CW,g.cx,g.cy,o,g,n,m,g.x,q,new A.P4(),new A.P4())
+h.e=new A.Ub(f,new A.cs(B.Vl,l),new A.rV(),p,B.d9,0,k,h.galK(),h.galM(),r,B.d9,0,j,h.galE(),h.galG(),r,i,B.Sz,s,g.CW,g.cx,g.cy,o,g,n,m,g.x,q,new A.P4(),new A.P4())
 return h},
 BH(a,b){var s,r,q,p=this,o=p.a.c,n=o.a.a.length
 if(n<a.b||n<a.a)return
@@ -85450,7 +85450,7 @@ j(a,b){var s=this
 if(b==null)return!1
 if(J.Z(b)!==A.C(s))return!1
 return b instanceof A.bK&&b.a===s.a&&b.b==s.b&&b.d===s.d&&A.cS(null,null)},
-gv(a){return A.T(this.a,this.b,null,this.d,A.bM(B.SH),B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a)},
+gv(a){return A.T(this.a,this.b,null,this.d,A.bM(B.SG),B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a,B.a)},
 k(a){return"IconData(U+"+B.d.hJ(B.i.l6(this.a,16).toUpperCase(),5,"0")+")"}}
 A.rG.prototype={
 cn(a){return!this.w.j(0,a.w)},
@@ -86615,7 +86615,7 @@ a=a8?a2:a4.fx
 if(a==null)a=a3.b.f.z
 a4=a8?a2:a4.fy
 if(a4==null)a4=a3.b.f.Q
-a0=new A.DZ(a5,a7,s,r,m,q,p,a6,f===!0,o,n,h,g,l,k,j,i,e,new A.w3(a2),B.SC,d===!0,c,b,a,a4,A.b6i(a3))
+a0=new A.DZ(a5,a7,s,r,m,q,p,a6,f===!0,o,n,h,g,l,k,j,i,e,new A.w3(a2),B.SB,d===!0,c,b,a,a4,A.b6i(a3))
 if(!a0.j(0,a1.e))a1.J(new A.aBS(a1,a0))},
 Ej(){if(this.d==null)this.tw()},
 Nm(){this.tw()},
@@ -87395,7 +87395,7 @@ H(a){var s,r,q=this,p=null,o=q.galb(),n=A.oY(a),m=q.by$,l=q.d
 l===$&&A.a()
 s=q.a.ay
 if(l.gO()==null){r=q.gT0()
-r=J.ls(r.slice(0),A.W(r).c)}else r=B.SF
+r=J.ls(r.slice(0),A.W(r).c)}else r=B.SE
 return A.aTZ(new A.e5(new A.ajH(q,a),A.DK(B.d_,new A.Au(!1,A.aOB(A.ke(!0,p,A.Hy(m,new A.x4(r,s,l)),p,p,p,q.y,!1,p,p,p,p,p,!0),p,n),p),o,q.gal2(),p,p,o),p,t.w3))}}
 A.ajC.prototype={
 $1(a){var s,r=this.a
@@ -93180,7 +93180,7 @@ r.CY()
 return s.b4()},
 l(){var s,r,q,p,o=this
 for(s=o.b,r=s.length,q=o.gK0(),p=0;p<s.length;s.length===r||(0,A.B)(s),++p)s[p].L(q)
-o.b=B.SB
+o.b=B.SA
 o.y=!1
 o.dC()},
 eT(a,b){return a.oa(b)},
@@ -97809,7 +97809,7 @@ s=A.cv(a.c,r,"%0D%0A")
 p=p+'; filename="'+A.cv(s,'"',"%22")+'"'
 return p+"\r\n\r\n"},
 aeq(){var s,r=J.aOS(51,t.S)
-for(s=0;s<51;++s)r[s]=B.T_[$.b0_().zj(66)]
+for(s=0;s<51;++s)r[s]=B.SZ[$.b0_().zj(66)]
 return"dart-http-boundary-"+A.hF(r,0,null)}}
 A.ajv.prototype={
 $2(a,b){var s=this.a
@@ -101329,7 +101329,7 @@ d=m.b
 l=B.d.R(d).toLowerCase()
 n.A(0,l)
 k=c.h(0,l)
-if(k==null)k=B.Sw
+if(k==null)k=B.Sv
 s=J.bf(k)
 if(s.ga6(k))continue
 s=s.gY(k).z.length!==0?s.gY(k).z:m.r
@@ -102236,7 +102236,7 @@ K(){return"SocialPlatform."+this.b}}
 A.lP.prototype={}
 A.Gw.prototype={
 H(a){var s=t.hT
-s=A.U(new A.V(B.S3,new A.aqP(this),s),s.i("ac.E"))
+s=A.U(new A.V(B.S2,new A.aqP(this),s),s.i("ac.E"))
 return A.dw(this.d,s,B.cL,8,8)}}
 A.aqP.prototype={
 $1(a){return new A.qs(a,this.a.c,null)},
@@ -102785,10 +102785,10 @@ o=A.iX(200,"Address line 1",!1)
 h=!d.ch
 o=A.dV(B.Tx,d.w,h,"e.g. Karen Road, House 14",c,c,"ADDRESS LINE 1 (STREET / ESTATE / BUILDING)",1,!1,c,c,o)
 g=A.dV(B.Ty,d.x,h,"e.g. Near Karen Blixen Museum",c,c,"ADDRESS LINE 2 (APARTMENT / LANDMARK \u2014 OPTIONAL)",1,!1,c,c,A.iX(200,"Address line 2",!1))
-h=A.au(A.b([A.aY(A.dV(B.Sf,d.y,h,"e.g. Nairobi",c,c,"CITY / TOWN",1,!1,c,c,A.iX(100,"City",!1)),1),B.cq,A.aY(A.dV(B.Sg,d.z,h,"e.g. Nairobi County",c,c,"COUNTY / REGION",1,!1,c,c,A.iX(100,"Region",!1)),1)],i),B.r,B.f,B.h,0,c)
+h=A.au(A.b([A.aY(A.dV(B.Se,d.y,h,"e.g. Nairobi",c,c,"CITY / TOWN",1,!1,c,c,A.iX(100,"City",!1)),1),B.cq,A.aY(A.dV(B.Sf,d.z,h,"e.g. Nairobi County",c,c,"COUNTY / REGION",1,!1,c,c,A.iX(100,"Region",!1)),1)],i),B.r,B.f,B.h,0,c)
 f=A.iX(20,"Postal code",!1)
 e=!d.ch
-e=A.b([s,B.aq,q,B.R,l,B.R,j,B.C,k,B.aq,m,B.C,n,B.at,p,B.C,o,B.C,g,B.C,h,B.C,A.au(A.b([A.aY(A.dV(B.Tk,d.Q,e,"00502",c,c,"POSTAL CODE (OPTIONAL)",1,!1,c,c,f),1),B.cq,A.aY(A.dV(B.Sm,d.as,e,"Kenya",c,c,"COUNTRY",1,!1,c,c,A.iX(100,"Country",!1)),1)],i),B.r,B.f,B.h,0,c)],i)
+e=A.b([s,B.aq,q,B.R,l,B.R,j,B.C,k,B.aq,m,B.C,n,B.at,p,B.C,o,B.C,g,B.C,h,B.C,A.au(A.b([A.aY(A.dV(B.Tk,d.Q,e,"00502",c,c,"POSTAL CODE (OPTIONAL)",1,!1,c,c,f),1),B.cq,A.aY(A.dV(B.Sl,d.as,e,"Kenya",c,c,"COUNTRY",1,!1,c,c,A.iX(100,"Country",!1)),1)],i),B.r,B.f,B.h,0,c)],i)
 s=d.cx
 if(s!=null)B.b.I(e,A.b([B.C,new A.hb(s,B.fC,c,c)],i))
 s=d.cy
@@ -103310,7 +103310,7 @@ return A.n(null,r)}})
 return A.o($async$x4,r)},
 H(a){var s=this,r=null,q=$.ch(),p=t.U_,o=A.eV(q.a,p),n=A.W(o).i("az<1>"),m=A.U(new A.az(o,new A.aF0(s),n),n.i("z.E"))
 o=t.p
-return A.a7(A.b([A.dw(B.bV,A.b([A.ea(A.cD(r,B.J,!1,r,!0,B.t,r,A.cH(),r,r,r,r,r,r,2,B.OS,B.y,!0,r,!0,r,!1,r,B.a0,r,r,r,r,r,r,r,r,1,r,r,!1,"\u2022",r,new A.aF1(s),r,r,r,!1,r,r,!1,r,!0,r,B.aa,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.P,r,B.ab,r,r,r,r),r,300),A.a9H(r,!1,B.RB,new A.aF2(s),r,s.e,t.N),new A.bZ("+ UPLOAD NEW PRODUCT",new A.aF3(s),B.cJ,r,!1,r)],o),B.bk,16,16),B.C,A.t("Showing "+m.length+" of "+A.eV(q.a,p).length+" products",r,r,r,r,A.c_(B.u),r,r),B.N,A.aOY(new A.aF4(s,m,q),m.length,B.nA,new A.aF5(),!0)],o),B.p,B.f,B.h)}}
+return A.a7(A.b([A.dw(B.bV,A.b([A.ea(A.cD(r,B.J,!1,r,!0,B.t,r,A.cH(),r,r,r,r,r,r,2,B.OS,B.y,!0,r,!0,r,!1,r,B.a0,r,r,r,r,r,r,r,r,1,r,r,!1,"\u2022",r,new A.aF1(s),r,r,r,!1,r,r,!1,r,!0,r,B.aa,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.P,r,B.ab,r,r,r,r),r,300),A.a9H(r,!1,B.RA,new A.aF2(s),r,s.e,t.N),new A.bZ("+ UPLOAD NEW PRODUCT",new A.aF3(s),B.cJ,r,!1,r)],o),B.bk,16,16),B.C,A.t("Showing "+m.length+" of "+A.eV(q.a,p).length+" products",r,r,r,r,A.c_(B.u),r,r),B.N,A.aOY(new A.aF4(s,m,q),m.length,B.nA,new A.aF5(),!0)],o),B.p,B.f,B.h)}}
 A.aES.prototype={
 $1(a){return new A.uS(this.a,null)},
 $S:659}
@@ -103589,10 +103589,10 @@ r===$&&A.a()
 r=A.hg(!0,i,i,r,B.OV,!0,i,i,i,i,1,!1,i,i,i,i)
 q=j.x
 q===$&&A.a()
-q=A.aY(A.hg(!0,i,i,q,B.OH,!0,i,i,i,i,1,!1,i,i,i,i),1)
+q=A.aY(A.hg(!0,i,i,q,B.OI,!0,i,i,i,i,1,!1,i,i,i,i),1)
 p=j.y
 p===$&&A.a()
-p=A.au(A.b([q,B.kr,A.aY(A.hg(!0,i,i,p,B.Ot,!0,i,i,i,i,1,!1,i,i,i,i),1)],s),B.r,B.f,B.h,0,i)
+p=A.au(A.b([q,B.kr,A.aY(A.hg(!0,i,i,p,B.Ou,!0,i,i,i,i,1,!1,i,i,i,i),1)],s),B.r,B.f,B.h,0,i)
 q=j.z
 q===$&&A.a()
 q=A.aY(A.hg(!0,i,i,q,B.P0,!0,i,i,B.dM,i,1,!1,i,i,i,new A.aEb()),1)
@@ -103617,19 +103617,19 @@ e=j.fx
 if(e!=null)B.b.I(g,A.b([B.z,A.aC(i,A.t(e,i,i,i,i,A.ij(i,i,B.iN,i,i,i,i,i,i,i,i,12,i,i,i,i,i,!0,i,i,i,i,i,i,i,i),i,i),B.o,B.iO,i,i,i,i,i,B.mc,i,i,1/0)],s))
 e=j.ax
 e===$&&A.a()
-e=A.aY(A.hg(!0,i,i,e,B.OF,!0,i,i,i,i,1,!1,i,i,i,i),1)
+e=A.aY(A.hg(!0,i,i,e,B.OG,!0,i,i,i,i,1,!1,i,i,i,i),1)
 r=j.ay
 r===$&&A.a()
 g.push(A.au(A.b([e,B.kr,A.aY(A.hg(!0,i,i,r,B.OR,!0,i,i,i,i,1,!1,i,i,i,i),1)],s),B.r,B.f,B.h,0,i))
 r=j.ch
 r===$&&A.a()
-g.push(A.hg(!0,i,i,r,B.OC,!0,i,i,i,i,1,!1,i,i,i,i))
+g.push(A.hg(!0,i,i,r,B.OD,!0,i,i,i,i,1,!1,i,i,i,i))
 r=j.CW
 r===$&&A.a()
-g.push(A.hg(!0,i,i,r,B.OI,!0,i,i,i,i,1,!1,i,i,i,i))
+g.push(A.hg(!0,i,i,r,B.OJ,!0,i,i,i,i,1,!1,i,i,i,i))
 r=j.cx
 r===$&&A.a()
-g.push(A.hg(!0,i,i,r,B.Oy,!0,i,i,i,i,1,!1,i,i,i,i))
+g.push(A.hg(!0,i,i,r,B.Oz,!0,i,i,i,i,1,!1,i,i,i,i))
 r=j.cy
 r===$&&A.a()
 g.push(A.hg(!0,i,i,r,B.tc,!0,i,i,i,i,3,!1,i,i,i,i))
@@ -104041,7 +104041,7 @@ r=A.aY(A.cD(b,B.J,!1,b,!0,B.t,b,A.cH(),r,b,b,b,b,b,2,B.OY,B.y,!0,b,!0,b,!1,b,B.a
 q=c.r
 q===$&&A.a()
 p=t.p
-q=A.au(A.b([r,B.b4,A.aY(A.cD(b,B.J,!1,b,!0,B.t,b,A.cH(),q,b,b,b,b,b,2,B.OB,B.y,!0,b,!0,b,!1,b,B.a0,b,b,b,b,b,b,b,b,1,b,b,!1,a,b,b,b,b,b,!1,b,b,!1,b,!0,b,B.aa,b,b,b,b,b,b,b,b,b,b,b,b,!0,B.P,b,B.ab,b,b,b,b),1)],p),B.r,B.f,B.h,0,b)
+q=A.au(A.b([r,B.b4,A.aY(A.cD(b,B.J,!1,b,!0,B.t,b,A.cH(),q,b,b,b,b,b,2,B.OC,B.y,!0,b,!0,b,!1,b,B.a0,b,b,b,b,b,b,b,b,1,b,b,!1,a,b,b,b,b,b,!1,b,b,!1,b,!0,b,B.aa,b,b,b,b,b,b,b,b,b,b,b,b,!0,B.P,b,B.ab,b,b,b,b),1)],p),B.r,B.f,B.h,0,b)
 r=c.w
 r===$&&A.a()
 r=A.cD(b,B.J,!1,b,!0,B.t,b,A.cH(),r,b,b,b,b,b,2,B.On,B.y,!0,b,!0,b,!1,b,B.a0,b,b,b,b,b,b,b,b,4,b,b,!1,a,b,b,b,b,b,!1,b,b,!1,b,!0,b,B.aa,b,b,b,b,b,b,b,b,b,b,b,b,!0,B.P,b,B.ab,b,b,b,b)
@@ -104051,29 +104051,29 @@ n===$&&A.a()
 n=A.cD(b,B.J,!1,b,!0,B.t,b,A.cH(),n,b,b,b,b,b,2,B.Op,B.y,!0,b,!0,b,!1,b,B.a0,b,b,b,b,b,b,b,b,1,b,b,!1,a,b,b,b,b,b,!1,b,b,!1,b,!0,b,B.aa,b,b,b,b,b,b,b,b,b,b,b,b,!0,B.P,b,B.ab,b,b,b,b)
 m=c.z
 m===$&&A.a()
-m=A.au(A.b([A.aY(A.cD(b,B.J,!1,b,!0,B.t,b,A.cH(),m,b,b,b,b,b,2,B.Oz,B.y,!0,b,!0,b,!1,b,B.a0,b,b,b,b,b,b,b,b,1,b,b,!1,a,b,b,b,b,b,!1,b,b,!1,b,!0,b,B.aa,b,b,b,b,b,b,b,b,b,b,b,b,!0,B.P,b,B.ab,b,b,b,b),1),B.aM,new A.bZ(a0,new A.aAe(c),B.fB,b,!1,b)],p),B.r,B.f,B.h,0,b)
+m=A.au(A.b([A.aY(A.cD(b,B.J,!1,b,!0,B.t,b,A.cH(),m,b,b,b,b,b,2,B.OA,B.y,!0,b,!0,b,!1,b,B.a0,b,b,b,b,b,b,b,b,1,b,b,!1,a,b,b,b,b,b,!1,b,b,!1,b,!0,b,B.aa,b,b,b,b,b,b,b,b,b,b,b,b,!0,B.P,b,B.ab,b,b,b,b),1),B.aM,new A.bZ(a0,new A.aAe(c),B.fB,b,!1,b)],p),B.r,B.f,B.h,0,b)
 l=c.Q
 l===$&&A.a()
-l=A.cD(b,B.J,!1,b,!0,B.t,b,A.cH(),l,b,b,b,b,b,2,B.OL,B.y,!0,b,!0,b,!1,b,B.a0,b,b,b,b,b,b,b,b,1,b,b,!1,a,b,b,b,b,b,!1,b,b,!1,b,!0,b,B.aa,b,b,b,b,b,b,b,b,b,b,b,b,!0,B.P,b,B.ab,b,b,b,b)
+l=A.cD(b,B.J,!1,b,!0,B.t,b,A.cH(),l,b,b,b,b,b,2,B.Oq,B.y,!0,b,!0,b,!1,b,B.a0,b,b,b,b,b,b,b,b,1,b,b,!1,a,b,b,b,b,b,!1,b,b,!1,b,!0,b,B.aa,b,b,b,b,b,b,b,b,b,b,b,b,!0,B.P,b,B.ab,b,b,b,b)
 k=A.t("OUR STORY / FOUNDER SECTION",b,b,b,b,A.aB(B.w),b,b)
 j=c.as
 j===$&&A.a()
-j=A.aY(A.cD(b,B.J,!1,b,!0,B.t,b,A.cH(),j,b,b,b,b,b,2,B.Oq,B.y,!0,b,!0,b,!1,b,B.a0,b,b,b,b,b,b,b,b,1,b,b,!1,a,b,b,b,b,b,!1,b,b,!1,b,!0,b,B.aa,b,b,b,b,b,b,b,b,b,b,b,b,!0,B.P,b,B.ab,b,b,b,b),1)
+j=A.aY(A.cD(b,B.J,!1,b,!0,B.t,b,A.cH(),j,b,b,b,b,b,2,B.Or,B.y,!0,b,!0,b,!1,b,B.a0,b,b,b,b,b,b,b,b,1,b,b,!1,a,b,b,b,b,b,!1,b,b,!1,b,!0,b,B.aa,b,b,b,b,b,b,b,b,b,b,b,b,!0,B.P,b,B.ab,b,b,b,b),1)
 i=c.at
 i===$&&A.a()
 i=A.au(A.b([j,B.b4,A.aY(A.cD(b,B.J,!1,b,!0,B.t,b,A.cH(),i,b,b,b,b,b,2,B.P_,B.y,!0,b,!0,b,!1,b,B.a0,b,b,b,b,b,b,b,b,1,b,b,!1,a,b,b,b,b,b,!1,b,b,!1,b,!0,b,B.aa,b,b,b,b,b,b,b,b,b,b,b,b,!0,B.P,b,B.ab,b,b,b,b),1)],p),B.r,B.f,B.h,0,b)
 j=c.ch
 j===$&&A.a()
-j=A.au(A.b([A.aY(A.cD(b,B.J,!1,b,!0,B.t,b,A.cH(),j,b,b,b,b,b,2,B.OJ,B.y,!0,b,!0,b,!1,b,B.a0,b,b,b,b,b,b,b,b,1,b,b,!1,a,b,b,b,b,b,!1,b,b,!1,b,!0,b,B.aa,b,b,b,b,b,b,b,b,b,b,b,b,!0,B.P,b,B.ab,b,b,b,b),1),B.aM,new A.bZ(a0,new A.aAf(c),B.fB,b,!1,b)],p),B.r,B.f,B.h,0,b)
+j=A.au(A.b([A.aY(A.cD(b,B.J,!1,b,!0,B.t,b,A.cH(),j,b,b,b,b,b,2,B.OK,B.y,!0,b,!0,b,!1,b,B.a0,b,b,b,b,b,b,b,b,1,b,b,!1,a,b,b,b,b,b,!1,b,b,!1,b,!0,b,B.aa,b,b,b,b,b,b,b,b,b,b,b,b,!0,B.P,b,B.ab,b,b,b,b),1),B.aM,new A.bZ(a0,new A.aAf(c),B.fB,b,!1,b)],p),B.r,B.f,B.h,0,b)
 h=c.ax
 h===$&&A.a()
-h=A.cD(b,B.J,!1,b,!0,B.t,b,A.cH(),h,b,b,b,b,b,2,B.Ox,B.y,!0,b,!0,b,!1,b,B.a0,b,b,b,b,b,b,b,b,5,b,b,!1,a,b,b,b,b,b,!1,b,b,!1,b,!0,b,B.aa,b,b,b,b,b,b,b,b,b,b,b,b,!0,B.P,b,B.ab,b,b,b,b)
+h=A.cD(b,B.J,!1,b,!0,B.t,b,A.cH(),h,b,b,b,b,b,2,B.Oy,B.y,!0,b,!0,b,!1,b,B.a0,b,b,b,b,b,b,b,b,5,b,b,!1,a,b,b,b,b,b,!1,b,b,!1,b,!0,b,B.aa,b,b,b,b,b,b,b,b,b,b,b,b,!0,B.P,b,B.ab,b,b,b,b)
 g=c.ay
 g===$&&A.a()
-g=A.cD(b,B.J,!1,b,!0,B.t,b,A.cH(),g,b,b,b,b,b,2,B.OD,B.y,!0,b,!0,b,!1,b,B.a0,b,b,b,b,b,b,b,b,6,b,b,!1,a,b,b,b,b,b,!1,b,b,!1,b,!0,b,B.aa,b,b,b,b,b,b,b,b,b,b,b,b,!0,B.P,b,B.ab,b,b,b,b)
+g=A.cD(b,B.J,!1,b,!0,B.t,b,A.cH(),g,b,b,b,b,b,2,B.OE,B.y,!0,b,!0,b,!1,b,B.a0,b,b,b,b,b,b,b,b,6,b,b,!1,a,b,b,b,b,b,!1,b,b,!1,b,!0,b,B.aa,b,b,b,b,b,b,b,b,b,b,b,b,!0,B.P,b,B.ab,b,b,b,b)
 f=c.CW
 f===$&&A.a()
-f=A.cD(b,B.J,!1,b,!0,B.t,b,A.cH(),f,b,b,b,b,b,2,B.OE,B.y,!0,b,!0,b,!1,b,B.a0,b,b,b,b,b,b,b,b,1,b,b,!1,a,b,b,b,b,b,!1,b,b,!1,b,!0,b,B.aa,b,b,b,b,b,b,b,b,b,b,b,b,!0,B.P,b,B.ab,b,b,b,b)
+f=A.cD(b,B.J,!1,b,!0,B.t,b,A.cH(),f,b,b,b,b,b,2,B.OF,B.y,!0,b,!0,b,!1,b,B.a0,b,b,b,b,b,b,b,b,1,b,b,!1,a,b,b,b,b,b,!1,b,b,!1,b,!0,b,B.aa,b,b,b,b,b,b,b,b,b,b,b,b,!0,B.P,b,B.ab,b,b,b,b)
 e=c.cx
 d=e?"SAVING...":"SAVE HOME PAGE CHANGES"
 return A.a7(A.b([a1,B.z,a2,s,B.z,q,B.N,r,B.at,o,B.z,n,B.z,m,B.z,l,B.at,k,B.z,i,B.z,j,B.z,h,B.z,g,B.z,f,B.R,new A.bZ(d,e?new A.aAg():c.garp(),B.b_,b,!1,b)],p),B.p,B.f,B.h)}}
@@ -104184,7 +104184,7 @@ p=A.cD(e,B.J,!1,e,!0,B.t,e,A.cH(),q,e,e,e,e,e,2,B.td,B.y,!0,e,!0,e,!1,e,B.a0,e,e
 o=f.f
 n=A.cD(e,B.J,!1,e,!0,B.t,e,A.cH(),o,e,e,e,e,e,2,B.OQ,B.y,!0,e,!0,e,!1,e,B.a0,e,e,e,e,e,e,e,e,1,e,e,!1,d,e,e,e,e,e,!1,e,e,!1,e,!0,e,B.aa,e,e,e,e,e,e,e,e,e,e,e,e,!0,B.P,e,B.ab,e,e,e,e)
 m=f.r
-l=A.aY(A.cD(e,B.J,!1,e,!0,B.t,e,A.cH(),m,e,e,e,e,e,2,B.Or,B.y,!0,e,!0,e,!1,e,B.a0,e,e,e,e,e,e,e,e,1,e,e,!1,d,e,e,e,e,e,!1,e,e,!1,e,!0,e,B.aa,e,e,e,e,e,e,e,e,e,e,e,e,!0,B.P,e,B.ab,e,e,e,e),1)
+l=A.aY(A.cD(e,B.J,!1,e,!0,B.t,e,A.cH(),m,e,e,e,e,e,2,B.Os,B.y,!0,e,!0,e,!1,e,B.a0,e,e,e,e,e,e,e,e,1,e,e,!1,d,e,e,e,e,e,!1,e,e,!1,e,!0,e,B.aa,e,e,e,e,e,e,e,e,e,e,e,e,!0,B.P,e,B.ab,e,e,e,e),1)
 k=f.a
 j=k.d
 i=j?e:new A.azy(k,a1,m)
@@ -104196,7 +104196,7 @@ if(c!=null)B.b.I(i,A.b([B.z,A.aC(e,A.t(c,e,e,e,e,A.ij(e,e,B.iN,e,e,e,e,e,e,e,e,1
 c=f.w
 i.push(A.cD(e,B.J,!1,e,!0,B.t,e,A.cH(),c,e,e,e,e,e,2,B.OM,B.y,!0,e,!0,e,!1,e,B.a0,e,e,e,e,e,e,e,e,1,e,e,!1,d,e,e,e,e,e,!1,e,e,!1,e,!0,e,B.aa,e,e,e,e,e,e,e,e,e,e,e,e,!0,B.P,e,B.ab,e,e,e,e))
 r=f.x
-i.push(A.cD(e,B.J,!1,e,!0,B.t,e,A.cH(),r,e,e,e,e,e,2,B.Ou,B.y,!0,e,!0,e,!1,e,B.a0,e,e,e,e,e,e,e,e,2,e,e,!1,d,e,e,e,e,e,!1,e,e,!1,e,!0,e,B.aa,e,e,e,e,e,e,e,e,e,e,e,e,!0,B.P,e,B.ab,e,e,e,e))
+i.push(A.cD(e,B.J,!1,e,!0,B.t,e,A.cH(),r,e,e,e,e,e,2,B.Ov,B.y,!0,e,!0,e,!1,e,B.a0,e,e,e,e,e,e,e,e,2,e,e,!1,d,e,e,e,e,e,!1,e,e,!1,e,!0,e,B.aa,e,e,e,e,e,e,e,e,e,e,e,e,!0,B.P,e,B.ab,e,e,e,e))
 p=f.y
 i.push(A.cD(e,B.J,!1,e,!0,B.t,e,A.cH(),p,e,e,e,e,e,2,B.OZ,B.y,!0,e,!0,e,!1,e,B.a0,e,e,e,e,e,e,e,e,3,e,e,!1,d,e,e,e,e,e,!1,e,e,!1,e,!0,e,B.aa,e,e,e,e,e,e,e,e,e,e,e,e,!0,B.P,e,B.ab,e,e,e,e))
 i.push(A.y5(e,new A.azz(k,a1),B.a6A,k.a))
@@ -104379,11 +104379,11 @@ c=A.cD(e,B.J,!1,e,!0,B.t,e,A.cH(),a,e,e,e,e,e,2,B.te,B.y,!0,e,!0,c,!1,e,B.a0,e,e
 s=f.d
 r=A.cD(e,B.J,!1,e,!0,B.t,e,A.cH(),s,e,e,e,e,e,2,B.n_,B.y,!0,e,!0,e,!1,e,B.a0,e,e,e,e,e,e,e,e,1,e,e,!1,d,e,e,e,e,e,!1,e,e,!1,e,!0,e,B.aa,e,e,e,e,e,e,e,e,e,e,e,e,!0,B.P,e,B.ab,e,e,e,e)
 q=f.e
-p=A.cD(e,B.J,!1,e,!0,B.t,e,A.cH(),q,e,e,e,e,e,2,B.OG,B.y,!0,e,!0,e,!1,e,B.a0,e,e,e,e,e,e,e,e,1,e,e,!1,d,e,e,e,e,e,!1,e,e,!1,e,!0,e,B.aa,e,e,e,e,e,e,e,e,e,e,e,e,!0,B.P,e,B.ab,e,e,e,e)
+p=A.cD(e,B.J,!1,e,!0,B.t,e,A.cH(),q,e,e,e,e,e,2,B.OH,B.y,!0,e,!0,e,!1,e,B.a0,e,e,e,e,e,e,e,e,1,e,e,!1,d,e,e,e,e,e,!1,e,e,!1,e,!0,e,B.aa,e,e,e,e,e,e,e,e,e,e,e,e,!0,B.P,e,B.ab,e,e,e,e)
 o=f.f
 n=A.cD(e,B.J,!1,e,!0,B.t,e,A.cH(),o,e,e,e,e,e,2,B.td,B.y,!0,e,!0,e,!1,e,B.a0,e,e,e,e,e,e,e,e,1,e,e,!1,d,e,e,e,e,e,!1,e,e,!1,e,!0,e,B.aa,e,e,e,e,e,e,e,e,e,e,e,e,!0,B.P,e,B.ab,e,e,e,e)
 m=f.r
-l=A.aY(A.cD(e,B.J,!1,e,!0,B.t,e,A.cH(),m,e,e,e,e,e,2,B.OK,B.y,!0,e,!0,e,!1,e,B.a0,e,e,e,e,e,e,e,e,1,e,e,!1,d,e,e,e,e,e,!1,e,e,!1,e,!0,e,B.aa,e,e,e,e,e,e,e,e,e,e,e,e,!0,B.P,e,B.ab,e,e,e,e),1)
+l=A.aY(A.cD(e,B.J,!1,e,!0,B.t,e,A.cH(),m,e,e,e,e,e,2,B.OL,B.y,!0,e,!0,e,!1,e,B.a0,e,e,e,e,e,e,e,e,1,e,e,!1,d,e,e,e,e,e,!1,e,e,!1,e,!0,e,B.aa,e,e,e,e,e,e,e,e,e,e,e,e,!0,B.P,e,B.ab,e,e,e,e),1)
 k=f.a
 j=k.c
 i=j?e:new A.aHw(k,a1,m)
@@ -104395,7 +104395,7 @@ if(c!=null)B.b.I(i,A.b([B.z,A.aC(e,A.t(c,e,e,e,e,A.ij(e,e,B.iN,e,e,e,e,e,e,e,e,1
 c=f.w
 i.push(A.cD(e,B.J,!1,e,!0,B.t,e,A.cH(),c,e,e,e,e,e,2,B.tc,B.y,!0,e,!0,e,!1,e,B.a0,e,e,e,e,e,e,e,e,3,e,e,!1,d,e,e,e,e,e,!1,e,e,!1,e,!0,e,B.aa,e,e,e,e,e,e,e,e,e,e,e,e,!0,B.P,e,B.ab,e,e,e,e))
 r=f.x
-i.push(A.cD(e,B.J,!1,e,!0,B.t,e,A.cH(),r,e,e,e,e,e,2,B.Ow,B.y,!0,e,!0,e,!1,e,B.a0,e,e,e,e,e,e,e,e,4,e,e,!1,d,e,e,e,e,e,!1,e,e,!1,e,!0,e,B.aa,e,e,e,e,e,e,e,e,e,e,e,e,!0,B.P,e,B.ab,e,e,e,e))
+i.push(A.cD(e,B.J,!1,e,!0,B.t,e,A.cH(),r,e,e,e,e,e,2,B.Ox,B.y,!0,e,!0,e,!1,e,B.a0,e,e,e,e,e,e,e,e,4,e,e,!1,d,e,e,e,e,e,!1,e,e,!1,e,!0,e,B.aa,e,e,e,e,e,e,e,e,e,e,e,e,!0,B.P,e,B.ab,e,e,e,e))
 i.push(A.y5(e,new A.aHx(k,a1),B.a6E,k.a))
 i=A.ea(A.fh(A.a7(i,B.r,B.f,B.al),e,B.a8),e,500)
 p=!k.c
@@ -104778,14 +104778,14 @@ o=t.p
 p=A.au(A.b([q,B.b4,A.aY(A.cD(i,B.J,!1,i,!0,B.t,i,A.cH(),p,i,i,i,i,i,2,B.OP,B.y,!0,i,!0,i,!1,i,B.a0,i,i,i,i,i,i,i,i,1,i,i,!1,h,i,i,i,i,i,!1,i,i,!1,i,!0,i,B.aa,i,i,i,i,i,i,i,i,i,i,i,i,!0,B.P,i,B.ab,i,i,i,i),1)],o),B.r,B.f,B.h,0,i)
 q=j.w
 q===$&&A.a()
-q=A.aY(A.cD(i,B.J,!1,i,!0,B.t,i,A.cH(),q,i,i,i,i,i,2,B.Ov,B.y,!0,i,!0,i,!1,i,B.a0,i,i,i,i,i,i,i,i,1,i,i,!1,h,i,i,i,i,i,!1,i,i,!1,i,!0,i,B.aa,i,i,i,i,i,i,i,i,i,i,i,i,!0,B.P,i,B.ab,i,i,i,i),1)
+q=A.aY(A.cD(i,B.J,!1,i,!0,B.t,i,A.cH(),q,i,i,i,i,i,2,B.Ow,B.y,!0,i,!0,i,!1,i,B.a0,i,i,i,i,i,i,i,i,1,i,i,!1,h,i,i,i,i,i,!1,i,i,!1,i,!0,i,B.aa,i,i,i,i,i,i,i,i,i,i,i,i,!0,B.P,i,B.ab,i,i,i,i),1)
 n=j.x
 n===$&&A.a()
-n=A.au(A.b([q,B.b4,A.aY(A.cD(i,B.J,!1,i,!0,B.t,i,A.cH(),n,i,i,i,i,i,2,B.Os,B.y,!0,i,!0,i,!1,i,B.a0,i,i,i,i,i,i,i,i,1,i,i,!1,h,i,i,i,i,i,!1,i,i,!1,i,!0,i,B.aa,i,i,i,i,i,i,i,i,i,i,i,i,!0,B.P,i,B.ab,i,i,i,i),1)],o),B.r,B.f,B.h,0,i)
+n=A.au(A.b([q,B.b4,A.aY(A.cD(i,B.J,!1,i,!0,B.t,i,A.cH(),n,i,i,i,i,i,2,B.Ot,B.y,!0,i,!0,i,!1,i,B.a0,i,i,i,i,i,i,i,i,1,i,i,!1,h,i,i,i,i,i,!1,i,i,!1,i,!0,i,B.aa,i,i,i,i,i,i,i,i,i,i,i,i,!0,B.P,i,B.ab,i,i,i,i),1)],o),B.r,B.f,B.h,0,i)
 q=A.t("INFO CENTRE TERMS (ONE PER LINE)",i,i,i,i,A.aB(B.w),i,i)
 m=j.y
 m===$&&A.a()
-m=A.cD(i,B.J,!1,i,!0,B.t,i,A.cH(),m,i,i,i,i,i,2,B.OA,B.y,!0,i,!0,i,!1,i,B.a0,i,i,i,i,i,i,i,i,8,i,i,!1,h,i,i,i,i,i,!1,i,i,!1,i,!0,i,B.aa,i,i,i,i,i,i,i,i,i,i,i,i,!0,B.P,i,B.ab,i,i,i,i)
+m=A.cD(i,B.J,!1,i,!0,B.t,i,A.cH(),m,i,i,i,i,i,2,B.OB,B.y,!0,i,!0,i,!1,i,B.a0,i,i,i,i,i,i,i,i,8,i,i,!1,h,i,i,i,i,i,!1,i,i,!1,i,!0,i,B.aa,i,i,i,i,i,i,i,i,i,i,i,i,!0,B.P,i,B.ab,i,i,i,i)
 l=j.z
 k=l?"SAVING...":"SAVE SETTINGS"
 return A.a7(A.b([g,B.z,f,s,B.R,r,B.z,p,B.z,n,B.R,q,B.z,m,B.R,new A.bZ(k,l?new A.aHM():j.gae4(),B.b_,i,!1,i)],o),B.p,B.f,B.h)}}
@@ -105007,7 +105007,7 @@ if(e.gdE()!==B.dZ){r=e.gwk()
 k=e.gdE()===B.eK?B.ie:B.ig
 j=e.z
 i=e.gdE()===B.eK?new A.aIc(e):d
-B.b.I(s,A.b([A.dV(B.Sr,r,!j,"yourname@domain.com",B.a8m,B.kz,"EMAIL ADDRESS *",1,!1,i,k,A.b__()),B.C],a))}if(e.gdE()===B.dY)B.b.I(s,A.b([A.dV(B.tS,e.r,!e.z,"+254 700 000000",B.a8p,B.cc,"PHONE NUMBER *",1,!1,d,B.ig,A.bfO()),B.C],a))
+B.b.I(s,A.b([A.dV(B.Sq,r,!j,"yourname@domain.com",B.a8m,B.kz,"EMAIL ADDRESS *",1,!1,i,k,A.b__()),B.C],a))}if(e.gdE()===B.dY)B.b.I(s,A.b([A.dV(B.tS,e.r,!e.z,"+254 700 000000",B.a8p,B.cc,"PHONE NUMBER *",1,!1,d,B.ig,A.bfO()),B.C],a))
 if(e.gdE()!==B.eK){if(e.gdE()===B.dZ)r=!(b.a===B.au&&b.c!=null)
 else r=!1
 r=!r}else r=!1
@@ -105740,7 +105740,7 @@ r=A.t("Tell us about your space, desired custom pieces, or interior consult need
 q=A.t("SERVICE / CATEGORY OF INTEREST *",l,l,l,l,A.aB(B.k),l,l)
 p=m.w
 o=t.fo
-o=A.U(new A.V(B.QV,new A.awY(),o),o.i("ac.E"))
+o=A.U(new A.V(B.QU,new A.awY(),o),o.i("ac.E"))
 n=t.p
 p=A.b([s,B.cr,r,B.R,new A.uC("YOUR FULL NAME *",m.d,"e.g. Nicole Vance",1,l),B.C,new A.uC("EMAIL ADDRESS *",m.e,"e.g. yourname@domain.com",1,l),B.C,new A.uC("PHONE NUMBER",m.f,"+254 700 000000",1,l),B.C,q,B.z,A.b4s(B.Oo,o,new A.awZ(m),p,t.N),B.C,new A.uC("YOUR MESSAGE OR PROJECT DETAILS",m.r,"Describe your space, timeline, and design vision...",4,l)],n)
 s=m.x
@@ -105901,8 +105901,8 @@ if(!r)n.push(A.au(A.b([B.MB,B.dK,B.MD],o),B.r,B.f,B.h,0,s))
 else n.push(B.KP)
 return A.aC(s,A.eg(new A.c7(B.bg,A.a7(n,B.p,B.f,B.h),s),s,s),B.o,B.aK,s,s,s,s,s,new A.a9(q,p,q,p),s,s,s)}}
 A.WL.prototype={
-H(a){var s=null,r=A.t("WE ARE",s,s,s,s,A.aB(B.k).axX(16,B.x,3.5),B.bs,s),q=A.t("Sage\nStudio",s,s,s,s,A.fp(B.k).ay5(B.w,60,B.bo,0.95,B.Rs),B.bs,s),p=A.co(B.w,1.5)
-return A.a7(A.b([r,B.z,q,B.at,A.aC(s,A.t("We are a furniture design studio\nbased in\nNairobi, Kenya.\nOur designs are inspired by\ncontemporary African proportions.",s,s,s,s,A.dM(B.k).axL(22,1.45),B.bs,s),B.o,s,s,new A.b8(B.iR,s,p,s,B.R_,s,B.I),s,s,s,B.Mp,s,s,1/0)],t.p),B.r,B.f,B.h)}}
+H(a){var s=null,r=A.t("WE ARE",s,s,s,s,A.aB(B.k).axX(16,B.x,3.5),B.bs,s),q=A.t("Sage\nStudio",s,s,s,s,A.fp(B.k).ay5(B.w,60,B.bo,0.95,B.Rr),B.bs,s),p=A.co(B.w,1.5)
+return A.a7(A.b([r,B.z,q,B.at,A.aC(s,A.t("We are a furniture design studio\nbased in\nNairobi, Kenya.\nOur designs are inspired by\ncontemporary African proportions.",s,s,s,s,A.dM(B.k).axL(22,1.45),B.bs,s),B.o,s,s,new A.b8(B.iR,s,p,s,B.QZ,s,B.I),s,s,s,B.Mp,s,s,1/0)],t.p),B.r,B.f,B.h)}}
 A.a3y.prototype={
 H(a){var s=this,r=t.p
 return A.au(A.b([A.aY(A.a7(A.b([s.rH(1.3333333333333333,"assets/images/products/brand_intro_1.jpg"),B.z,s.I7("alluring",B.iR),B.z,s.rH(0.75,"assets/images/products/brand_intro_2.jpg")],r),B.r,B.f,B.h),1),B.b4,A.aY(A.a7(A.b([s.rH(0.75,"assets/images/products/brand_intro_3.jpg"),B.z,s.I7("exquisite",B.iR),B.z,s.rH(1.3333333333333333,"assets/images/products/brand_intro_4.jpg")],r),B.r,B.f,B.h),1),B.b4,A.aY(A.a7(A.b([s.rH(0.75,"assets/images/products/brand_intro_5.jpg"),B.z,s.rH(1.3333333333333333,"assets/images/products/brand_intro_6.jpg"),B.z,s.I7("functional",B.iR)],r),B.r,B.f,B.h),1)],r),B.p,B.f,B.h,0,null)},
@@ -106011,7 +106011,7 @@ case 2:return A.m(o.at(-1),r)}})
 return A.o($async$Bl,r)},
 H(a){var s,r,q,p,o,n,m,l,k,j=this,i=null,h=A.f4(a)===B.bh
 if(J.l_(j.e)){s=J.e0(j.e,new A.aGo(),t.O8)
-r=A.U(s,s.$ti.i("ac.E"))}else r=B.Rf
+r=A.U(s,s.$ti.i("ac.E"))}else r=B.Re
 q=r.length===0?5:B.b.qs(r,0,new A.aGp())/r.length
 s=h?20:64
 p=h?64:96
@@ -112837,7 +112837,7 @@ B.J_=new A.at9()
 B.Q=new A.VK()
 B.aD=new A.VM()
 B.fJ=new A.yz(0,0,0,0)
-B.SC=s([],A.ap("E<a9n>"))
+B.SB=s([],A.ap("E<a9n>"))
 B.aal=new A.ato()
 B.bL={}
 B.hJ=new A.bT(B.bL,[],t.li)
@@ -112907,11 +112907,11 @@ B.tw=s(["Moses - Carpentry","Caleb - Upholstery","George - Finishing"],t.s)
 B.hs=s(["Kiln-dried hardwood","Pocket springs","Webbing","Density foam","Fibre"],t.s)
 B.TQ=s([u.h9,u.T,"Price: KSH 111,360 / USD 860","CODE: SS-BOS-002",u.P],t.s)
 B.Dj=new A.aU("ss-bos-002","SS-BOS-002","the BOSIBORI sofa","3 seater",111360,860,null,null,null,null,u.am,u.am,"SOFAS","The Bosibori Clan","The BOSIBORI 3-seater sofa is handcrafted in Nairobi with specialized artisanal work. Built on a kiln-dried hardwood structure with responsive pocket springs, reinforced webbing, resilient high-density foam, and fibre cushioning.","3 seater","210cm","Pocket springs & density foam","",B.tw,B.hs,"","",u.P,B.TQ,!0,!0,0)
-B.SJ=s(["Kiln-dried hardwood","Pocket springs","Webbing","Density foam","Fibre","Linen"],t.s)
+B.SI=s(["Kiln-dried hardwood","Pocket springs","Webbing","Density foam","Fibre","Linen"],t.s)
 B.TK=s([u.h9,"Materials: Kiln-dried hardwood, Pocket springs, Webbing, Density foam, Fibre, Linen","Price: KSH 129,920 / USD 997","CODE: SS-BOS-001",u.P],t.s)
-B.Dq=new A.aU("ss-bos-001","SS-BOS-001","the BOSIBORI sofa","L-shape (seats 5)",129920,997,null,null,null,null,u.z,u.z,"SOFAS","The Bosibori Clan","The BOSIBORI L-shape sofa comfortably seats 5, built with rigorous Nairobi craftsmanship. Features solid kiln-dried hardwood framing, pocket springs, webbing, density foam, fibre, and tailored linen upholstery.","L-shape (seats 5)","260cm x 175cm","Pocket springs & density foam","",B.tw,B.SJ,"","",u.P,B.TK,!0,!0,0)
-B.SZ=s([B.Dj,B.Dq],t.R)
-B.ls=new A.fP("clan-bosibori","The Bosibori Clan","CLAN-BOS","SOFAS","Signature Clan \u2022 2 Configurations (3 Seater & L-Shape)","The Bosibori Clan embodies contemporary African proportions with kiln-dried hardwood structures, pocket springs, and custom artisanal finishes.",u.z,B.SZ)
+B.Dq=new A.aU("ss-bos-001","SS-BOS-001","the BOSIBORI sofa","L-shape (seats 5)",129920,997,null,null,null,null,u.z,u.z,"SOFAS","The Bosibori Clan","The BOSIBORI L-shape sofa comfortably seats 5, built with rigorous Nairobi craftsmanship. Features solid kiln-dried hardwood framing, pocket springs, webbing, density foam, fibre, and tailored linen upholstery.","L-shape (seats 5)","260cm x 175cm","Pocket springs & density foam","",B.tw,B.SI,"","",u.P,B.TK,!0,!0,0)
+B.SY=s([B.Dj,B.Dq],t.R)
+B.ls=new A.fP("clan-bosibori","The Bosibori Clan","CLAN-BOS","SOFAS","Signature Clan \u2022 2 Configurations (3 Seater & L-Shape)","The Bosibori Clan embodies contemporary African proportions with kiln-dried hardwood structures, pocket springs, and custom artisanal finishes.",u.z,B.SY)
 B.ZH=new A.G0(2,"clear")
 B.iE=new A.By(B.ZH)
 B.q5=new A.a81(1,"intersect")
@@ -113030,8 +113030,8 @@ B.ds=new A.atn(1,"down")
 B.FJ=new A.WL(null)
 B.at=new A.cd(null,64,null,null)
 B.G7=new A.a3y(null)
-B.Sk=s([B.FJ,B.at,B.G7],t.p)
-B.KP=new A.mA(B.a8,B.f,B.h,B.r,null,B.ds,null,0,B.Sk,null)
+B.Sj=s([B.FJ,B.at,B.G7],t.p)
+B.KP=new A.mA(B.a8,B.f,B.h,B.r,null,B.ds,null,0,B.Sj,null)
 B.lU=new A.ja(8,"liveTextInput")
 B.lJ=new A.j9("liveTextInput",B.lU)
 B.lN=new A.ja(1,"copy")
@@ -113292,8 +113292,8 @@ B.Mw=new A.Cl(null)
 B.Mx=new A.Co(0,"noOpinion")
 B.My=new A.Co(1,"enabled")
 B.hj=new A.Co(2,"disabled")
-B.RG=s([-1,0,0,1,0,0,-1,0,1,0,0,0,-1,1,0,1,1,1,1,0],t.n)
-B.Mz=new A.rh(null,null,B.RG,B.q6)
+B.RF=s([-1,0,0,1,0,0,-1,0,1,0,0,0,-1,1,0,1,1,1,1,0],t.n)
+B.Mz=new A.rh(null,null,B.RF,B.q6)
 B.ra=new A.ca(0,"incrementable")
 B.mg=new A.ca(1,"scrollable")
 B.mh=new A.ca(10,"link")
@@ -113575,32 +113575,32 @@ B.oL=new A.hj(B.e_,B.GS)
 B.a8d=new A.hj(B.e_,B.pu)
 B.Oo=new A.bL(null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.oL,null,null,null,B.a8d,!0,null,null,null,null)
 B.Op=new A.bL(null,null,null,"Hero Tagline",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.bb,!0,null,null,null,null)
-B.Oq=new A.bL(null,null,null,"Story Title",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.bb,!0,null,null,null,null)
+B.Oq=new A.bL(null,null,null,"Featured Product IDs on Home Page (comma-separated, e.g. ss-sel-001, ss-zol-020)",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.bb,!0,null,null,null,null)
+B.Or=new A.bL(null,null,null,"Story Title",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.bb,!0,null,null,null,null)
 B.tc=new A.bL(null,null,null,"Description",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
-B.Or=new A.bL(null,null,null,"Image URL",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
-B.Os=new A.bL(null,null,null,"Studio Hours",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.bb,!0,null,null,null,null)
-B.Ot=new A.bL(null,null,null,"Category (SOFAS, DINING & SEATING, OBJECTS & MIRRORS)",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
-B.Ou=new A.bL(null,null,null,"Short Description",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
-B.Ov=new A.bL(null,null,null,"Location",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.bb,!0,null,null,null,null)
-B.Ow=new A.bL(null,null,null,"Deliverables (one per line)",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
+B.Os=new A.bL(null,null,null,"Image URL",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
+B.Ot=new A.bL(null,null,null,"Studio Hours",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.bb,!0,null,null,null,null)
+B.Ou=new A.bL(null,null,null,"Category (SOFAS, DINING & SEATING, OBJECTS & MIRRORS)",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
+B.Ov=new A.bL(null,null,null,"Short Description",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
+B.Ow=new A.bL(null,null,null,"Location",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.bb,!0,null,null,null,null)
+B.Ox=new A.bL(null,null,null,"Deliverables (one per line)",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
 B.aay=new A.bL(null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
-B.Ox=new A.bL(null,null,null,"Home Page Story Text",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.bb,!0,null,null,null,null)
+B.Oy=new A.bL(null,null,null,"Home Page Story Text",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.bb,!0,null,null,null,null)
 B.n_=new A.bL(null,null,null,"Title",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
-B.Oy=new A.bL(null,null,null,"Availability Note",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
-B.Oz=new A.bL(null,null,null,"Hero Image URL / Asset",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.bb,!0,null,null,null,null)
-B.OA=new A.bL(null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.bb,!0,null,null,null,null)
-B.OB=new A.bL(null,null,null,"Button Route (e.g. /shop)",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.bb,!0,null,null,null,null)
-B.OC=new A.bL(null,null,null,"Materials (comma-separated)",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
-B.OD=new A.bL(null,null,null,"Founder Page Full Essay",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.bb,!0,null,null,null,null)
-B.OE=new A.bL(null,null,null,"Studio Process Film YouTube URL",null,null,null,null,null,null,"https://www.youtube.com/watch?v=...",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.bb,!0,null,null,null,null)
-B.OF=new A.bL(null,null,null,"Size",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
-B.OG=new A.bL(null,null,null,"Subtitle",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
-B.OH=new A.bL(null,null,null,"Clan (e.g. The Bosibori Clan)",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
+B.Oz=new A.bL(null,null,null,"Availability Note",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
+B.OA=new A.bL(null,null,null,"Hero Image URL / Asset",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.bb,!0,null,null,null,null)
+B.OB=new A.bL(null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.bb,!0,null,null,null,null)
+B.OC=new A.bL(null,null,null,"Button Route (e.g. /shop)",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.bb,!0,null,null,null,null)
+B.OD=new A.bL(null,null,null,"Materials (comma-separated)",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
+B.OE=new A.bL(null,null,null,"Founder Page Full Essay",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.bb,!0,null,null,null,null)
+B.OF=new A.bL(null,null,null,"Studio Process Film YouTube URL",null,null,null,null,null,null,"https://www.youtube.com/watch?v=...",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.bb,!0,null,null,null,null)
+B.OG=new A.bL(null,null,null,"Size",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
+B.OH=new A.bL(null,null,null,"Subtitle",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
+B.OI=new A.bL(null,null,null,"Clan (e.g. The Bosibori Clan)",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
 B.td=new A.bL(null,null,null,"Category",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
-B.OI=new A.bL(null,null,null,"Makers (comma-separated)",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
-B.OJ=new A.bL(null,null,null,"Founder Image URL / Asset",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.bb,!0,null,null,null,null)
-B.OK=new A.bL(null,null,null,"Image URL / Asset",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
-B.OL=new A.bL(null,null,null,"Featured Product IDs on Home Page (comma-separated, e.g. ss-pillow-003, ss-zol-001)",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.bb,!0,null,null,null,null)
+B.OJ=new A.bL(null,null,null,"Makers (comma-separated)",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
+B.OK=new A.bL(null,null,null,"Founder Image URL / Asset",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.bb,!0,null,null,null,null)
+B.OL=new A.bL(null,null,null,"Image URL / Asset",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
 B.OM=new A.bL(null,null,null,"Accent Hex (e.g. #690400)",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
 B.ON=new A.bL(null,null,null,'Announcement / Offer Text (e.g. "20% OFF THE BOSIBORI COLLECTION THIS WEEK")',null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.bb,!0,null,null,null,null)
 B.te=new A.bL(null,null,null,"ID",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
@@ -113693,14 +113693,14 @@ B.a8z=new A.q5(1,"contain")
 B.FG=new A.q5(2,"cover")
 B.PC=s([B.a8y,B.a8z,B.FG],A.ap("E<q5>"))
 B.tq=s([13,10],t.t)
-B.Se=s([1373.2198709594231,-1100.4251190754821,-7.278681089101213],t.n)
-B.RH=s([-271.815969077903,559.6580465940733,-32.46047482791194],t.n)
+B.Sd=s([1373.2198709594231,-1100.4251190754821,-7.278681089101213],t.n)
+B.RG=s([-271.815969077903,559.6580465940733,-32.46047482791194],t.n)
 B.TS=s([1.9622899599665666,-57.173814538844006,308.7233197812385],t.n)
-B.PF=s([B.Se,B.RH,B.TS],t.zg)
-B.Rq=s(["Design consultation and spatial measurements","Custom furniture dimensions and design specifications","Fabric, upholstery and timber finish selection","Cushion and comfort configuration","3D design visualisation where applicable","Furniture production, quality inspection and delivery"],t.s)
-B.a1G=new A.ig("s1","Furniture Design & Production","Crafted Around Your Space","BESPOKE FURNITURE","Every piece we create begins with an idea, shaped by thoughtful design and brought to life through skilled craftsmanship. Work with Sage Studio to create bespoke furniture tailored to your space, aesthetic and functional needs. From proportions and upholstery to timber finishes and detailing, every element is considered.",B.Rq,"assets/images/products/hero_sofa.jpg",!0,0)
-B.SV=s(["Initial design consultation and project brief","Space planning and furniture layout","Concept development and mood boards","Colour palettes and material specifications","Furniture, lighting and d\xe9cor selection","2D layouts and 3D visualisations","Design presentation and project recommendations"],t.s)
-B.a1H=new A.ig("s2","Interior Design Consult","Spaces Designed to Be Experienced","INTERIOR DESIGN","We create considered interiors that balance aesthetics, functionality and the way you live or work. From individual room transformations to complete residential and commercial projects, our approach brings together spatial planning, material selection, furniture and carefully curated details to create cohesive, enduring spaces.",B.SV,"https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1000&q=80",!0,0)
+B.PF=s([B.Sd,B.RG,B.TS],t.zg)
+B.Rp=s(["Design consultation and spatial measurements","Custom furniture dimensions and design specifications","Fabric, upholstery and timber finish selection","Cushion and comfort configuration","3D design visualisation where applicable","Furniture production, quality inspection and delivery"],t.s)
+B.a1G=new A.ig("s1","Furniture Design & Production","Crafted Around Your Space","BESPOKE FURNITURE","Every piece we create begins with an idea, shaped by thoughtful design and brought to life through skilled craftsmanship. Work with Sage Studio to create bespoke furniture tailored to your space, aesthetic and functional needs. From proportions and upholstery to timber finishes and detailing, every element is considered.",B.Rp,"assets/images/products/hero_sofa.jpg",!0,0)
+B.SU=s(["Initial design consultation and project brief","Space planning and furniture layout","Concept development and mood boards","Colour palettes and material specifications","Furniture, lighting and d\xe9cor selection","2D layouts and 3D visualisations","Design presentation and project recommendations"],t.s)
+B.a1H=new A.ig("s2","Interior Design Consult","Spaces Designed to Be Experienced","INTERIOR DESIGN","We create considered interiors that balance aesthetics, functionality and the way you live or work. From individual room transformations to complete residential and commercial projects, our approach brings together spatial planning, material selection, furniture and carefully curated details to create cohesive, enduring spaces.",B.SU,"https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1000&q=80",!0,0)
 B.T9=s(["Virtual design consultation and project brief","Digital space planning and 2D/3D room layouts","Curated mood boards, colour palettes and material direction","Sage Studio furniture and d\xe9cor recommendations","Digital design presentation and consultation via email or video"],t.s)
 B.a1F=new A.ig("s3","Interior Design Consult","Thoughtful Design, Wherever You Are","DIGITAL INTERIOR DESIGN","Bring your space to life with a personalized digital interior design experience. Whether you're furnishing a new home or refreshing an existing space, we help you make confident design decisions through considered layouts, curated furniture selections and cohesive visual concepts.",B.T9,"https://images.unsplash.com/photo-1615066390971-03e4e1c36ddf?auto=format&fit=crop&w=1000&q=80",!0,0)
 B.tr=s([B.a1G,B.a1H,B.a1F],A.ap("E<ig>"))
@@ -113718,8 +113718,8 @@ B.Od=new A.lo(B.O3,!1,0,"png")
 B.O1=new A.mY(B.Td,B.Od,0,"png")
 B.Tj=s([71,73,70,56,55,97],t.Z)
 B.O0=new A.mY(B.Tj,B.jz,1,"gif87a")
-B.S4=s([71,73,70,56,57,97],t.Z)
-B.O_=new A.mY(B.S4,B.jz,2,"gif89a")
+B.S3=s([71,73,70,56,57,97],t.Z)
+B.O_=new A.mY(B.S3,B.jz,2,"gif89a")
 B.PH=s([255,216,255],t.Z)
 B.O4=new A.p2(2,"jpeg")
 B.Oh=new A.lo(B.O4,!1,3,"jpeg")
@@ -113734,10 +113734,10 @@ B.Qh=s([B.O1,B.O0,B.O_,B.O2,B.NZ,B.NY],A.ap("E<mY>"))
 B.p5=new A.KN(0,"named")
 B.G4=new A.KN(1,"anonymous")
 B.Qq=s([B.p5,B.G4],A.ap("E<KN>"))
-B.RK=s([0.41233895,0.35762064,0.18051042],t.n)
-B.QZ=s([0.2126,0.7152,0.0722],t.n)
+B.RJ=s([0.41233895,0.35762064,0.18051042],t.n)
+B.QY=s([0.2126,0.7152,0.0722],t.n)
 B.TF=s([0.01932141,0.11916382,0.95034478],t.n)
-B.Qs=s([B.RK,B.QZ,B.TF],t.zg)
+B.Qs=s([B.RJ,B.QY,B.TF],t.zg)
 B.JL=new A.F(0.023529411764705882,0,0,0,B.j)
 B.hM=new A.j(0,2)
 B.Hv=new A.bF(0,B.a9,B.JL,B.hM,8)
@@ -113756,48 +113756,48 @@ B.a9i=new A.ip(0.8875,0.25)
 B.a9g=new A.ip(0.925,0.5)
 B.a9a=new A.ip(0.9625,0.75)
 B.a9b=new A.ip(1,1)
-B.QJ=s([B.a99,B.a9e,B.a9h,B.a9j,B.a9f,B.a9d,B.a9c,B.a9i,B.a9g,B.a9a,B.a9b],A.ap("E<ip>"))
-B.QL=s([0,1,2,3,4,6,8,12,16,24,32,48,64,96,128,192,256,384,512,768,1024,1536,2048,3072,4096,6144,8192,12288,16384,24576],t.t)
+B.QI=s([B.a99,B.a9e,B.a9h,B.a9j,B.a9f,B.a9d,B.a9c,B.a9i,B.a9g,B.a9a,B.a9b],A.ap("E<ip>"))
+B.QK=s([0,1,2,3,4,6,8,12,16,24,32,48,64,96,128,192,256,384,512,768,1024,1536,2048,3072,4096,6144,8192,12288,16384,24576],t.t)
 B.dq=new A.nF(0,"left")
 B.fG=new A.nF(1,"right")
 B.bs=new A.nF(2,"center")
 B.id=new A.nF(3,"justify")
 B.P=new A.nF(4,"start")
 B.fH=new A.nF(5,"end")
-B.QN=s([B.dq,B.fG,B.bs,B.id,B.P,B.fH],A.ap("E<nF>"))
-B.Ri=s([2,1.13276676],t.n)
+B.QM=s([B.dq,B.fG,B.bs,B.id,B.P,B.fH],A.ap("E<nF>"))
+B.Rh=s([2,1.13276676],t.n)
 B.PS=s([2.18349805,1.20311921],t.n)
-B.SO=s([2.33888662,1.28698796],t.n)
-B.SW=s([2.48660575,1.36351941],t.n)
-B.QT=s([2.62226596,1.44717976],t.n)
-B.R4=s([2.7514899,1.53385819],t.n)
-B.S1=s([3.36298265,1.98288283],t.n)
-B.Rt=s([4.08649929,2.23811846],t.n)
-B.RQ=s([4.85481134,2.47563463],t.n)
-B.QY=s([5.62945551,2.72948597],t.n)
-B.Rj=s([6.43023796,2.98020421],t.n)
-B.tx=s([B.Ri,B.PS,B.SO,B.SW,B.QT,B.R4,B.S1,B.Rt,B.RQ,B.QY,B.Rj],t.zg)
-B.QP=s([5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5],t.t)
-B.QR=s(["Arial"],t.s)
-B.QS=s([B.le,B.lf],A.ap("E<AR>"))
-B.QU=s(["-apple-system","BlinkMacSystemFont"],t.s)
-B.QV=s(["Furniture Design & Production","Interior Design Consult","E-design Consult"],t.s)
+B.SN=s([2.33888662,1.28698796],t.n)
+B.SV=s([2.48660575,1.36351941],t.n)
+B.QS=s([2.62226596,1.44717976],t.n)
+B.R3=s([2.7514899,1.53385819],t.n)
+B.S0=s([3.36298265,1.98288283],t.n)
+B.Rs=s([4.08649929,2.23811846],t.n)
+B.RP=s([4.85481134,2.47563463],t.n)
+B.QX=s([5.62945551,2.72948597],t.n)
+B.Ri=s([6.43023796,2.98020421],t.n)
+B.tx=s([B.Rh,B.PS,B.SN,B.SV,B.QS,B.R3,B.S0,B.Rs,B.RP,B.QX,B.Ri],t.zg)
+B.QO=s([5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5],t.t)
+B.QQ=s(["Arial"],t.s)
+B.QR=s([B.le,B.lf],A.ap("E<AR>"))
+B.QT=s(["-apple-system","BlinkMacSystemFont"],t.s)
+B.QU=s(["Furniture Design & Production","Interior Design Consult","E-design Consult"],t.s)
 B.ty=s([0,1,2,3,4,4,5,5,6,6,6,6,7,7,7,7,8,8,8,8,8,8,8,8,9,9,9,9,9,9,9,9,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,13,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,0,0,16,17,18,18,19,19,20,20,20,20,21,21,21,21,22,22,22,22,22,22,22,22,23,23,23,23,23,23,23,23,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29,29],t.t)
 B.tz=s(["BlinkMacSystemFont"],t.s)
-B.QX=s([18,15,10,12,15,18,15,12,12],t.n)
+B.QW=s([18,15,10,12,15,18,15,12,12],t.n)
 B.JW=new A.F(1,0.2627450980392157,0.17647058823529413,0.0784313725490196,B.j)
 B.zb=new A.j(12,12)
 B.HV=new A.bF(0,B.a9,B.JW,B.zb,0)
-B.R_=s([B.HV],t.F)
-B.R6=s(["Noto Color Emoji","Noto Sans Symbols","Noto Sans SC","Noto Sans TC","Noto Sans HK","Noto Sans JP","Noto Sans KR"],t.s)
+B.QZ=s([B.HV],t.F)
+B.R5=s(["Noto Color Emoji","Noto Sans Symbols","Noto Sans SC","Noto Sans TC","Noto Sans HK","Noto Sans JP","Noto Sans KR"],t.s)
 B.tA=s([0,1,2,3,4,5,6,7,8,8,9,9,10,10,11,11,12,12,12,12,13,13,13,13,14,14,14,14,15,15,15,15,16,16,16,16,16,16,16,16,17,17,17,17,17,17,17,17,18,18,18,18,18,18,18,18,19,19,19,19,19,19,19,19,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,21,21,21,21,21,21,21,21,21,21,21,21,21,21,21,21,22,22,22,22,22,22,22,22,22,22,22,22,22,22,22,22,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,23,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,28],t.t)
-B.R8=s([1116352408,1899447441,3049323471,3921009573,961987163,1508970993,2453635748,2870763221,3624381080,310598401,607225278,1426881987,1925078388,2162078206,2614888103,3248222580,3835390401,4022224774,264347078,604807628,770255983,1249150122,1555081692,1996064986,2554220882,2821834349,2952996808,3210313671,3336571891,3584528711,113926993,338241895,666307205,773529912,1294757372,1396182291,1695183700,1986661051,2177026350,2456956037,2730485921,2820302411,3259730800,3345764771,3516065817,3600352804,4094571909,275423344,430227734,506948616,659060556,883997877,958139571,1322822218,1537002063,1747873779,1955562222,2024104815,2227730452,2361852424,2428436474,2756734187,3204031479,3329325298],t.t)
+B.R7=s([1116352408,1899447441,3049323471,3921009573,961987163,1508970993,2453635748,2870763221,3624381080,310598401,607225278,1426881987,1925078388,2162078206,2614888103,3248222580,3835390401,4022224774,264347078,604807628,770255983,1249150122,1555081692,1996064986,2554220882,2821834349,2952996808,3210313671,3336571891,3584528711,113926993,338241895,666307205,773529912,1294757372,1396182291,1695183700,1986661051,2177026350,2456956037,2730485921,2820302411,3259730800,3345764771,3516065817,3600352804,4094571909,275423344,430227734,506948616,659060556,883997877,958139571,1322822218,1537002063,1747873779,1955562222,2024104815,2227730452,2361852424,2428436474,2756734187,3204031479,3329325298],t.t)
 B.jF=s([0,0,0,0,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13],t.t)
 B.Gi=new A.ix("",6,"userDeleted")
 B.tB=s([B.eI,B.fS,B.dX,B.eJ,B.fT,B.lg,B.Gi,B.pl],A.ap("E<ix>"))
 B.a1X=new A.hG("Amina Wambui","Homeowner, Karen Nairobi",5,"The BOSIBORI sofa is stunning! The spring cushions provide incredible comfort and the contemporary African proportion fits our living room seamlessly.","02.20.25")
 B.a1Y=new A.hG("David Ochieng","Architectural Director, Nairobi Studio",5,"Sage Studio produces the highest quality custom furniture in Kenya. Their attention to detail, fabric variety, and wood joinery is world class.","01.15.25")
-B.Rf=s([B.a1X,B.a1Y],A.ap("E<hG>"))
+B.Re=s([B.a1X,B.a1Y],A.ap("E<hG>"))
 B.tC=s(["Services","Opening Hours: 09:00 - 17:00 EAT","Kamakis, Ruiru (HQ)"],t.s)
 B.tD=s(["Our Story","Contemporary African Proportions","Crafted in Kenya"],t.s)
 B.jG=s([12,8,140,8,76,8,204,8,44,8,172,8,108,8,236,8,28,8,156,8,92,8,220,8,60,8,188,8,124,8,252,8,2,8,130,8,66,8,194,8,34,8,162,8,98,8,226,8,18,8,146,8,82,8,210,8,50,8,178,8,114,8,242,8,10,8,138,8,74,8,202,8,42,8,170,8,106,8,234,8,26,8,154,8,90,8,218,8,58,8,186,8,122,8,250,8,6,8,134,8,70,8,198,8,38,8,166,8,102,8,230,8,22,8,150,8,86,8,214,8,54,8,182,8,118,8,246,8,14,8,142,8,78,8,206,8,46,8,174,8,110,8,238,8,30,8,158,8,94,8,222,8,62,8,190,8,126,8,254,8,1,8,129,8,65,8,193,8,33,8,161,8,97,8,225,8,17,8,145,8,81,8,209,8,49,8,177,8,113,8,241,8,9,8,137,8,73,8,201,8,41,8,169,8,105,8,233,8,25,8,153,8,89,8,217,8,57,8,185,8,121,8,249,8,5,8,133,8,69,8,197,8,37,8,165,8,101,8,229,8,21,8,149,8,85,8,213,8,53,8,181,8,117,8,245,8,13,8,141,8,77,8,205,8,45,8,173,8,109,8,237,8,29,8,157,8,93,8,221,8,61,8,189,8,125,8,253,8,19,9,275,9,147,9,403,9,83,9,339,9,211,9,467,9,51,9,307,9,179,9,435,9,115,9,371,9,243,9,499,9,11,9,267,9,139,9,395,9,75,9,331,9,203,9,459,9,43,9,299,9,171,9,427,9,107,9,363,9,235,9,491,9,27,9,283,9,155,9,411,9,91,9,347,9,219,9,475,9,59,9,315,9,187,9,443,9,123,9,379,9,251,9,507,9,7,9,263,9,135,9,391,9,71,9,327,9,199,9,455,9,39,9,295,9,167,9,423,9,103,9,359,9,231,9,487,9,23,9,279,9,151,9,407,9,87,9,343,9,215,9,471,9,55,9,311,9,183,9,439,9,119,9,375,9,247,9,503,9,15,9,271,9,143,9,399,9,79,9,335,9,207,9,463,9,47,9,303,9,175,9,431,9,111,9,367,9,239,9,495,9,31,9,287,9,159,9,415,9,95,9,351,9,223,9,479,9,63,9,319,9,191,9,447,9,127,9,383,9,255,9,511,9,0,7,64,7,32,7,96,7,16,7,80,7,48,7,112,7,8,7,72,7,40,7,104,7,24,7,88,7,56,7,120,7,4,7,68,7,36,7,100,7,20,7,84,7,52,7,116,7,3,8,131,8,67,8,195,8,35,8,163,8,99,8,227,8],t.t)
@@ -113813,7 +113813,7 @@ B.bC=new A.fF(7,"suffixIcon")
 B.cM=new A.fF(8,"helperError")
 B.cN=new A.fF(9,"counter")
 B.dS=new A.fF(10,"container")
-B.Rl=s([B.bw,B.bO,B.aP,B.bW,B.bX,B.bY,B.aJ,B.bC,B.cM,B.cN,B.dS],A.ap("E<fF>"))
+B.Rk=s([B.bw,B.bO,B.aP,B.bW,B.bX,B.bY,B.aJ,B.bC,B.cM,B.cN,B.dS],A.ap("E<fF>"))
 B.TU=new A.ko("en",null,"US")
 B.n4=s([B.TU],t.ss)
 B.tF=s([0,41,61,101,131,181,251,301,360],t.n)
@@ -113827,7 +113827,7 @@ B.tG=s([B.a8W,B.a90,B.a8Z,B.a9_,B.a8Y,B.a8X],A.ap("E<nZ>"))
 B.JU=new A.F(1,0.23529411764705882,0.1568627450980392,0.050980392156862744,B.j)
 B.WJ=new A.j(2,2)
 B.a_Q=new A.kD(B.JU,B.WJ,0)
-B.Rs=s([B.a_Q],t.kO)
+B.Rr=s([B.a_Q],t.kO)
 B.tH=s([0,21,51,121,151,191,271,321,360],t.n)
 B.a6J=new A.em("All Products",null,null,null,null,null,null,null,null,null)
 B.Ly=new A.fR("ALL",B.a6J,B.da,null,t.b7)
@@ -113835,32 +113835,32 @@ B.a6D=new A.em("In Stock / Active",null,null,null,null,null,null,null,null,null)
 B.Lw=new A.fR("ACTIVE",B.a6D,B.da,null,t.b7)
 B.a6P=new A.em("Taken Down / Out of Stock",null,null,null,null,null,null,null,null,null)
 B.Lx=new A.fR("HIDDEN",B.a6P,B.da,null,t.b7)
-B.RB=s([B.Ly,B.Lw,B.Lx],t.FG)
+B.RA=s([B.Ly,B.Lw,B.Lx],t.FG)
 B.GL=new A.Oc(2,"outer")
 B.qm=new A.F(0.09803921568627451,0,0,0,B.j)
 B.l=new A.j(0,0)
 B.HA=new A.bF(0.2,B.GL,B.qm,B.l,11)
-B.RJ=s([B.HA],t.F)
+B.RI=s([B.HA],t.F)
 B.Fb=new A.GJ(0,"left")
 B.Fc=new A.GJ(1,"right")
-B.RP=s([B.Fb,B.Fc],A.ap("E<GJ>"))
+B.RO=s([B.Fb,B.Fc],A.ap("E<GJ>"))
 B.aw=new A.GW(0,"upstream")
-B.RR=s([B.aw,B.q],A.ap("E<GW>"))
+B.RQ=s([B.aw,B.q],A.ap("E<GW>"))
 B.aX=new A.H0(0,"rtl")
 B.ar=new A.H0(1,"ltr")
 B.n6=s([B.aX,B.ar],A.ap("E<H0>"))
 B.MH=new A.li(0,"verified")
 B.MI=new A.li(1,"unverified")
-B.RS=s([B.MH,B.MI,B.rw],A.ap("E<li>"))
+B.RR=s([B.MH,B.MI,B.rw],A.ap("E<li>"))
 B.Jb=new A.vD(0,"auto")
 B.Jc=new A.vD(1,"full")
 B.Jd=new A.vD(2,"chromium")
-B.RY=s([B.Jb,B.Jc,B.Jd],A.ap("E<vD>"))
+B.RX=s([B.Jb,B.Jc,B.Jd],A.ap("E<vD>"))
 B.dT=new A.kS(0,"leading")
 B.cv=new A.kS(1,"title")
 B.dU=new A.kS(2,"subtitle")
 B.fP=new A.kS(3,"trailing")
-B.S_=s([B.dT,B.cv,B.dU,B.fP],A.ap("E<kS>"))
+B.RZ=s([B.dT,B.cv,B.dU,B.fP],A.ap("E<kS>"))
 B.a1p=new A.xW(0,"tiktok")
 B.a1m=new A.lP(B.a1p,"TikTok","https://www.tiktok.com/@sagestudio.ke?_r=1&_t=ZS-9BfWeylJHGB")
 B.a1q=new A.xW(1,"instagram")
@@ -113869,140 +113869,140 @@ B.a1r=new A.xW(2,"facebook")
 B.a1l=new A.lP(B.a1r,"Facebook","https://www.facebook.com/sagestudio.ke")
 B.a1s=new A.xW(3,"youtube")
 B.a1k=new A.lP(B.a1s,"YouTube","https://www.youtube.com/@sagestudio.254")
-B.S3=s([B.a1m,B.a1j,B.a1l,B.a1k],A.ap("E<lP>"))
+B.S2=s([B.a1m,B.a1j,B.a1l,B.a1k],A.ap("E<lP>"))
 B.Tg=s(["Moses - Carpentry","Caleb - Upholstery","George - Finishing","Josephat - Finishing"],t.s)
-B.SP=s(["The Makers: Moses (Carpentry), Caleb (Upholstery), George (Finishing), Josephat (Finishing)",u.T,"Price: KSH 186,500 / USD 1,441","CODE: SS-002",u.P],t.s)
-B.Di=new A.aU("ss-rah-001","SS-002","the RAHA sofa","U-shape",186500,1441,null,null,null,null,"assets/images/products/raha_ushape.jpg","assets/images/products/raha_ushape.jpg","SOFAS","the RAHA clan",u.cz,"U-shape","Expansive Modular U-Shape","Pocket springs & density foam","",B.Tg,B.hs,"","",u.P,B.SP,!0,!0,0)
+B.SO=s(["The Makers: Moses (Carpentry), Caleb (Upholstery), George (Finishing), Josephat (Finishing)",u.T,"Price: KSH 186,500 / USD 1,441","CODE: SS-002",u.P],t.s)
+B.Di=new A.aU("ss-rah-001","SS-002","the RAHA sofa","U-shape",186500,1441,null,null,null,null,"assets/images/products/raha_ushape.jpg","assets/images/products/raha_ushape.jpg","SOFAS","the RAHA clan",u.cz,"U-shape","Expansive Modular U-Shape","Pocket springs & density foam","",B.Tg,B.hs,"","",u.P,B.SO,!0,!0,0)
 B.n3=s(["Moses - Carpentry","Caleb - Upholstery","George - Finishing","Josphat - Finishing"],t.s)
-B.T6=s([u.b_,u.T,"Price: KSH 150,800 / USD 1,165",u.P],t.s)
-B.CX=new A.aU("ss-rah-002","SS-RAH-002","the RAHA sofa","L-shape",150800,1165,null,null,null,null,"assets/images/products/raha_lshape.jpg","assets/images/products/raha_lshape.jpg","SOFAS","the RAHA clan","Created around the simple pleasure of being at home, the Raha Sofa in L-shape configuration is generous in form and designed for effortless comfort. Layered seating inviting long conversations and slow afternoons.","L-shape","L-Shape Sectional","Pocket springs & density foam","",B.n3,B.hs,"","",u.P,B.T6,!0,!0,0)
+B.T5=s([u.b_,u.T,"Price: KSH 150,800 / USD 1,165",u.P],t.s)
+B.CX=new A.aU("ss-rah-002","SS-RAH-002","the RAHA sofa","L-shape",150800,1165,null,null,null,null,"assets/images/products/raha_lshape.jpg","assets/images/products/raha_lshape.jpg","SOFAS","the RAHA clan","Created around the simple pleasure of being at home, the Raha Sofa in L-shape configuration is generous in form and designed for effortless comfort. Layered seating inviting long conversations and slow afternoons.","L-shape","L-Shape Sectional","Pocket springs & density foam","",B.n3,B.hs,"","",u.P,B.T5,!0,!0,0)
 B.PN=s([u.b_,u.T,"Price: KSH 164,320 / USD 1,270","CODE: SS-002",u.P],t.s)
 B.D7=new A.aU("ss-rah-003","SS-002","the RAHA sofa","3 + 2 seater",164320,1270,null,null,null,null,"assets/images/products/raha_3plus2.jpg","assets/images/products/raha_3plus2.jpg","SOFAS","the RAHA clan","The Raha 3 + 2 seater suite is created for generous living and effortless entertaining. Built with kiln-dried hardwood, deep pocket springs, and rich bespoke upholstery.","3 + 2 seater","3-Seater + 2-Seater Suite","Pocket springs & density foam","",B.n3,B.hs,"","",u.P,B.PN,!0,!0,0)
-B.S5=s(["The Crafters: Moses (Carpentry), Caleb (Upholstery), George (Finishing), Josphat (Finishing)",u.T,"Price: KSH 68,000 / USD 525",u.P],t.s)
-B.DC=new A.aU("ss-rah-004","SS-RAH-004","the RAHA sofa","2 part sofa seater",68e3,525,null,null,null,null,"assets/images/products/raha_2part.jpg","assets/images/products/raha_2part.jpg","SOFAS","the RAHA clan","Designed around the simple pleasure of being at home, with modular flexibility and deep cushioned comfort.","2 part sofa seater","2-Part Modular Seater","Pocket springs & density foam","",B.n3,B.hs,"","",u.P,B.S5,!0,!0,0)
+B.S4=s(["The Crafters: Moses (Carpentry), Caleb (Upholstery), George (Finishing), Josphat (Finishing)",u.T,"Price: KSH 68,000 / USD 525",u.P],t.s)
+B.DC=new A.aU("ss-rah-004","SS-RAH-004","the RAHA sofa","2 part sofa seater",68e3,525,null,null,null,null,"assets/images/products/raha_2part.jpg","assets/images/products/raha_2part.jpg","SOFAS","the RAHA clan","Designed around the simple pleasure of being at home, with modular flexibility and deep cushioned comfort.","2 part sofa seater","2-Part Modular Seater","Pocket springs & density foam","",B.n3,B.hs,"","",u.P,B.S4,!0,!0,0)
 B.n7=s(["Moses - Carpentry","Peter - Upholstery","Caleb - Upholstery","George - Finishing"],t.s)
 B.jE=s(["Kiln-dried hardwood","Pocket springs","Webbing","Density foam","Fibre","Lush fabric"],t.s)
 B.Th=s([u.l,u.B,"Price: KSH 73,080 / USD 565",u.P],t.s)
 B.Dg=new A.aU("ss-kiv-001","SS-KIV-001","the KIVULI sofa","1 seater",73080,565,null,null,null,null,u.x,u.x,"SOFAS","the KIVULI clan",u.Y,"1 seater","Single Lounge Seater","Pocket springs & density foam","",B.n7,B.jE,"","",u.P,B.Th,!0,!0,0)
-B.SK=s([u.l,u.B,"Price: KSH 54,500 / USD 422",u.P],t.s)
-B.D8=new A.aU("ss-kay-001","SS-KAY-001","the KAYA sofa","1 seater",54500,422,null,null,null,null,"assets/images/products/kaya_sofa.jpg","assets/images/products/kaya_sofa.jpg","SOFAS","the KAYA clan",u.cE,"1 seater","Curved Lounge Seater","Pocket springs & density foam","",B.n7,B.jE,"","",u.P,B.SK,!0,!0,0)
+B.SJ=s([u.l,u.B,"Price: KSH 54,500 / USD 422",u.P],t.s)
+B.D8=new A.aU("ss-kay-001","SS-KAY-001","the KAYA sofa","1 seater",54500,422,null,null,null,null,"assets/images/products/kaya_sofa.jpg","assets/images/products/kaya_sofa.jpg","SOFAS","the KAYA clan",u.cE,"1 seater","Curved Lounge Seater","Pocket springs & density foam","",B.n7,B.jE,"","",u.P,B.SJ,!0,!0,0)
 B.dD=s(["Kiln-dried hardwood","Pocket springs","Webbing","Density foam","Lush fabric"],t.s)
-B.R1=s([u.l,u.v,"Price: KSH 37,600 / USD 290","CODE: SS-023",u.P],t.s)
-B.Dc=new A.aU("ss-ima-023","SS-023","the IMARA chair","1 seater",37600,290,null,null,null,null,"assets/images/products/imara_chair.jpg","assets/images/products/imara_chair.jpg","SOFAS","the IMARA clan",u.dW,"1 seater","Exposed Hardwood Accent Chair","Pocket springs & density foam","",B.n7,B.dD,"","",u.P,B.R1,!0,!0,0)
+B.R0=s([u.l,u.v,"Price: KSH 37,600 / USD 290","CODE: SS-023",u.P],t.s)
+B.Dc=new A.aU("ss-ima-023","SS-023","the IMARA chair","1 seater",37600,290,null,null,null,null,"assets/images/products/imara_chair.jpg","assets/images/products/imara_chair.jpg","SOFAS","the IMARA clan",u.dW,"1 seater","Exposed Hardwood Accent Chair","Pocket springs & density foam","",B.n7,B.dD,"","",u.P,B.R0,!0,!0,0)
 B.dC=s(["Moses - Carpentry & Finishing","Peter - Upholstery","Caleb - Upholstery"],t.s)
-B.T5=s([u.G,u.B,"Price: KSH 15,600 / USD 121","CODE: SS-012",u.P],t.s)
-B.Dp=new A.aU("ss-ash-001","SS-012","the ASHA","1 seater",15600,121,null,null,null,null,"assets/images/products/asha_1seater.jpg","assets/images/products/asha_1seater.jpg","SOFAS","the ASHA clan",u.Y,"1 seater","Sculpted 1 Seater","Pocket springs & density foam","",B.dC,B.jE,"","",u.P,B.T5,!0,!0,0)
+B.T4=s([u.G,u.B,"Price: KSH 15,600 / USD 121","CODE: SS-012",u.P],t.s)
+B.Dp=new A.aU("ss-ash-001","SS-012","the ASHA","1 seater",15600,121,null,null,null,null,"assets/images/products/asha_1seater.jpg","assets/images/products/asha_1seater.jpg","SOFAS","the ASHA clan",u.Y,"1 seater","Sculpted 1 Seater","Pocket springs & density foam","",B.dC,B.jE,"","",u.P,B.T4,!0,!0,0)
 B.T8=s(["Moses - Carpentry","Caleb - Upholstery & Finishing"],t.s)
 B.Tl=s(["Made by: Moses (Carpentry), Caleb (Upholstery & Finishing)",u.B,"Price: KSH 12,528 / USD 97","CODE: SS-012",u.P],t.s)
 B.D4=new A.aU("ss-ash-002","SS-012","the ASHA","ottoman",12528,97,null,null,null,null,"assets/images/products/asha_ottoman.jpg","assets/images/products/asha_ottoman.jpg","SOFAS","the ASHA clan",u.Y,"ottoman","Upholstered Ottoman","Pocket springs & density foam","",B.T8,B.jE,"","",u.P,B.Tl,!0,!0,0)
-B.RA=s([u.G,u.v,"Price: KSH 21,300 / USD 165","CODE: SS-020",u.P],t.s)
-B.D6=new A.aU("ss-boi-020","SS-020","the BOISABY","1 seater",21300,165,null,null,null,null,u.Z,u.Z,"SOFAS","the BOISABY",u.Y,"1 seater","Curved Accent 1 Seater","Pocket springs & density foam","",B.dC,B.dD,"","",u.P,B.RA,!0,!0,0)
+B.Rz=s([u.G,u.v,"Price: KSH 21,300 / USD 165","CODE: SS-020",u.P],t.s)
+B.D6=new A.aU("ss-boi-020","SS-020","the BOISABY","1 seater",21300,165,null,null,null,null,u.Z,u.Z,"SOFAS","the BOISABY",u.Y,"1 seater","Curved Accent 1 Seater","Pocket springs & density foam","",B.dC,B.dD,"","",u.P,B.Rz,!0,!0,0)
 B.Tc=s([u.G,u.v,"Price: KSH 60,320 / USD 466","CODE: SS-020",u.P],t.s)
 B.De=new A.aU("ss-zol-020","SS-020","the ZOLA","1 seater",60320,466,null,null,null,null,"assets/images/products/zola_1seater.jpg","assets/images/products/zola_1seater.jpg","SOFAS","the ZOLA clan",u.eC,"1 seater","Sculptural Accent 1 Seater","Pocket springs & density foam","",B.dC,B.dD,"","",u.P,B.Tc,!0,!0,0)
 B.tR=s([u.a,u.v,"Wood Type: Meru Oak /Mango Wood","Size: L: 100cm W: 35cm H: 100cm","Price: KSH 36,500 / USD 283","CODE: SS-031",u.P],t.s)
 B.Dt=new A.aU("ss-hib-001","SS-031","the HIBO","console table",36500,283,null,null,null,null,u.h,u.h,"DINING & SEATING","the HIBO clan",u.D,"L: 100cm W: 35cm H: 100cm","L: 100cm W: 35cm H: 100cm","Pocket springs & density foam","",B.dC,B.dD,"Meru Oak /Mango Wood","L: 100cm W: 35cm H: 100cm",u.P,B.tR,!0,!0,0)
-B.RD=s([u.a,u.v,"Wood Type: Meru Oak /Mango Wood","Size: L: 40cm W: 25cm H: 50cm","Price: KSH 16,500 / USD 128","CODE: SS-031",u.P],t.s)
-B.D9=new A.aU("ss-hib-002","SS-031","the HIBO","side table I",16500,128,null,null,null,null,u.J,u.J,"DINING & SEATING","the HIBO clan",u.D,"L: 40cm W: 25cm H: 50cm","L: 40cm W: 25cm H: 50cm","Pocket springs & density foam","",B.dC,B.dD,"Meru Oak /Mango Wood","L: 40cm W: 25cm H: 50cm",u.P,B.RD,!0,!0,0)
-B.R7=s(["Kiln-dried hardwood","Polished Metal"],t.s)
+B.RC=s([u.a,u.v,"Wood Type: Meru Oak /Mango Wood","Size: L: 40cm W: 25cm H: 50cm","Price: KSH 16,500 / USD 128","CODE: SS-031",u.P],t.s)
+B.D9=new A.aU("ss-hib-002","SS-031","the HIBO","side table I",16500,128,null,null,null,null,u.J,u.J,"DINING & SEATING","the HIBO clan",u.D,"L: 40cm W: 25cm H: 50cm","L: 40cm W: 25cm H: 50cm","Pocket springs & density foam","",B.dC,B.dD,"Meru Oak /Mango Wood","L: 40cm W: 25cm H: 50cm",u.P,B.RC,!0,!0,0)
+B.R6=s(["Kiln-dried hardwood","Polished Metal"],t.s)
 B.Tu=s([u.a,"Materials: Kiln-dried hardwood, Polished Metal","Wood Type: Meru Oak /Mango Wood","Size: L: 40cm W: 25cm H: 50cm","Price: KSH 15,100 / USD 117","CODE: SS-025",u.P],t.s)
-B.D1=new A.aU("ss-hib-003","SS-025","the HIBO","side table II",15100,117,null,null,null,null,u.eq,u.eq,"DINING & SEATING","the HIBO clan",u.D,"L: 40cm W: 25cm H: 50cm","L: 40cm W: 25cm H: 50cm","Pocket springs & density foam","",B.dC,B.R7,"Meru Oak /Mango Wood","L: 40cm W: 25cm H: 50cm",u.P,B.Tu,!0,!0,0)
+B.D1=new A.aU("ss-hib-003","SS-025","the HIBO","side table II",15100,117,null,null,null,null,u.eq,u.eq,"DINING & SEATING","the HIBO clan",u.D,"L: 40cm W: 25cm H: 50cm","L: 40cm W: 25cm H: 50cm","Pocket springs & density foam","",B.dC,B.R6,"Meru Oak /Mango Wood","L: 40cm W: 25cm H: 50cm",u.P,B.Tu,!0,!0,0)
 B.fj=s(["George - Carpentry","Josephat - Finishing"],t.s)
 B.nd=s(["Kiln-dried hardwood","Matte/Glossy Wood Finish"],t.s)
 B.Ts=s([u.k,u.I,"Wood Type: Meru Oak /Mango Wood","Price: KSH 85,000 King | 73,000 Queen / USD 657 King | 565 Queen","CODE: SS-061",u.P],t.s)
 B.DB=new A.aU("ss-hib-004","SS-061","the HIBO","bed",73e3,565,null,null,"85,000 King | 73,000 Queen","657 King | 565 Queen","assets/images/products/hibo_bed.jpg","assets/images/products/hibo_bed.jpg","DINING & SEATING","the HIBO clan",u.D,"King | Queen","King / Queen","Pocket springs & density foam","",B.fj,B.nd,"Meru Oak /Mango Wood","",u.P,B.Ts,!0,!0,0)
 B.tQ=s(["Mango wood"],t.s)
-B.SN=s([u.k,"Materials: Mango wood","Wood Type: Meru Oak /Mango Wood","Size: L:40cm x W:30cm x H:60cm","Price: KSH 15,500 / USD 121","CODE: SS-083",u.P],t.s)
-B.Dh=new A.aU("ss-hib-005","SS-083","the HIBO","bedside table",15500,121,null,null,null,null,u.ap,u.ap,"DINING & SEATING","the HIBO clan",u.D,"L:40cm x W:30cm x H:60cm","L:40cm x W:30cm x H:60cm","Pocket springs & density foam","",B.fj,B.tQ,"Meru Oak /Mango Wood","L:40cm x W:30cm x H:60cm",u.P,B.SN,!0,!0,0)
+B.SM=s([u.k,"Materials: Mango wood","Wood Type: Meru Oak /Mango Wood","Size: L:40cm x W:30cm x H:60cm","Price: KSH 15,500 / USD 121","CODE: SS-083",u.P],t.s)
+B.Dh=new A.aU("ss-hib-005","SS-083","the HIBO","bedside table",15500,121,null,null,null,null,u.ap,u.ap,"DINING & SEATING","the HIBO clan",u.D,"L:40cm x W:30cm x H:60cm","L:40cm x W:30cm x H:60cm","Pocket springs & density foam","",B.fj,B.tQ,"Meru Oak /Mango Wood","L:40cm x W:30cm x H:60cm",u.P,B.SM,!0,!0,0)
 B.TC=s([u.a,u.I,"Wood Type: Meru Oak /Mango Wood","Size: L: 180cm W: 40cm H: 50cm","Price: KSH 55,800 / USD 432","CODE: SS-036",u.P],t.s)
 B.DF=new A.aU("ss-hib-006","SS-036","the HIBO","tv stand",55800,432,null,null,null,null,"assets/images/products/hibo_tv_stand.jpg","assets/images/products/hibo_tv_stand.jpg","DINING & SEATING","the HIBO clan",u.D,"L: 180cm W: 40cm H: 50cm","L: 180cm W: 40cm H: 50cm","Pocket springs & density foam","",B.dC,B.nd,"Meru Oak /Mango Wood","L: 180cm W: 40cm H: 50cm",u.P,B.TC,!0,!0,0)
 B.Db=new A.aU("ss-hib-007","SS-031","the HIBO","entryway table",36500,283,null,null,null,null,u.bk,u.bk,"DINING & SEATING","the HIBO clan",u.D,"L: 100cm W: 35cm H: 100cm","L: 100cm W: 35cm H: 100cm","Pocket springs & density foam","",B.dC,B.dD,"Meru Oak /Mango Wood","L: 100cm W: 35cm H: 100cm",u.P,B.tR,!0,!0,0)
 B.PD=s([u.k,"Materials: Mango wood","Wood Type: Meru Oak /Mango Wood","Size: L:120cm x W:50cm x H:75cm","Price: KSH 30,200 / USD 234","CODE: SS-083",u.P],t.s)
 B.Dd=new A.aU("ss-hib-008","SS-083","the HIBO","desk",30200,234,null,null,null,null,"assets/images/products/hibo_desk.jpg","assets/images/products/hibo_desk.jpg","DINING & SEATING","the HIBO clan",u.D,"L:120cm x W:50cm x H:75cm","L:120cm x W:50cm x H:75cm","Pocket springs & density foam","",B.fj,B.tQ,"Meru Oak /Mango Wood","L:120cm x W:50cm x H:75cm",u.P,B.PD,!0,!0,0)
-B.Sd=s([u.k,u.I,"Wood Type: Meru Oak /Mango Wood","Size: D: 120cm H: 75cm","Price: KSH 56,300 / USD 435","CODE: SS-036",u.P],t.s)
-B.D5=new A.aU("ss-hib-009","SS-036","the HIBO","dining table",56300,435,null,null,null,null,u.ae,u.ae,"DINING & SEATING","the HIBO clan",u.D,"D: 120cm H: 75cm","D: 120cm H: 75cm","Pocket springs & density foam","",B.fj,B.nd,"Meru Oak /Mango Wood","D: 120cm H: 75cm",u.P,B.Sd,!0,!0,0)
-B.SU=s([u.k,u.v,"Wood Type: Meru Oak /Mango Wood","Size: L: 40cm W:30cm H: 65cm","Price: KSH 19,500 / USD 151","CODE: SS-036",u.P],t.s)
-B.DN=new A.aU("ss-hib-010","SS-036","the HIBO","stool",19500,151,null,null,null,null,"assets/images/products/hibo_stool.jpg","assets/images/products/hibo_stool.jpg","DINING & SEATING","the HIBO clan",u.D,"L: 40cm W:30cm H: 65cm","L: 40cm W:30cm H: 65cm","Pocket springs & density foam","",B.fj,B.dD,"Meru Oak /Mango Wood","L: 40cm W:30cm H: 65cm",u.P,B.SU,!0,!0,0)
-B.SR=s(["Geroge - Carpentry","Josephat - Finishing"],t.s)
-B.RE=s(["Made by: Geroge - Carpentry, Josephat - Finishing",u.v,"Wood Type: Mango Wood","Size: W: 40cm H: 160cm | L: 60cm(inner) 80cm (outer)","Price: KSH 42,300 / USD 327","CODE: SS-091",u.P],t.s)
-B.DA=new A.aU("ss-hib-011","SS-091","the HIBO","body mirror",42300,327,null,null,null,null,u.ei,u.ei,"OBJECTS & MIRRORS","the HIBO clan",u.D,"W: 40cm H: 160cm","L: 60cm(inner) 80cm (outer)","Pocket springs & density foam","",B.SR,B.dD,"Mango Wood","W: 40cm H: 160cm\nL: 60cm(inner) 80cm (outer)",u.P,B.RE,!0,!0,0)
-B.Sb=s(["Mango wood","Leather","Brass Handle"],t.s)
-B.Rr=s([u.k,"Materials: Mango wood, Leather, Brass Handle","Wood Type: Meru Oak /Mango Wood","Size: D: 120cm H: 75cm","Price: KSH 10,300 / USD 80","CODE: SS-036",u.P],t.s)
-B.DI=new A.aU("ss-hib-012","SS-036","the HIBO","key holder",10300,80,null,null,null,null,u.dT,u.dT,"OBJECTS & MIRRORS","the HIBO clan",u.D,"D: 120cm H: 75cm","D: 120cm H: 75cm","Pocket springs & density foam","",B.fj,B.Sb,"Meru Oak /Mango Wood","D: 120cm H: 75cm",u.P,B.Rr,!0,!0,0)
-B.Rp=s(["George - Carpentry","Moses & Josephat - Finishing"],t.s)
-B.RN=s(["Mango wood","Brass Handles"],t.s)
+B.Sc=s([u.k,u.I,"Wood Type: Meru Oak /Mango Wood","Size: D: 120cm H: 75cm","Price: KSH 56,300 / USD 435","CODE: SS-036",u.P],t.s)
+B.D5=new A.aU("ss-hib-009","SS-036","the HIBO","dining table",56300,435,null,null,null,null,u.ae,u.ae,"DINING & SEATING","the HIBO clan",u.D,"D: 120cm H: 75cm","D: 120cm H: 75cm","Pocket springs & density foam","",B.fj,B.nd,"Meru Oak /Mango Wood","D: 120cm H: 75cm",u.P,B.Sc,!0,!0,0)
+B.ST=s([u.k,u.v,"Wood Type: Meru Oak /Mango Wood","Size: L: 40cm W:30cm H: 65cm","Price: KSH 19,500 / USD 151","CODE: SS-036",u.P],t.s)
+B.DN=new A.aU("ss-hib-010","SS-036","the HIBO","stool",19500,151,null,null,null,null,"assets/images/products/hibo_stool.jpg","assets/images/products/hibo_stool.jpg","DINING & SEATING","the HIBO clan",u.D,"L: 40cm W:30cm H: 65cm","L: 40cm W:30cm H: 65cm","Pocket springs & density foam","",B.fj,B.dD,"Meru Oak /Mango Wood","L: 40cm W:30cm H: 65cm",u.P,B.ST,!0,!0,0)
+B.SQ=s(["Geroge - Carpentry","Josephat - Finishing"],t.s)
+B.RD=s(["Made by: Geroge - Carpentry, Josephat - Finishing",u.v,"Wood Type: Mango Wood","Size: W: 40cm H: 160cm | L: 60cm(inner) 80cm (outer)","Price: KSH 42,300 / USD 327","CODE: SS-091",u.P],t.s)
+B.DA=new A.aU("ss-hib-011","SS-091","the HIBO","body mirror",42300,327,null,null,null,null,u.ei,u.ei,"OBJECTS & MIRRORS","the HIBO clan",u.D,"W: 40cm H: 160cm","L: 60cm(inner) 80cm (outer)","Pocket springs & density foam","",B.SQ,B.dD,"Mango Wood","W: 40cm H: 160cm\nL: 60cm(inner) 80cm (outer)",u.P,B.RD,!0,!0,0)
+B.Sa=s(["Mango wood","Leather","Brass Handle"],t.s)
+B.Rq=s([u.k,"Materials: Mango wood, Leather, Brass Handle","Wood Type: Meru Oak /Mango Wood","Size: D: 120cm H: 75cm","Price: KSH 10,300 / USD 80","CODE: SS-036",u.P],t.s)
+B.DI=new A.aU("ss-hib-012","SS-036","the HIBO","key holder",10300,80,null,null,null,null,u.dT,u.dT,"OBJECTS & MIRRORS","the HIBO clan",u.D,"D: 120cm H: 75cm","D: 120cm H: 75cm","Pocket springs & density foam","",B.fj,B.Sa,"Meru Oak /Mango Wood","D: 120cm H: 75cm",u.P,B.Rq,!0,!0,0)
+B.Ro=s(["George - Carpentry","Moses & Josephat - Finishing"],t.s)
+B.RM=s(["Mango wood","Brass Handles"],t.s)
 B.TP=s(["Made by: George - Carpentry, Moses & Josephat - Finishing","Materials: Mango wood, Brass Handles","Wood Type: Meru Oak /Mango Wood","Size: L: 35cm W: 25cm | L: 30cm W:20cm | L: 25cm W: 15cm","Price: KSH 12,700 / USD 98","CODE: SS-098",u.P],t.s)
-B.DK=new A.aU("ss-hib-013","SS-098","the HIBO","decorative trays",12700,98,null,null,null,null,u.g,u.g,"OBJECTS & MIRRORS","the HIBO clan",u.D,"L: 35cm W: 25cm | L: 30cm W:20cm | L: 25cm W: 15cm","Set of 3 Trays","Pocket springs & density foam","",B.Rp,B.RN,"Meru Oak /Mango Wood","L: 35cm W: 25cm\nL: 30cm W:20cm\nL: 25cm W: 15cm",u.P,B.TP,!0,!0,0)
+B.DK=new A.aU("ss-hib-013","SS-098","the HIBO","decorative trays",12700,98,null,null,null,null,u.g,u.g,"OBJECTS & MIRRORS","the HIBO clan",u.D,"L: 35cm W: 25cm | L: 30cm W:20cm | L: 25cm W: 15cm","Set of 3 Trays","Pocket springs & density foam","",B.Ro,B.RM,"Meru Oak /Mango Wood","L: 35cm W: 25cm\nL: 30cm W:20cm\nL: 25cm W: 15cm",u.P,B.TP,!0,!0,0)
 B.bH=s(["Sharon - Stitching","Mary - Finishing"],t.s)
 B.bI=s(["Cover & Insert","Cover only"],t.s)
 B.PR=s(["Category: PILLOWS \u2014 SANAA BY SAGE","Item: BROWN DIAMOND","QTY: 3","DESCRIPTION (Size/ Colour): 20*20","PRICING (Cover & Insert): KSH 2,650","PRICING (Cover only): KSH 2,200",u.p],t.s)
 B.Dm=new A.aU("ss-sel-001","SS-SEL-001","SANAA BY SAGE","BROWN DIAMOND",2650,20,2200,17,u.E,"20 (Cover & Insert) | 17 (Cover only)",u.H,u.H,"OBJECTS & MIRRORS","Sage Select",u.y,"20*20","Qty: 3","Pocket springs & density foam","",B.bH,B.bI,"","20*20 (Qty: 3)",u.m,B.PR,!0,!0,0)
-B.RO=s(["Category: PILLOWS \u2014 SANAA BY SAGE","Item: BEIGE &GREY","QTY: 3","DESCRIPTION (Size/ Colour): 20*20","PRICING (Cover & Insert): KSH 2,650","PRICING (Cover only): KSH 2,200",u.p],t.s)
-B.DL=new A.aU("ss-sel-002","SS-SEL-002","SANAA BY SAGE","BEIGE &GREY",2650,20,2200,17,u.E,"20 (Cover & Insert) | 17 (Cover only)",u.bq,u.bq,"OBJECTS & MIRRORS","Sage Select",u.y,"20*20","Qty: 3","Pocket springs & density foam","",B.bH,B.bI,"","20*20 (Qty: 3)",u.m,B.RO,!0,!0,0)
-B.S0=s(["Category: PILLOWS \u2014 SANAA BY SAGE","Item: TWEED PURPLE","QTY: 3","DESCRIPTION (Size/ Colour): 22*22","PRICING (Cover & Insert): KSH 3,000","PRICING (Cover only): KSH 2,300",u.p],t.s)
-B.DE=new A.aU("ss-sel-003","SS-SEL-003","SANAA BY SAGE","TWEED PURPLE",3000,23,2300,18,u.M,"23 (Cover & Insert) | 18 (Cover only)",u.eu,u.eu,"OBJECTS & MIRRORS","Sage Select",u.y,"22*22","Qty: 3","Pocket springs & density foam","",B.bH,B.bI,"","22*22 (Qty: 3)",u.bF,B.S0,!0,!0,0)
-B.QI=s(["Category: PILLOWS \u2014 SANAA BY SAGE","Item: TWEED PINK","QTY: 3","DESCRIPTION (Size/ Colour): 22*22","PRICING (Cover & Insert): KSH 3,000","PRICING (Cover only): KSH 2,300",u.p],t.s)
-B.DH=new A.aU("ss-sel-004","SS-SEL-004","SANAA BY SAGE","TWEED PINK",3000,23,2300,18,u.M,"23 (Cover & Insert) | 18 (Cover only)",u.ax,u.ax,"OBJECTS & MIRRORS","Sage Select",u.y,"22*22","Qty: 3","Pocket springs & density foam","",B.bH,B.bI,"","22*22 (Qty: 3)",u.bF,B.QI,!0,!0,0)
-B.S9=s(["Category: PILLOWS \u2014 SANAA BY SAGE","Item: CHECKERED PRINT","QTY: 2","DESCRIPTION (Size/ Colour): 18*18","PRICING (Cover & Insert): KSH 2,300","PRICING (Cover only): KSH 1,850",u.p],t.s)
-B.DO=new A.aU("ss-sel-005","SS-SEL-005","SANAA BY SAGE","CHECKERED PRINT",2300,18,1850,14,"2,300 (Cover & Insert) | 1,850 (Cover only)","18 (Cover & Insert) | 14 (Cover only)",u.c7,u.c7,"OBJECTS & MIRRORS","Sage Select",u.y,"18*18","Qty: 2","Pocket springs & density foam","",B.bH,B.bI,"","18*18 (Qty: 2)","Cover & Insert: KSH 2,300 | Cover only: KSH 1,850",B.S9,!0,!0,0)
+B.RN=s(["Category: PILLOWS \u2014 SANAA BY SAGE","Item: BEIGE &GREY","QTY: 3","DESCRIPTION (Size/ Colour): 20*20","PRICING (Cover & Insert): KSH 2,650","PRICING (Cover only): KSH 2,200",u.p],t.s)
+B.DL=new A.aU("ss-sel-002","SS-SEL-002","SANAA BY SAGE","BEIGE &GREY",2650,20,2200,17,u.E,"20 (Cover & Insert) | 17 (Cover only)",u.bq,u.bq,"OBJECTS & MIRRORS","Sage Select",u.y,"20*20","Qty: 3","Pocket springs & density foam","",B.bH,B.bI,"","20*20 (Qty: 3)",u.m,B.RN,!0,!0,0)
+B.S_=s(["Category: PILLOWS \u2014 SANAA BY SAGE","Item: TWEED PURPLE","QTY: 3","DESCRIPTION (Size/ Colour): 22*22","PRICING (Cover & Insert): KSH 3,000","PRICING (Cover only): KSH 2,300",u.p],t.s)
+B.DE=new A.aU("ss-sel-003","SS-SEL-003","SANAA BY SAGE","TWEED PURPLE",3000,23,2300,18,u.M,"23 (Cover & Insert) | 18 (Cover only)",u.eu,u.eu,"OBJECTS & MIRRORS","Sage Select",u.y,"22*22","Qty: 3","Pocket springs & density foam","",B.bH,B.bI,"","22*22 (Qty: 3)",u.bF,B.S_,!0,!0,0)
+B.QH=s(["Category: PILLOWS \u2014 SANAA BY SAGE","Item: TWEED PINK","QTY: 3","DESCRIPTION (Size/ Colour): 22*22","PRICING (Cover & Insert): KSH 3,000","PRICING (Cover only): KSH 2,300",u.p],t.s)
+B.DH=new A.aU("ss-sel-004","SS-SEL-004","SANAA BY SAGE","TWEED PINK",3000,23,2300,18,u.M,"23 (Cover & Insert) | 18 (Cover only)",u.ax,u.ax,"OBJECTS & MIRRORS","Sage Select",u.y,"22*22","Qty: 3","Pocket springs & density foam","",B.bH,B.bI,"","22*22 (Qty: 3)",u.bF,B.QH,!0,!0,0)
+B.S8=s(["Category: PILLOWS \u2014 SANAA BY SAGE","Item: CHECKERED PRINT","QTY: 2","DESCRIPTION (Size/ Colour): 18*18","PRICING (Cover & Insert): KSH 2,300","PRICING (Cover only): KSH 1,850",u.p],t.s)
+B.DO=new A.aU("ss-sel-005","SS-SEL-005","SANAA BY SAGE","CHECKERED PRINT",2300,18,1850,14,"2,300 (Cover & Insert) | 1,850 (Cover only)","18 (Cover & Insert) | 14 (Cover only)",u.c7,u.c7,"OBJECTS & MIRRORS","Sage Select",u.y,"18*18","Qty: 2","Pocket springs & density foam","",B.bH,B.bI,"","18*18 (Qty: 2)","Cover & Insert: KSH 2,300 | Cover only: KSH 1,850",B.S8,!0,!0,0)
 B.TM=s(["Category: PILLOWS \u2014 SANAA BY SAGE","Item: SAUSAGE PILLOW","QTY: 1","DESCRIPTION (Size/ Colour): 25*10","PRICING (Cover & Insert): KSH 2,900","PRICING (Cover only): KSH 2,200",u.p],t.s)
 B.Dv=new A.aU("ss-sel-006","SS-SEL-006","SANAA BY SAGE","SAUSAGE PILLOW (25*10)",2900,22,2200,17,u.C,"22 (Cover & Insert) | 17 (Cover only)",u.c,u.c,"OBJECTS & MIRRORS","Sage Select",u.y,"25*10","Qty: 1","Pocket springs & density foam","",B.bH,B.bI,"","25*10 (Qty: 1)",u.X,B.TM,!0,!0,0)
-B.RT=s(["Category: PILLOWS \u2014 SANAA BY SAGE","Item: SAUSAGE PILLOW","QTY: 1","DESCRIPTION (Size/ Colour): 24.7*10","PRICING (Cover & Insert): KSH 2,900","PRICING (Cover only): KSH 2,200",u.p],t.s)
-B.Dr=new A.aU("ss-sel-007","SS-SEL-007","SANAA BY SAGE","SAUSAGE PILLOW (24.7*10)",2900,22,2200,17,u.C,"22 (Cover & Insert) | 17 (Cover only)",u.c,u.c,"OBJECTS & MIRRORS","Sage Select",u.y,"24.7*10","Qty: 1","Pocket springs & density foam","",B.bH,B.bI,"","24.7*10 (Qty: 1)",u.X,B.RT,!0,!0,0)
-B.Rm=s(["Category: PILLOWS \u2014 SANAA BY SAGE","Item: YELLOW FRINGE","QTY: 1","DESCRIPTION (Size/ Colour): 19*20","PRICING (Cover & Insert): KSH 2,650","PRICING (Cover only): KSH 2,200",u.p],t.s)
-B.CY=new A.aU("ss-sel-008","SS-SEL-008","SANAA BY SAGE","YELLOW FRINGE (19*20)",2650,20,2200,17,u.E,"20 (Cover & Insert) | 17 (Cover only)",u.A,u.A,"OBJECTS & MIRRORS","Sage Select",u.y,"19*20","Qty: 1","Pocket springs & density foam","",B.bH,B.bI,"","19*20 (Qty: 1)",u.m,B.Rm,!0,!0,0)
-B.Rn=s(["Category: PILLOWS \u2014 SANAA BY SAGE","Item: YELLOW FRINGE","QTY: 1","DESCRIPTION (Size/ Colour): 19*19","PRICING (Cover & Insert): KSH 2,650","PRICING (Cover only): KSH 2,200",u.p],t.s)
-B.Da=new A.aU("ss-sel-009","SS-SEL-009","SANAA BY SAGE","YELLOW FRINGE (19*19)",2650,20,2200,17,u.E,"20 (Cover & Insert) | 17 (Cover only)",u.A,u.A,"OBJECTS & MIRRORS","Sage Select",u.y,"19*19","Qty: 1","Pocket springs & density foam","",B.bH,B.bI,"","19*19 (Qty: 1)",u.m,B.Rn,!0,!0,0)
-B.RL=s(["Category: PILLOWS \u2014 SANAA BY SAGE","Item: YELLOW FRINGE","QTY: 1","DESCRIPTION (Size/ Colour): 18*18","PRICING (Cover & Insert): KSH 2,650","PRICING (Cover only): KSH 2,200",u.p],t.s)
-B.Ds=new A.aU("ss-sel-010","SS-SEL-010","SANAA BY SAGE","YELLOW FRINGE (18*18)",2650,20,2200,17,u.E,"20 (Cover & Insert) | 17 (Cover only)",u.A,u.A,"OBJECTS & MIRRORS","Sage Select",u.y,"18*18","Qty: 1","Pocket springs & density foam","",B.bH,B.bI,"","18*18 (Qty: 1)",u.m,B.RL,!0,!0,0)
+B.RS=s(["Category: PILLOWS \u2014 SANAA BY SAGE","Item: SAUSAGE PILLOW","QTY: 1","DESCRIPTION (Size/ Colour): 24.7*10","PRICING (Cover & Insert): KSH 2,900","PRICING (Cover only): KSH 2,200",u.p],t.s)
+B.Dr=new A.aU("ss-sel-007","SS-SEL-007","SANAA BY SAGE","SAUSAGE PILLOW (24.7*10)",2900,22,2200,17,u.C,"22 (Cover & Insert) | 17 (Cover only)",u.c,u.c,"OBJECTS & MIRRORS","Sage Select",u.y,"24.7*10","Qty: 1","Pocket springs & density foam","",B.bH,B.bI,"","24.7*10 (Qty: 1)",u.X,B.RS,!0,!0,0)
+B.Rl=s(["Category: PILLOWS \u2014 SANAA BY SAGE","Item: YELLOW FRINGE","QTY: 1","DESCRIPTION (Size/ Colour): 19*20","PRICING (Cover & Insert): KSH 2,650","PRICING (Cover only): KSH 2,200",u.p],t.s)
+B.CY=new A.aU("ss-sel-008","SS-SEL-008","SANAA BY SAGE","YELLOW FRINGE (19*20)",2650,20,2200,17,u.E,"20 (Cover & Insert) | 17 (Cover only)",u.A,u.A,"OBJECTS & MIRRORS","Sage Select",u.y,"19*20","Qty: 1","Pocket springs & density foam","",B.bH,B.bI,"","19*20 (Qty: 1)",u.m,B.Rl,!0,!0,0)
+B.Rm=s(["Category: PILLOWS \u2014 SANAA BY SAGE","Item: YELLOW FRINGE","QTY: 1","DESCRIPTION (Size/ Colour): 19*19","PRICING (Cover & Insert): KSH 2,650","PRICING (Cover only): KSH 2,200",u.p],t.s)
+B.Da=new A.aU("ss-sel-009","SS-SEL-009","SANAA BY SAGE","YELLOW FRINGE (19*19)",2650,20,2200,17,u.E,"20 (Cover & Insert) | 17 (Cover only)",u.A,u.A,"OBJECTS & MIRRORS","Sage Select",u.y,"19*19","Qty: 1","Pocket springs & density foam","",B.bH,B.bI,"","19*19 (Qty: 1)",u.m,B.Rm,!0,!0,0)
+B.RK=s(["Category: PILLOWS \u2014 SANAA BY SAGE","Item: YELLOW FRINGE","QTY: 1","DESCRIPTION (Size/ Colour): 18*18","PRICING (Cover & Insert): KSH 2,650","PRICING (Cover only): KSH 2,200",u.p],t.s)
+B.Ds=new A.aU("ss-sel-010","SS-SEL-010","SANAA BY SAGE","YELLOW FRINGE (18*18)",2650,20,2200,17,u.E,"20 (Cover & Insert) | 17 (Cover only)",u.A,u.A,"OBJECTS & MIRRORS","Sage Select",u.y,"18*18","Qty: 1","Pocket springs & density foam","",B.bH,B.bI,"","18*18 (Qty: 1)",u.m,B.RK,!0,!0,0)
 B.Tq=s(["Category: PILLOWS \u2014 SANAA BY SAGE","Item: RECTANGLE CHECKERED","QTY: 1","DESCRIPTION (Size/ Colour): 19*11","PRICING (Cover & Insert): KSH 1,800","PRICING (Cover only): KSH 1,450",u.p],t.s)
 B.Dz=new A.aU("ss-sel-011","SS-SEL-011","SANAA BY SAGE","RECTANGLE CHECKERED",1800,14,1450,11,"1,800 (Cover & Insert) | 1,450 (Cover only)","14 (Cover & Insert) | 11 (Cover only)",u.ge,u.ge,"OBJECTS & MIRRORS","Sage Select",u.y,"19*11","Qty: 1","Pocket springs & density foam","",B.bH,B.bI,"","19*11 (Qty: 1)","Cover & Insert: KSH 1,800 | Cover only: KSH 1,450",B.Tq,!0,!0,0)
 B.Qe=s(["Category: PILLOWS \u2014 SANAA BY SAGE","Item: RECTANGLE YELLOW FRINGE","QTY: 1","DESCRIPTION (Size/ Colour): 24*14","PRICING (Cover & Insert): KSH 2,900","PRICING (Cover only): KSH 2,200",u.p],t.s)
 B.Dn=new A.aU("ss-sel-012","SS-SEL-012","SANAA BY SAGE","RECTANGLE YELLOW FRINGE",2900,22,2200,17,u.C,"22 (Cover & Insert) | 17 (Cover only)",u.aJ,u.aJ,"OBJECTS & MIRRORS","Sage Select",u.y,"24*14","Qty: 1","Pocket springs & density foam","",B.bH,B.bI,"","24*14 (Qty: 1)",u.X,B.Qe,!0,!0,0)
-B.Ro=s(["Category: PILLOWS \u2014 SANAA BY SAGE","Item: LUMBER PILLOW","QTY: 1","DESCRIPTION (Size/ Colour): 55*14","PRICING (Cover & Insert): KSH 3,300","PRICING (Cover only): KSH 2,600",u.p],t.s)
-B.DD=new A.aU("ss-sel-013","SS-SEL-013","SANAA BY SAGE","LUMBER PILLOW",3300,25,2600,20,u.d,"25 (Cover & Insert) | 20 (Cover only)",u.eh,u.eh,"OBJECTS & MIRRORS","Sage Select",u.y,"55*14","Qty: 1","Pocket springs & density foam","",B.bH,B.bI,"","55*14 (Qty: 1)",u.af,B.Ro,!0,!0,0)
+B.Rn=s(["Category: PILLOWS \u2014 SANAA BY SAGE","Item: LUMBER PILLOW","QTY: 1","DESCRIPTION (Size/ Colour): 55*14","PRICING (Cover & Insert): KSH 3,300","PRICING (Cover only): KSH 2,600",u.p],t.s)
+B.DD=new A.aU("ss-sel-013","SS-SEL-013","SANAA BY SAGE","LUMBER PILLOW",3300,25,2600,20,u.d,"25 (Cover & Insert) | 20 (Cover only)",u.eh,u.eh,"OBJECTS & MIRRORS","Sage Select",u.y,"55*14","Qty: 1","Pocket springs & density foam","",B.bH,B.bI,"","55*14 (Qty: 1)",u.af,B.Rn,!0,!0,0)
 B.Tt=s(["Category: PILLOWS \u2014 SANAA BY SAGE","Item: BOARDER ORANGE PRINT","QTY: 1","DESCRIPTION (Size/ Colour): 29*15","PRICING (Cover & Insert): KSH 2,800","PRICING (Cover only): KSH 2,100",u.p],t.s)
 B.Dw=new A.aU("ss-sel-014","SS-SEL-014","SANAA BY SAGE","BOARDER ORANGE PRINT",2800,22,2100,16,"2,800 (Cover & Insert) | 2,100 (Cover only)","22 (Cover & Insert) | 16 (Cover only)",u.cT,u.cT,"OBJECTS & MIRRORS","Sage Select",u.y,"29*15","Qty: 1","Pocket springs & density foam","",B.bH,B.bI,"","29*15 (Qty: 1)","Cover & Insert: KSH 2,800 | Cover only: KSH 2,100",B.Tt,!0,!0,0)
-B.Re=s(["Category: PILLOWS \u2014 SANAA BY SAGE","Item: BLUE TEXTURED PRINT","QTY: 1","DESCRIPTION (Size/ Colour): 20*19","PRICING (Cover & Insert): KSH 2,650","PRICING (Cover only): KSH 2,200",u.p],t.s)
-B.D3=new A.aU("ss-sel-015","SS-SEL-015","SANAA BY SAGE","BLUE TEXTURED PRINT",2650,20,2200,17,u.E,"20 (Cover & Insert) | 17 (Cover only)",u.an,u.an,"OBJECTS & MIRRORS","Sage Select",u.y,"20*19","Qty: 1","Pocket springs & density foam","",B.bH,B.bI,"","20*19 (Qty: 1)",u.m,B.Re,!0,!0,0)
-B.R5=s(["Category: PILLOWS \u2014 SANAA BY SAGE","Item: RECTANGLE BLUE PRINT","QTY: 1","DESCRIPTION (Size/ Colour): 36*9","PRICING (Cover & Insert): KSH 3,300","PRICING (Cover only): KSH 2,600",u.p],t.s)
-B.DJ=new A.aU("ss-sel-016","SS-SEL-016","SANAA BY SAGE","RECTANGLE BLUE PRINT",3300,25,2600,20,u.d,"25 (Cover & Insert) | 20 (Cover only)",u.ca,u.ca,"OBJECTS & MIRRORS","Sage Select",u.y,"36*9","Qty: 1","Pocket springs & density foam","",B.bH,B.bI,"","36*9 (Qty: 1)",u.af,B.R5,!0,!0,0)
+B.Rd=s(["Category: PILLOWS \u2014 SANAA BY SAGE","Item: BLUE TEXTURED PRINT","QTY: 1","DESCRIPTION (Size/ Colour): 20*19","PRICING (Cover & Insert): KSH 2,650","PRICING (Cover only): KSH 2,200",u.p],t.s)
+B.D3=new A.aU("ss-sel-015","SS-SEL-015","SANAA BY SAGE","BLUE TEXTURED PRINT",2650,20,2200,17,u.E,"20 (Cover & Insert) | 17 (Cover only)",u.an,u.an,"OBJECTS & MIRRORS","Sage Select",u.y,"20*19","Qty: 1","Pocket springs & density foam","",B.bH,B.bI,"","20*19 (Qty: 1)",u.m,B.Rd,!0,!0,0)
+B.R4=s(["Category: PILLOWS \u2014 SANAA BY SAGE","Item: RECTANGLE BLUE PRINT","QTY: 1","DESCRIPTION (Size/ Colour): 36*9","PRICING (Cover & Insert): KSH 3,300","PRICING (Cover only): KSH 2,600",u.p],t.s)
+B.DJ=new A.aU("ss-sel-016","SS-SEL-016","SANAA BY SAGE","RECTANGLE BLUE PRINT",3300,25,2600,20,u.d,"25 (Cover & Insert) | 20 (Cover only)",u.ca,u.ca,"OBJECTS & MIRRORS","Sage Select",u.y,"36*9","Qty: 1","Pocket springs & density foam","",B.bH,B.bI,"","36*9 (Qty: 1)",u.af,B.R4,!0,!0,0)
 B.dE=s(["Geoffrey - Moulding"],t.s)
 B.dB=s(["Soapstone"],t.s)
-B.Sp=s(["Category: SOAPSTONE \u2014 RABERA BY SAGE","Item: BOWL","PRICING: KSH 8,000","Makers: Moulding: Geoffrey"],t.s)
-B.D_=new A.aU("ss-sel-017","SS-SEL-017","RABERA BY SAGE","BOWL",8000,62,null,null,"8,000",null,u.K,u.K,"OBJECTS & MIRRORS","Sage Select",u.y,"Soapstone Bowl","SOAPSTONE","Pocket springs & density foam","",B.dE,B.dB,"","","PRICING: KSH 8,000",B.Sp,!0,!0,0)
-B.ST=s(["Category: SOAPSTONE \u2014 RABERA BY SAGE","Item: NAPKIN RINGS","PRICING: KSH 250","Makers: Moulding: Geoffrey"],t.s)
-B.Dy=new A.aU("ss-sel-018","SS-SEL-018","RABERA BY SAGE","NAPKIN RINGS",250,2,null,null,"250",null,u.gM,u.gM,"OBJECTS & MIRRORS","Sage Select",u.y,"Soapstone Napkin Rings","SOAPSTONE","Pocket springs & density foam","",B.dE,B.dB,"","","PRICING: KSH 250",B.ST,!0,!0,0)
-B.QM=s(["Category: SOAPSTONE \u2014 RABERA BY SAGE","Item: CANDLE HOLDERS","PRICING: KSH 5,000","Makers: Moulding: Geoffrey"],t.s)
-B.D2=new A.aU("ss-sel-019","SS-SEL-019","RABERA BY SAGE","CANDLE HOLDERS",5000,38,null,null,"5,000",null,u.K,u.K,"OBJECTS & MIRRORS","Sage Select",u.y,"Soapstone Candle Holders","SOAPSTONE","Pocket springs & density foam","",B.dE,B.dB,"","","PRICING: KSH 5,000",B.QM,!0,!0,0)
-B.RM=s(["Category: SOAPSTONE \u2014 RABERA BY SAGE","Item: INFINITY SCULPTURES","PRICING: KSH 7,000","Makers: Moulding: Geoffrey"],t.s)
-B.D0=new A.aU("ss-sel-020","SS-SEL-020","RABERA BY SAGE","INFINITY SCULPTURES",7000,54,null,null,"7,000",null,u.dR,u.dR,"OBJECTS & MIRRORS","Sage Select",u.y,"Soapstone Sculpture","SOAPSTONE","Pocket springs & density foam","",B.dE,B.dB,"","","PRICING: KSH 7,000",B.RM,!0,!0,0)
-B.RC=s(["Category: SOAPSTONE \u2014 RABERA BY SAGE","Item: BIG BODY SCULPTURE","PRICING: KSH 7,000","Makers: Moulding: Geoffrey"],t.s)
-B.Do=new A.aU("ss-sel-021","SS-SEL-021","RABERA BY SAGE","BIG BODY SCULPTURE",7000,54,null,null,"7,000",null,u.N,u.N,"OBJECTS & MIRRORS","Sage Select",u.y,"Soapstone Sculpture","SOAPSTONE","Pocket springs & density foam","",B.dE,B.dB,"","","PRICING: KSH 7,000",B.RC,!0,!0,0)
+B.So=s(["Category: SOAPSTONE \u2014 RABERA BY SAGE","Item: BOWL","PRICING: KSH 8,000","Makers: Moulding: Geoffrey"],t.s)
+B.D_=new A.aU("ss-sel-017","SS-SEL-017","RABERA BY SAGE","BOWL",8000,62,null,null,"8,000",null,u.K,u.K,"OBJECTS & MIRRORS","Sage Select",u.y,"Soapstone Bowl","SOAPSTONE","Pocket springs & density foam","",B.dE,B.dB,"","","PRICING: KSH 8,000",B.So,!0,!0,0)
+B.SS=s(["Category: SOAPSTONE \u2014 RABERA BY SAGE","Item: NAPKIN RINGS","PRICING: KSH 250","Makers: Moulding: Geoffrey"],t.s)
+B.Dy=new A.aU("ss-sel-018","SS-SEL-018","RABERA BY SAGE","NAPKIN RINGS",250,2,null,null,"250",null,u.gM,u.gM,"OBJECTS & MIRRORS","Sage Select",u.y,"Soapstone Napkin Rings","SOAPSTONE","Pocket springs & density foam","",B.dE,B.dB,"","","PRICING: KSH 250",B.SS,!0,!0,0)
+B.QL=s(["Category: SOAPSTONE \u2014 RABERA BY SAGE","Item: CANDLE HOLDERS","PRICING: KSH 5,000","Makers: Moulding: Geoffrey"],t.s)
+B.D2=new A.aU("ss-sel-019","SS-SEL-019","RABERA BY SAGE","CANDLE HOLDERS",5000,38,null,null,"5,000",null,u.K,u.K,"OBJECTS & MIRRORS","Sage Select",u.y,"Soapstone Candle Holders","SOAPSTONE","Pocket springs & density foam","",B.dE,B.dB,"","","PRICING: KSH 5,000",B.QL,!0,!0,0)
+B.RL=s(["Category: SOAPSTONE \u2014 RABERA BY SAGE","Item: INFINITY SCULPTURES","PRICING: KSH 7,000","Makers: Moulding: Geoffrey"],t.s)
+B.D0=new A.aU("ss-sel-020","SS-SEL-020","RABERA BY SAGE","INFINITY SCULPTURES",7000,54,null,null,"7,000",null,u.dR,u.dR,"OBJECTS & MIRRORS","Sage Select",u.y,"Soapstone Sculpture","SOAPSTONE","Pocket springs & density foam","",B.dE,B.dB,"","","PRICING: KSH 7,000",B.RL,!0,!0,0)
+B.RB=s(["Category: SOAPSTONE \u2014 RABERA BY SAGE","Item: BIG BODY SCULPTURE","PRICING: KSH 7,000","Makers: Moulding: Geoffrey"],t.s)
+B.Do=new A.aU("ss-sel-021","SS-SEL-021","RABERA BY SAGE","BIG BODY SCULPTURE",7000,54,null,null,"7,000",null,u.N,u.N,"OBJECTS & MIRRORS","Sage Select",u.y,"Soapstone Sculpture","SOAPSTONE","Pocket springs & density foam","",B.dE,B.dB,"","","PRICING: KSH 7,000",B.RB,!0,!0,0)
 B.TT=s(["Category: SOAPSTONE \u2014 RABERA BY SAGE","Item: MEDIUM BODY SCULPTURE","PRICING: KSH 4,500","Makers: Moulding: Geoffrey"],t.s)
 B.DG=new A.aU("ss-sel-022","SS-SEL-022","RABERA BY SAGE","MEDIUM BODY SCULPTURE",4500,35,null,null,"4,500",null,u.N,u.N,"OBJECTS & MIRRORS","Sage Select",u.y,"Soapstone Sculpture","SOAPSTONE","Pocket springs & density foam","",B.dE,B.dB,"","","PRICING: KSH 4,500",B.TT,!0,!0,0)
 B.TA=s(["Category: SOAPSTONE \u2014 RABERA BY SAGE","Item: FEMININE BODY SCULPURE","PRICING: KSH 4,000","Makers: Moulding: Geoffrey"],t.s)
 B.Dl=new A.aU("ss-sel-023","SS-SEL-023","RABERA BY SAGE","FEMININE BODY SCULPURE",4000,31,null,null,"4,000",null,u.N,u.N,"OBJECTS & MIRRORS","Sage Select",u.y,"Soapstone Sculpture","SOAPSTONE","Pocket springs & density foam","",B.dE,B.dB,"","","PRICING: KSH 4,000",B.TA,!0,!0,0)
-B.RF=s(["Category: SOAPSTONE \u2014 RABERA BY SAGE","Item: DECOR RINGS","PRICING: KSH 2,000","Makers: Moulding: Geoffrey"],t.s)
-B.Du=new A.aU("ss-sel-024","SS-SEL-024","RABERA BY SAGE","DECOR RINGS",2000,15,null,null,"2,000",null,u.d6,u.d6,"OBJECTS & MIRRORS","Sage Select",u.y,"Soapstone Decor Rings","SOAPSTONE","Pocket springs & density foam","",B.dE,B.dB,"","","PRICING: KSH 2,000",B.RF,!0,!0,0)
-B.R9=s(["Wood","Leather handles"],t.s)
-B.QH=s(["Category: TRAYS \u2014 MUTHEU BY SAGE","Item: Wooden with leather handles","QTY: 2","PRICING: KSH 4,800"],t.s)
-B.CZ=new A.aU("ss-sel-025","SS-SEL-025","MUTHEU BY SAGE","Wooden with leather handles",4800,37,null,null,"4,800",null,u.g,u.g,"OBJECTS & MIRRORS","Sage Select",u.y,"Qty: 2","TRAYS","Pocket springs & density foam","",B.J,B.R9,"","Qty: 2","PRICING: KSH 4,800",B.QH,!0,!0,0)
-B.S8=s(["Upholstered Ottoman with back"],t.s)
+B.RE=s(["Category: SOAPSTONE \u2014 RABERA BY SAGE","Item: DECOR RINGS","PRICING: KSH 2,000","Makers: Moulding: Geoffrey"],t.s)
+B.Du=new A.aU("ss-sel-024","SS-SEL-024","RABERA BY SAGE","DECOR RINGS",2000,15,null,null,"2,000",null,u.d6,u.d6,"OBJECTS & MIRRORS","Sage Select",u.y,"Soapstone Decor Rings","SOAPSTONE","Pocket springs & density foam","",B.dE,B.dB,"","","PRICING: KSH 2,000",B.RE,!0,!0,0)
+B.R8=s(["Wood","Leather handles"],t.s)
+B.QG=s(["Category: TRAYS \u2014 MUTHEU BY SAGE","Item: Wooden with leather handles","QTY: 2","PRICING: KSH 4,800"],t.s)
+B.CZ=new A.aU("ss-sel-025","SS-SEL-025","MUTHEU BY SAGE","Wooden with leather handles",4800,37,null,null,"4,800",null,u.g,u.g,"OBJECTS & MIRRORS","Sage Select",u.y,"Qty: 2","TRAYS","Pocket springs & density foam","",B.J,B.R8,"","Qty: 2","PRICING: KSH 4,800",B.QG,!0,!0,0)
+B.S7=s(["Upholstered Ottoman with back"],t.s)
 B.Tz=s(["Category: OTTOMAN \u2014 MIJEMA","Item: With back","QTY: 2","DESCRIPTION (Size/ Colour): 46cm * 50cm Back 50cm","PRICING: KSH 27,087"],t.s)
-B.DM=new A.aU("ss-sel-026","SS-SEL-026","MIJEMA","With back",27087,208,null,null,"27,087",null,u.gI,u.gI,"DINING & SEATING","Sage Select",u.y,"46cm * 50cm | Back 50cm","Qty: 2","Pocket springs & density foam","",B.J,B.S8,"","46cm * 50cm\nBack 50cm (Qty: 2)","PRICING: KSH 27,087",B.Tz,!0,!0,0)
-B.Sc=s(["Upholstered Ottoman (No Back)"],t.s)
+B.DM=new A.aU("ss-sel-026","SS-SEL-026","MIJEMA","With back",27087,208,null,null,"27,087",null,u.gI,u.gI,"DINING & SEATING","Sage Select",u.y,"46cm * 50cm | Back 50cm","Qty: 2","Pocket springs & density foam","",B.J,B.S7,"","46cm * 50cm\nBack 50cm (Qty: 2)","PRICING: KSH 27,087",B.Tz,!0,!0,0)
+B.Sb=s(["Upholstered Ottoman (No Back)"],t.s)
 B.Tv=s(["Category: OTTOMAN \u2014 LEILANI","Item: No Back","QTY: 2","DESCRIPTION (Size/ Colour): 46cm *50cm","PRICING: KSH 15,425"],t.s)
-B.Df=new A.aU("ss-sel-027","SS-SEL-027","LEILANI","No Back",15425,119,null,null,"15,425",null,u.cb,u.cb,"DINING & SEATING","Sage Select",u.y,"46cm *50cm","Qty: 2","Pocket springs & density foam","",B.J,B.Sc,"","46cm *50cm (Qty: 2)","PRICING: KSH 15,425",B.Tv,!0,!0,0)
+B.Df=new A.aU("ss-sel-027","SS-SEL-027","LEILANI","No Back",15425,119,null,null,"15,425",null,u.cb,u.cb,"DINING & SEATING","Sage Select",u.y,"46cm *50cm","Qty: 2","Pocket springs & density foam","",B.J,B.Sb,"","46cm *50cm (Qty: 2)","PRICING: KSH 15,425",B.Tv,!0,!0,0)
 B.TD=s(["Square Upholstered Ottoman"],t.s)
-B.R3=s(["Category: OTTOMAN \u2014 INJAIRU","Item: Square","PRICING: KSH 15,425"],t.s)
-B.Dx=new A.aU("ss-sel-028","SS-SEL-028","INJAIRU","Square",15425,119,null,null,"15,425",null,u.c2,u.c2,"DINING & SEATING","Sage Select",u.y,"Square","OTTOMAN","Pocket springs & density foam","",B.J,B.TD,"","Square","PRICING: KSH 15,425",B.R3,!0,!0,0)
-B.SQ=s(["Orange and brown tweed"],t.s)
-B.Rc=s(["Category: OTTOMAN \u2014 INJAIRU","Item: orange and brown tweed","QTY: 2","DESCRIPTION (Size/ Colour): 55cm * 45cm","PRICING: KSH 15,425"],t.s)
-B.Dk=new A.aU("ss-sel-029","SS-SEL-029","INJAIRU","orange and brown tweed",15425,119,null,null,"15,425",null,u.e9,u.e9,"DINING & SEATING","Sage Select",u.y,"55cm * 45cm","Qty: 2","Pocket springs & density foam","",B.J,B.SQ,"","55cm * 45cm (Qty: 2)","PRICING: KSH 15,425",B.Rc,!0,!0,0)
+B.R2=s(["Category: OTTOMAN \u2014 INJAIRU","Item: Square","PRICING: KSH 15,425"],t.s)
+B.Dx=new A.aU("ss-sel-028","SS-SEL-028","INJAIRU","Square",15425,119,null,null,"15,425",null,u.c2,u.c2,"DINING & SEATING","Sage Select",u.y,"Square","OTTOMAN","Pocket springs & density foam","",B.J,B.TD,"","Square","PRICING: KSH 15,425",B.R2,!0,!0,0)
+B.SP=s(["Orange and brown tweed"],t.s)
+B.Rb=s(["Category: OTTOMAN \u2014 INJAIRU","Item: orange and brown tweed","QTY: 2","DESCRIPTION (Size/ Colour): 55cm * 45cm","PRICING: KSH 15,425"],t.s)
+B.Dk=new A.aU("ss-sel-029","SS-SEL-029","INJAIRU","orange and brown tweed",15425,119,null,null,"15,425",null,u.e9,u.e9,"DINING & SEATING","Sage Select",u.y,"55cm * 45cm","Qty: 2","Pocket springs & density foam","",B.J,B.SP,"","55cm * 45cm (Qty: 2)","PRICING: KSH 15,425",B.Rb,!0,!0,0)
 B.jH=s([B.Dj,B.Dq,B.Di,B.CX,B.D7,B.DC,B.Dg,B.D8,B.Dc,B.Dp,B.D4,B.D6,B.De,B.Dt,B.D9,B.D1,B.DB,B.Dh,B.DF,B.Db,B.Dd,B.D5,B.DN,B.DA,B.DI,B.DK,B.Dm,B.DL,B.DE,B.DH,B.DO,B.Dv,B.Dr,B.CY,B.Da,B.Ds,B.Dz,B.Dn,B.DD,B.Dw,B.D3,B.DJ,B.D_,B.Dy,B.D2,B.D0,B.Do,B.DG,B.Dl,B.Du,B.CZ,B.DM,B.Df,B.Dx,B.Dk],t.R)
-B.S6=s(["cover-only","cover-insert"],t.s)
+B.S5=s(["cover-only","cover-insert"],t.s)
 B.c4=new A.hf(1,"fuchsia")
-B.S7=s([B.aN,B.c4,B.a1,B.c5,B.br,B.c6],A.ap("E<hf>"))
+B.S6=s([B.aN,B.c4,B.a1,B.c5,B.br,B.c6],A.ap("E<hf>"))
 B.FK=new A.yM(0,"topLeft")
 B.FN=new A.yM(3,"bottomRight")
 B.a8R=new A.nY(B.FK,B.FN)
@@ -114011,63 +114011,63 @@ B.FL=new A.yM(1,"topRight")
 B.FM=new A.yM(2,"bottomLeft")
 B.a8S=new A.nY(B.FL,B.FM)
 B.a8T=new A.nY(B.FM,B.FL)
-B.Sa=s([B.a8R,B.a8U,B.a8S,B.a8T],A.ap("E<nY>"))
-B.Sf=s(["addressCity"],t.s)
-B.Sg=s(["addressState"],t.s)
-B.Sh=s([35,30,20,25,30,35,30,25,25],t.n)
+B.S9=s([B.a8R,B.a8U,B.a8S,B.a8T],A.ap("E<nY>"))
+B.Se=s(["addressCity"],t.s)
+B.Sf=s(["addressState"],t.s)
+B.Sg=s([35,30,20,25,30,35,30,25,25],t.n)
 B.MU=new A.hz("g1","SUCCULENTS","BOTANICAL STUDY","https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1000&q=80","Succulents symbolize enduring and timeless love for they are tenacious plants that store water in their thick leaves and stems.","2025",B.by,"#E6E3E2",!0,"In this collection, we explore how botanical geometry mirrors hand-molded clay contours. Organic greenery brings tranquil life to structured interior surfaces.",!0,0)
 B.MV=new A.hz("g2","BURNT ORANGE","MATERIAL PALETTE","https://images.unsplash.com/photo-1540932239986-30128078f3c5?auto=format&fit=crop&w=1000&q=80","Orange is associated with meanings of joy, warmth, heat, sunshine, enthusiasm, creativity, success, encouragement, freedom and expression.","2025",B.A,"#CFD9A3",!0,"Burnt orange represents raw clay fired at peak kiln intensity. Combined with muted sage and brushed brass, it creates quiet luxury with rich visual weight.",!0,0)
 B.MS=new A.hz("g3","TACTILE EARTH","STUDIO ESSAYS","https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=1000&q=80","Unrefined sand stonewares and natural mineral pigments create surfaces that demand touch and reward stillness.","2024",B.w,"#E6E3E2",!1,"Every curvature in this series was formed by hand wheel throwing without mechanical molds, celebrating human subtle imperfections.",!0,0)
 B.MT=new A.hz("g4","MINIMAL ARCHITECTURE","SPACE & FORM","https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80","Spatial harmony achieved through generous negative space, natural directional light, and raw architectural ceramic forms.","2024",B.k,"#E6E3E2",!1,"An architectural editorial capturing ceramic objects installed within quiet residential interiors across Copenhagen and Kyoto.",!0,0)
 B.tJ=s([B.MU,B.MV,B.MS,B.MT],A.ap("E<hz>"))
 B.tK=s(["sagestudio.ke@gmail.com","+254 794 001715","Project Enquiry Form"],t.s)
-B.Sl=s(["click","scroll"],t.s)
-B.Sm=s(["countryName"],t.s)
+B.Sk=s(["click","scroll"],t.s)
+B.Sl=s(["countryName"],t.s)
 B.I4=new A.oo()
 B.kb=new A.U2(1,"page")
 B.kc=new A.fw(B.c_,B.kb)
-B.Sn=s([B.I4,B.kc],A.ap("E<bg>"))
-B.Sr=s(["email"],t.s)
-B.SD=s([],t.QP)
+B.Sm=s([B.I4,B.kc],A.ap("E<bg>"))
+B.Sq=s(["email"],t.s)
+B.SC=s([],t.QP)
 B.tL=s([],t.F)
 B.tM=s([],A.ap("E<bgd>"))
 B.n9=s([],A.ap("E<jc>"))
-B.Sx=s([],t.E)
-B.Sy=s([],t.fJ)
-B.Sv=s([],t.ER)
-B.Sz=s([],t.ss)
+B.Sw=s([],t.E)
+B.Sx=s([],t.fJ)
+B.Su=s([],t.ER)
+B.Sy=s([],t.ss)
 B.tN=s([],t.tc)
 B.jI=s([],t.jl)
-B.SF=s([],t.wi)
-B.SE=s([],A.ap("E<lA<@>>"))
-B.Sw=s([],t.R)
+B.SE=s([],t.wi)
+B.SD=s([],A.ap("E<lA<@>>"))
+B.Sv=s([],t.R)
 B.ht=s([],A.ap("E<hC>"))
 B.n8=s([],t.AO)
-B.SB=s([],t.D1)
+B.SA=s([],t.D1)
 B.hu=s([],t.QF)
-B.Su=s([],t.Lx)
-B.SA=s([],t.AS)
-B.SG=s([],t.p)
-B.St=s([],t.n)
-B.Ss=s([],t.t)
+B.St=s([],t.Lx)
+B.Sz=s([],t.AS)
+B.SF=s([],t.p)
+B.Ss=s([],t.n)
+B.Sr=s([],t.t)
 B.na=s([],t.ee)
-B.SH=s([],t._m)
+B.SG=s([],t._m)
 B.Hy=new A.bF(0.75,B.a9,B.qm,B.hM,1.5)
-B.SX=s([B.Hy],t.F)
+B.SW=s([B.Hy],t.F)
 B.dh=s([0,1996959894,3993919788,2567524794,124634137,1886057615,3915621685,2657392035,249268274,2044508324,3772115230,2547177864,162941995,2125561021,3887607047,2428444049,498536548,1789927666,4089016648,2227061214,450548861,1843258603,4107580753,2211677639,325883990,1684777152,4251122042,2321926636,335633487,1661365465,4195302755,2366115317,997073096,1281953886,3579855332,2724688242,1006888145,1258607687,3524101629,2768942443,901097722,1119000684,3686517206,2898065728,853044451,1172266101,3705015759,2882616665,651767980,1373503546,3369554304,3218104598,565507253,1454621731,3485111705,3099436303,671266974,1594198024,3322730930,2970347812,795835527,1483230225,3244367275,3060149565,1994146192,31158534,2563907772,4023717930,1907459465,112637215,2680153253,3904427059,2013776290,251722036,2517215374,3775830040,2137656763,141376813,2439277719,3865271297,1802195444,476864866,2238001368,4066508878,1812370925,453092731,2181625025,4111451223,1706088902,314042704,2344532202,4240017532,1658658271,366619977,2362670323,4224994405,1303535960,984961486,2747007092,3569037538,1256170817,1037604311,2765210733,3554079995,1131014506,879679996,2909243462,3663771856,1141124467,855842277,2852801631,3708648649,1342533948,654459306,3188396048,3373015174,1466479909,544179635,3110523913,3462522015,1591671054,702138776,2966460450,3352799412,1504918807,783551873,3082640443,3233442989,3988292384,2596254646,62317068,1957810842,3939845945,2647816111,81470997,1943803523,3814918930,2489596804,225274430,2053790376,3826175755,2466906013,167816743,2097651377,4027552580,2265490386,503444072,1762050814,4150417245,2154129355,426522225,1852507879,4275313526,2312317920,282753626,1742555852,4189708143,2394877945,397917763,1622183637,3604390888,2714866558,953729732,1340076626,3518719985,2797360999,1068828381,1219638859,3624741850,2936675148,906185462,1090812512,3747672003,2825379669,829329135,1181335161,3412177804,3160834842,628085408,1382605366,3423369109,3138078467,570562233,1426400815,3317316542,2998733608,733239954,1555261956,3268935591,3050360625,752459403,1541320221,2607071920,3965973030,1969922972,40735498,2617837225,3943577151,1913087877,83908371,2512341634,3803740692,2075208622,213261112,2463272603,3855990285,2094854071,198958881,2262029012,4057260610,1759359992,534414190,2176718541,4139329115,1873836001,414664567,2282248934,4279200368,1711684554,285281116,2405801727,4167216745,1634467795,376229701,2685067896,3608007406,1308918612,956543938,2808555105,3495958263,1231636301,1047427035,2932959818,3654703836,1088359270,936918e3,2847714899,3736837829,1202900863,817233897,3183342108,3401237130,1404277552,615818150,3134207493,3453421203,1423857449,601450431,3009837614,3294710456,1567103746,711928724,3020668471,3272380065,1510334235,755167117],t.t)
-B.T_=s([43,95,45,46,48,49,50,51,52,53,54,55,56,57,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122],t.t)
+B.SZ=s([43,95,45,46,48,49,50,51,52,53,54,55,56,57,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122],t.t)
 B.z0=new A.lw(0,"pending")
 B.jV=new A.lw(1,"approved")
 B.nt=new A.lw(2,"rejected")
-B.T3=s([B.z0,B.jV,B.nt],A.ap("E<lw>"))
+B.T2=s([B.z0,B.jV,B.nt],A.ap("E<lw>"))
 B.nb=s([16,17,18,0,8,7,9,6,10,5,11,4,12,3,13,2,14,1,15],t.t)
 B.hv=s([B.dW,B.cP,B.it,B.iu,B.ld],t.QP)
-B.Rd=s([B.Di,B.CX,B.D7,B.DC],t.R)
-B.JA=new A.fP("clan-raha","the RAHA clan","CLAN-RAH","SOFAS","4 Configurations \u2022 U-Shape, L-Shape, 3+2 Seater, 2-Part Seater",u.cz,"assets/images/products/raha_ushape.jpg",B.Rd)
-B.SI=s([B.Dg],t.R)
-B.Jv=new A.fP("clan-kivuli","the KIVULI clan","CLAN-KIV","SOFAS","1 Configuration \u2022 1 Seater",u.Y,u.x,B.SI)
-B.Ra=s([B.D8],t.R)
-B.Jx=new A.fP("clan-kaya","the KAYA clan","CLAN-KAY","SOFAS","1 Configuration \u2022 Statement Lounge Seater",u.cE,"assets/images/products/kaya_sofa.jpg",B.Ra)
+B.Rc=s([B.Di,B.CX,B.D7,B.DC],t.R)
+B.JA=new A.fP("clan-raha","the RAHA clan","CLAN-RAH","SOFAS","4 Configurations \u2022 U-Shape, L-Shape, 3+2 Seater, 2-Part Seater",u.cz,"assets/images/products/raha_ushape.jpg",B.Rc)
+B.SH=s([B.Dg],t.R)
+B.Jv=new A.fP("clan-kivuli","the KIVULI clan","CLAN-KIV","SOFAS","1 Configuration \u2022 1 Seater",u.Y,u.x,B.SH)
+B.R9=s([B.D8],t.R)
+B.Jx=new A.fP("clan-kaya","the KAYA clan","CLAN-KAY","SOFAS","1 Configuration \u2022 Statement Lounge Seater",u.cE,"assets/images/products/kaya_sofa.jpg",B.R9)
 B.PQ=s([B.Dc],t.R)
 B.JC=new A.fP("clan-imara","the IMARA clan","CLAN-IMA","SOFAS","1 Configuration \u2022 1 Seater Chair",u.dW,"assets/images/products/imara_chair.jpg",B.PQ)
 B.T7=s([B.Dp,B.D4],t.R)
@@ -114076,10 +114076,10 @@ B.PB=s([B.D6],t.R)
 B.JB=new A.fP("clan-boisaby","the BOISABY","CLAN-BOI","SOFAS","1 Configuration \u2022 1 Seater",u.Y,u.Z,B.PB)
 B.PO=s([B.De],t.R)
 B.Jz=new A.fP("clan-zola","the ZOLA clan","CLAN-ZOL","SOFAS","1 Configuration \u2022 1 Seater",u.eC,"assets/images/products/zola_1seater.jpg",B.PO)
-B.Rk=s([B.Dt,B.D9,B.D1,B.DB,B.Dh,B.DF,B.Db,B.Dd,B.D5,B.DN,B.DA,B.DI,B.DK],t.R)
-B.Ju=new A.fP("clan-hibo","the HIBO clan","CLAN-HIB","DINING & SEATING \u2022 OBJECTS & MIRRORS","13 Configurations \u2022 Tables, Bed, Desk, Stool, Mirror & Objects",u.D,u.h,B.Rk)
-B.QK=s([B.Dm,B.DL,B.DE,B.DH,B.DO,B.Dv,B.Dr,B.CY,B.Da,B.Ds,B.Dz,B.Dn,B.DD,B.Dw,B.D3,B.DJ,B.D_,B.Dy,B.D2,B.D0,B.Do,B.DG,B.Dl,B.Du,B.CZ,B.DM,B.Df,B.Dx,B.Dk],t.R)
-B.Jw=new A.fP("clan-sage-select","Sage Select","CLAN-SEL","SOFAS \u2022 DINING & SEATING \u2022 OBJECTS & MIRRORS","29 Curated Pieces \u2022 Pillows (Sanaa), Soapstone (Rabera), Trays (Mutheu) & Ottomans",u.y,u.H,B.QK)
+B.Rj=s([B.Dt,B.D9,B.D1,B.DB,B.Dh,B.DF,B.Db,B.Dd,B.D5,B.DN,B.DA,B.DI,B.DK],t.R)
+B.Ju=new A.fP("clan-hibo","the HIBO clan","CLAN-HIB","DINING & SEATING \u2022 OBJECTS & MIRRORS","13 Configurations \u2022 Tables, Bed, Desk, Stool, Mirror & Objects",u.D,u.h,B.Rj)
+B.QJ=s([B.Dm,B.DL,B.DE,B.DH,B.DO,B.Dv,B.Dr,B.CY,B.Da,B.Ds,B.Dz,B.Dn,B.DD,B.Dw,B.D3,B.DJ,B.D_,B.Dy,B.D2,B.D0,B.Do,B.DG,B.Dl,B.Du,B.CZ,B.DM,B.Df,B.Dx,B.Dk],t.R)
+B.Jw=new A.fP("clan-sage-select","Sage Select","CLAN-SEL","SOFAS \u2022 DINING & SEATING \u2022 OBJECTS & MIRRORS","29 Curated Pieces \u2022 Pillows (Sanaa), Soapstone (Rabera), Trays (Mutheu) & Ottomans",u.y,u.H,B.QJ)
 B.Ta=s([B.ls,B.JA,B.Jv,B.Jx,B.JC,B.Jy,B.JB,B.Jz,B.Ju,B.Jw],t.Go)
 B.tO=s(["name"],t.s)
 B.Tb=s(["newPassword"],t.s)
@@ -114087,9 +114087,9 @@ B.Te=s([3,4,5,6,7,8,9,10,11,13,15,17,19,23,27,31,35,43,51,59,67,83,99,115,131,16
 B.Ti=s([1,2,3,4,5,7,9,13,17,25,33,49,65,97,129,193,257,385,513,769,1025,1537,2049,3073,4097,6145,8193,12289,16385,24577],t.t)
 B.Tk=s(["postalCode"],t.s)
 B.QA=s([0.001200833568784504,0.002389694492170889,0.0002795742885861124],t.n)
-B.So=s([0.0005891086651375999,0.0029785502573438758,0.0003270666104008398],t.n)
-B.QW=s([0.00010146692491640572,0.0005364214359186694,0.0032979401770712076],t.n)
-B.To=s([B.QA,B.So,B.QW],t.zg)
+B.Sn=s([0.0005891086651375999,0.0029785502573438758,0.0003270666104008398],t.n)
+B.QV=s([0.00010146692491640572,0.0005364214359186694,0.0032979401770712076],t.n)
+B.To=s([B.QA,B.Sn,B.QV],t.zg)
 B.Tp=s([45,95,45,20,45,90,45,45,45],t.n)
 B.Tr=s([120,120,20,45,20,15,20,120,120],t.n)
 B.Tx=s(["streetAddressLine1"],t.s)
@@ -114182,11 +114182,11 @@ B.Tf=s([B.Hx,B.Hn,B.Hw],t.F)
 B.Hu=new A.bF(-2,B.a9,B.cS,B.dG,1)
 B.HI=new A.bF(0,B.a9,B.cT,B.hM,2)
 B.Hp=new A.bF(0,B.a9,B.cC,B.d4,5)
-B.QO=s([B.Hu,B.HI,B.Hp],t.F)
+B.QN=s([B.Hu,B.HI,B.Hp],t.F)
 B.Ho=new A.bF(-2,B.a9,B.cS,B.dG,3)
 B.Hr=new A.bF(0,B.a9,B.cT,B.dG,4)
 B.HS=new A.bF(0,B.a9,B.cC,B.d4,8)
-B.SY=s([B.Ho,B.Hr,B.HS],t.F)
+B.SX=s([B.Ho,B.Hr,B.HS],t.F)
 B.Ht=new A.bF(-1,B.a9,B.cS,B.hM,4)
 B.z8=new A.j(0,4)
 B.HE=new A.bF(0,B.a9,B.cT,B.z8,5)
@@ -114196,7 +114196,7 @@ B.Hl=new A.bF(-1,B.a9,B.cS,B.dG,5)
 B.z9=new A.j(0,6)
 B.HJ=new A.bF(0,B.a9,B.cT,B.z9,10)
 B.HR=new A.bF(0,B.a9,B.cC,B.d4,18)
-B.R2=s([B.Hl,B.HJ,B.HR],t.F)
+B.R1=s([B.Hl,B.HJ,B.HR],t.F)
 B.nB=new A.j(0,5)
 B.Hq=new A.bF(-3,B.a9,B.cS,B.nB,5)
 B.nC=new A.j(0,8)
@@ -114213,19 +114213,19 @@ B.HF=new A.bF(-4,B.a9,B.cS,B.WE,8)
 B.Wz=new A.j(0,12)
 B.HB=new A.bF(2,B.a9,B.cT,B.Wz,17)
 B.HP=new A.bF(4,B.a9,B.cC,B.nB,22)
-B.Rh=s([B.HF,B.HB,B.HP],t.F)
+B.Rg=s([B.HF,B.HB,B.HP],t.F)
 B.HO=new A.bF(-5,B.a9,B.cS,B.nC,10)
 B.WA=new A.j(0,16)
 B.HH=new A.bF(2,B.a9,B.cT,B.WA,24)
 B.HU=new A.bF(5,B.a9,B.cC,B.z9,30)
-B.Rg=s([B.HO,B.HH,B.HU],t.F)
+B.Rf=s([B.HO,B.HH,B.HU],t.F)
 B.Wy=new A.j(0,11)
 B.Hs=new A.bF(-7,B.a9,B.cS,B.Wy,15)
 B.WC=new A.j(0,24)
 B.HN=new A.bF(3,B.a9,B.cT,B.WC,38)
 B.HG=new A.bF(8,B.a9,B.cC,B.za,46)
-B.RI=s([B.Hs,B.HN,B.HG],t.F)
-B.Vn=new A.cU([0,B.tL,1,B.Tf,2,B.QO,3,B.SY,4,B.PP,6,B.R2,8,B.Qc,9,B.Qv,12,B.Rh,16,B.Rg,24,B.RI],A.ap("cU<u,S<bF>>"))
+B.RH=s([B.Hs,B.HN,B.HG],t.F)
+B.Vn=new A.cU([0,B.tL,1,B.Tf,2,B.QN,3,B.SX,4,B.PP,6,B.R1,8,B.Qc,9,B.Qv,12,B.Rg,16,B.Rf,24,B.RH],A.ap("cU<u,S<bF>>"))
 B.d2=new A.i(4294968065)
 B.oa=new A.ao(B.d2,!1,!1,!0,!1,B.B)
 B.cG=new A.i(4294968066)
@@ -114792,67 +114792,67 @@ B.Ql=s([54,null,null,8589935158],t.Z)
 B.Qm=s([55,null,null,8589935159],t.Z)
 B.Qn=s([56,null,null,8589935160],t.Z)
 B.Qp=s([57,null,null,8589935161],t.Z)
-B.RU=s([8589934852,8589934852,8589934853,null],t.Z)
+B.RT=s([8589934852,8589934852,8589934853,null],t.Z)
 B.PV=s([4294967555,null,4294967555,null],t.Z)
 B.PW=s([4294968065,null,null,8589935154],t.Z)
 B.PX=s([4294968066,null,null,8589935156],t.Z)
 B.PY=s([4294968067,null,null,8589935158],t.Z)
 B.PZ=s([4294968068,null,null,8589935160],t.Z)
 B.Q3=s([4294968321,null,null,8589935157],t.Z)
-B.RV=s([8589934848,8589934848,8589934849,null],t.Z)
+B.RU=s([8589934848,8589934848,8589934849,null],t.Z)
 B.PU=s([4294967423,null,null,8589935150],t.Z)
 B.Q_=s([4294968069,null,null,8589935153],t.Z)
 B.PT=s([4294967309,null,null,8589935117],t.Z)
 B.Q0=s([4294968070,null,null,8589935159],t.Z)
 B.Q4=s([4294968327,null,null,8589935152],t.Z)
-B.RW=s([8589934854,8589934854,8589934855,null],t.Z)
+B.RV=s([8589934854,8589934854,8589934855,null],t.Z)
 B.Q1=s([4294968071,null,null,8589935155],t.Z)
 B.Q2=s([4294968072,null,null,8589935161],t.Z)
-B.RX=s([8589934850,8589934850,8589934851,null],t.Z)
-B.yU=new A.cU(["*",B.Q5,"+",B.Q6,"-",B.Q7,".",B.Q8,"/",B.Q9,"0",B.Qa,"1",B.Qb,"2",B.Qg,"3",B.Qi,"4",B.Qj,"5",B.Qk,"6",B.Ql,"7",B.Qm,"8",B.Qn,"9",B.Qp,"Alt",B.RU,"AltGraph",B.PV,"ArrowDown",B.PW,"ArrowLeft",B.PX,"ArrowRight",B.PY,"ArrowUp",B.PZ,"Clear",B.Q3,"Control",B.RV,"Delete",B.PU,"End",B.Q_,"Enter",B.PT,"Home",B.Q0,"Insert",B.Q4,"Meta",B.RW,"PageDown",B.Q1,"PageUp",B.Q2,"Shift",B.RX],A.ap("cU<q,S<u?>>"))
+B.RW=s([8589934850,8589934850,8589934851,null],t.Z)
+B.yU=new A.cU(["*",B.Q5,"+",B.Q6,"-",B.Q7,".",B.Q8,"/",B.Q9,"0",B.Qa,"1",B.Qb,"2",B.Qg,"3",B.Qi,"4",B.Qj,"5",B.Qk,"6",B.Ql,"7",B.Qm,"8",B.Qn,"9",B.Qp,"Alt",B.RT,"AltGraph",B.PV,"ArrowDown",B.PW,"ArrowLeft",B.PX,"ArrowRight",B.PY,"ArrowUp",B.PZ,"Clear",B.Q3,"Control",B.RU,"Delete",B.PU,"End",B.Q_,"Enter",B.PT,"Home",B.Q0,"Insert",B.Q4,"Meta",B.RV,"PageDown",B.Q1,"PageUp",B.Q2,"Shift",B.RW],A.ap("cU<q,S<u?>>"))
 B.Qo=s([B.u_,null,null,B.yG],t.L)
-B.SL=s([B.ys,null,null,B.yH],t.L)
-B.Rb=s([B.yt,null,null,B.yI],t.L)
-B.RZ=s([B.yu,null,null,B.ei],t.L)
+B.SK=s([B.ys,null,null,B.yH],t.L)
+B.Ra=s([B.yt,null,null,B.yI],t.L)
+B.RY=s([B.yu,null,null,B.ei],t.L)
 B.PA=s([B.yv,null,null,B.yJ],t.L)
 B.Tm=s([B.yw,null,null,B.nn],t.L)
-B.T4=s([B.yx,null,null,B.hE],t.L)
+B.T3=s([B.yx,null,null,B.hE],t.L)
 B.Qy=s([B.yy,null,null,B.ej],t.L)
 B.TB=s([B.yz,null,null,B.hF],t.L)
-B.T2=s([B.yA,null,null,B.ek],t.L)
+B.T1=s([B.yA,null,null,B.ek],t.L)
 B.Qu=s([B.yB,null,null,B.no],t.L)
 B.PI=s([B.yC,null,null,B.el],t.L)
-B.QQ=s([B.yD,null,null,B.hG],t.L)
-B.SM=s([B.yE,null,null,B.em],t.L)
-B.SS=s([B.yF,null,null,B.hH],t.L)
+B.QP=s([B.yD,null,null,B.hG],t.L)
+B.SL=s([B.yE,null,null,B.em],t.L)
+B.SR=s([B.yF,null,null,B.hH],t.L)
 B.QB=s([B.hC,B.hC,B.jP,null],t.L)
 B.Tn=s([B.jL,null,B.jL,null],t.L)
-B.Ru=s([B.d2,null,null,B.ej],t.L)
-B.Rv=s([B.cG,null,null,B.ek],t.L)
-B.Rw=s([B.cH,null,null,B.el],t.L)
+B.Rt=s([B.d2,null,null,B.ej],t.L)
+B.Ru=s([B.cG,null,null,B.ek],t.L)
+B.Rv=s([B.cH,null,null,B.el],t.L)
 B.Tw=s([B.d3,null,null,B.em],t.L)
-B.T0=s([B.nh,null,null,B.no],t.L)
+B.T_=s([B.nh,null,null,B.no],t.L)
 B.QC=s([B.hB,B.hB,B.jO,null],t.L)
-B.Si=s([B.bK,null,null,B.ei],t.L)
-B.Rx=s([B.ef,null,null,B.hE],t.L)
+B.Sh=s([B.bK,null,null,B.ei],t.L)
+B.Rw=s([B.ef,null,null,B.hE],t.L)
 B.Qt=s([B.jK,null,null,B.nm],t.L)
-B.Ry=s([B.eg,null,null,B.hG],t.L)
-B.T1=s([B.hA,null,null,B.nn],t.L)
+B.Rx=s([B.eg,null,null,B.hG],t.L)
+B.T0=s([B.hA,null,null,B.nn],t.L)
 B.QD=s([B.hD,B.hD,B.jQ,null],t.L)
-B.Rz=s([B.hy,null,null,B.hF],t.L)
-B.Sq=s([B.hz,null,null,B.hH],t.L)
+B.Ry=s([B.hy,null,null,B.hF],t.L)
+B.Sp=s([B.hz,null,null,B.hH],t.L)
 B.QE=s([B.dF,B.dF,B.eh,null],t.L)
-B.VK=new A.cU(["*",B.Qo,"+",B.SL,"-",B.Rb,".",B.RZ,"/",B.PA,"0",B.Tm,"1",B.T4,"2",B.Qy,"3",B.TB,"4",B.T2,"5",B.Qu,"6",B.PI,"7",B.QQ,"8",B.SM,"9",B.SS,"Alt",B.QB,"AltGraph",B.Tn,"ArrowDown",B.Ru,"ArrowLeft",B.Rv,"ArrowRight",B.Rw,"ArrowUp",B.Tw,"Clear",B.T0,"Control",B.QC,"Delete",B.Si,"End",B.Rx,"Enter",B.Qt,"Home",B.Ry,"Insert",B.T1,"Meta",B.QD,"PageDown",B.Rz,"PageUp",B.Sq,"Shift",B.QE],A.ap("cU<q,S<i?>>"))
+B.VK=new A.cU(["*",B.Qo,"+",B.SK,"-",B.Ra,".",B.RY,"/",B.PA,"0",B.Tm,"1",B.T3,"2",B.Qy,"3",B.TB,"4",B.T1,"5",B.Qu,"6",B.PI,"7",B.QP,"8",B.SL,"9",B.SR,"Alt",B.QB,"AltGraph",B.Tn,"ArrowDown",B.Rt,"ArrowLeft",B.Ru,"ArrowRight",B.Rv,"ArrowUp",B.Tw,"Clear",B.T_,"Control",B.QC,"Delete",B.Sh,"End",B.Rw,"Enter",B.Qt,"Home",B.Rx,"Insert",B.T0,"Meta",B.QD,"PageDown",B.Ry,"PageUp",B.Sp,"Shift",B.QE],A.ap("cU<q,S<i?>>"))
 B.Wm={KeyA:0,KeyB:1,KeyC:2,KeyD:3,KeyE:4,KeyF:5,KeyG:6,KeyH:7,KeyI:8,KeyJ:9,KeyK:10,KeyL:11,KeyM:12,KeyN:13,KeyO:14,KeyP:15,KeyQ:16,KeyR:17,KeyS:18,KeyT:19,KeyU:20,KeyV:21,KeyW:22,KeyX:23,KeyY:24,KeyZ:25,Digit1:26,Digit2:27,Digit3:28,Digit4:29,Digit5:30,Digit6:31,Digit7:32,Digit8:33,Digit9:34,Digit0:35,Minus:36,Equal:37,BracketLeft:38,BracketRight:39,Backslash:40,Semicolon:41,Quote:42,Backquote:43,Comma:44,Period:45,Slash:46}
 B.yV=new A.bT(B.Wm,["a","b","c","d","e","f","g","h","i","j","k","l","m","n","o","p","q","r","s","t","u","v","w","x","y","z","1","2","3","4","5","6","7","8","9","0","-","=","[","]","\\",";","'","`",",",".","/"],t.li)
 B.Wk={"zh-Hant":0,"zh-TW":1,"zh-MO":2,"zh-HK":3,ja:4,ko:5,zh:6,"zh-Hans":7,"zh-CN":8}
 B.n5=s(["Noto Sans TC"],t.s)
-B.S2=s(["Noto Sans HK","Noto Sans TC"],t.s)
+B.S1=s(["Noto Sans HK","Noto Sans TC"],t.s)
 B.Qr=s(["Noto Sans JP"],t.s)
 B.PM=s(["Noto Sans KR"],t.s)
 B.tI=s(["Noto Sans SC"],t.s)
 B.TL=s(["Noto Sans SC","Noto Sans TC"],t.s)
-B.jT=new A.bT(B.Wk,[B.n5,B.n5,B.n5,B.S2,B.Qr,B.PM,B.tI,B.tI,B.TL],t.VJ)
+B.jT=new A.bT(B.Wk,[B.n5,B.n5,B.n5,B.S1,B.Qr,B.PM,B.tI,B.tI,B.TL],t.VJ)
 B.Wf={Abort:0,Again:1,AltLeft:2,AltRight:3,ArrowDown:4,ArrowLeft:5,ArrowRight:6,ArrowUp:7,AudioVolumeDown:8,AudioVolumeMute:9,AudioVolumeUp:10,Backquote:11,Backslash:12,Backspace:13,BracketLeft:14,BracketRight:15,BrightnessDown:16,BrightnessUp:17,BrowserBack:18,BrowserFavorites:19,BrowserForward:20,BrowserHome:21,BrowserRefresh:22,BrowserSearch:23,BrowserStop:24,CapsLock:25,Comma:26,ContextMenu:27,ControlLeft:28,ControlRight:29,Convert:30,Copy:31,Cut:32,Delete:33,Digit0:34,Digit1:35,Digit2:36,Digit3:37,Digit4:38,Digit5:39,Digit6:40,Digit7:41,Digit8:42,Digit9:43,DisplayToggleIntExt:44,Eject:45,End:46,Enter:47,Equal:48,Escape:49,Esc:50,F1:51,F10:52,F11:53,F12:54,F13:55,F14:56,F15:57,F16:58,F17:59,F18:60,F19:61,F2:62,F20:63,F21:64,F22:65,F23:66,F24:67,F3:68,F4:69,F5:70,F6:71,F7:72,F8:73,F9:74,Find:75,Fn:76,FnLock:77,GameButton1:78,GameButton10:79,GameButton11:80,GameButton12:81,GameButton13:82,GameButton14:83,GameButton15:84,GameButton16:85,GameButton2:86,GameButton3:87,GameButton4:88,GameButton5:89,GameButton6:90,GameButton7:91,GameButton8:92,GameButton9:93,GameButtonA:94,GameButtonB:95,GameButtonC:96,GameButtonLeft1:97,GameButtonLeft2:98,GameButtonMode:99,GameButtonRight1:100,GameButtonRight2:101,GameButtonSelect:102,GameButtonStart:103,GameButtonThumbLeft:104,GameButtonThumbRight:105,GameButtonX:106,GameButtonY:107,GameButtonZ:108,Help:109,Home:110,Hyper:111,Insert:112,IntlBackslash:113,IntlRo:114,IntlYen:115,KanaMode:116,KeyA:117,KeyB:118,KeyC:119,KeyD:120,KeyE:121,KeyF:122,KeyG:123,KeyH:124,KeyI:125,KeyJ:126,KeyK:127,KeyL:128,KeyM:129,KeyN:130,KeyO:131,KeyP:132,KeyQ:133,KeyR:134,KeyS:135,KeyT:136,KeyU:137,KeyV:138,KeyW:139,KeyX:140,KeyY:141,KeyZ:142,KeyboardLayoutSelect:143,Lang1:144,Lang2:145,Lang3:146,Lang4:147,Lang5:148,LaunchApp1:149,LaunchApp2:150,LaunchAssistant:151,LaunchControlPanel:152,LaunchMail:153,LaunchScreenSaver:154,MailForward:155,MailReply:156,MailSend:157,MediaFastForward:158,MediaPause:159,MediaPlay:160,MediaPlayPause:161,MediaRecord:162,MediaRewind:163,MediaSelect:164,MediaStop:165,MediaTrackNext:166,MediaTrackPrevious:167,MetaLeft:168,MetaRight:169,MicrophoneMuteToggle:170,Minus:171,NonConvert:172,NumLock:173,Numpad0:174,Numpad1:175,Numpad2:176,Numpad3:177,Numpad4:178,Numpad5:179,Numpad6:180,Numpad7:181,Numpad8:182,Numpad9:183,NumpadAdd:184,NumpadBackspace:185,NumpadClear:186,NumpadClearEntry:187,NumpadComma:188,NumpadDecimal:189,NumpadDivide:190,NumpadEnter:191,NumpadEqual:192,NumpadMemoryAdd:193,NumpadMemoryClear:194,NumpadMemoryRecall:195,NumpadMemoryStore:196,NumpadMemorySubtract:197,NumpadMultiply:198,NumpadParenLeft:199,NumpadParenRight:200,NumpadSubtract:201,Open:202,PageDown:203,PageUp:204,Paste:205,Pause:206,Period:207,Power:208,PrintScreen:209,PrivacyScreenToggle:210,Props:211,Quote:212,Resume:213,ScrollLock:214,Select:215,SelectTask:216,Semicolon:217,ShiftLeft:218,ShiftRight:219,ShowAllWindows:220,Slash:221,Sleep:222,Space:223,Super:224,Suspend:225,Tab:226,Turbo:227,Undo:228,WakeUp:229,ZoomToggle:230}
 B.C0=new A.x(458907)
 B.BH=new A.x(458873)
@@ -115531,9 +115531,9 @@ B.We={"Noto Sans TC 0":0,"Noto Sans TC 1":1,"Noto Sans TC 2":2,"Noto Sans TC 3":
 B.a_P=new A.dt(B.We,105,t.fF)
 B.Ks=new A.F(0.23529411764705882,0,0,0,B.j)
 B.HT=new A.bF(0.5,B.a9,B.Ks,B.z8,10)
-B.Sj=s([B.HT],t.F)
+B.Si=s([B.HT],t.F)
 B.Zi=new A.lK(B.pr,B.G)
-B.a_R=new A.iS(null,null,null,B.Sj,B.Zi)
+B.a_R=new A.iS(null,null,null,B.Si,B.Zi)
 B.a_S=new A.Gi(0,"userInitiated")
 B.Ey=new A.Gi(1,"sessionExpired")
 B.Ez=new A.Gi(2,"sessionMissing")
@@ -115615,9 +115615,9 @@ B.a0J=new A.ao(B.em,!0,!0,!1,!1,B.c0)
 B.a0K=new A.ao(B.hw,!1,!1,!1,!0,B.B)
 B.a0L=new A.ao(B.ei,!0,!1,!1,!1,B.c1)
 B.Pz=s(["NEW COLLECTION 2025 RELEASED","THE BOSIBORI SOFA NOW AVAILABLE","CUSTOM FURNITURE COMMISSIONS OPEN","STUDIO VISITS BY PRIVATE APPOINTMENT IN RUIRU"],t.s)
-B.R0=s(["All our sofa cushion are spring based, in the case you want simple cushion or fibre that is available, or indicated","We have various types of fabrics to choose from.","Production timeline is 4 - 8 weeks, but could vary.","70% is required to process your order and 30% balance to be paid upon delivery.","Design changes will incur extra charges.","Customized designs or measurements will incur different prices depending on the design and/or measurements.","Prices on catalog are based on the measurements stated and/or fabric and wood type","Prices on the products exclude delivery charges"],t.s)
-B.QG=s(["ss-pillow-003","ss-zol-001"],t.s)
-B.EW=new A.Ut("DESIGNED INTENTIONALLY. CRAFTED BEAUTIFULLY.","We are a furniture design studio based in Nairobi, Kenya. Our designs are inspired by contemporary African proportions.","assets/images/products/hero_sofa.jpg",!1,"","EXPLORE COLLECTION","/shop",B.Pz,"Our Story","MADE FOR BEAUTIFULLY LIVED SPACES","At Sage, we believe the spaces we live in quietly shape the way we experience life.","At Sage, we believe the spaces we live in quietly shape the way we experience life. What began as a passion for creating beautiful furniture has grown into a deeper pursuit, designing pieces that bring warmth, comfort, and intention into everyday living.\n\nWe create furniture not simply to fill spaces, but to transform them into places of connection, rest, and beautiful moments.\n\nEvery Sage piece is thoughtfully crafted with an appreciation for detail, quality craftsmanship, and the belief that home should feel like an extension of who you are.\n\nMore than furniture, Sage is about creating spaces people genuinely love coming back to.\n\nDesigned intentionally. Crafted beautifully. Made for beautifully lived spaces.","The Story Behind Sage\n\nSage began with my own home and a desire to create spaces that felt as good as they looked.\n\nWhen furnishing my space, I discovered that a home is about more than beautiful furniture. It is about the feeling a space creates, the memories it holds and the way it welcomes you back, day after day. That experience shaped my approach to design and became the foundation of Sage Studio.\n\nThe first Sage piece, the Bosibori Sofa, was designed for me. I wanted something that offered comfort, character and a sense of belonging. Today, that same thinking guides how I approach every design, balancing function, form, materials and the individuality of the people who will live with each piece.\n\nI draw inspiration from the richness of African culture, craftsmanship and the stories embedded in the things we create. Through Sage, I hope to reinterpret these influences into thoughtful furniture and interiors that feel personal, enduring and beautifully lived in.\n\nBosibori Maureen\nFounder & Creative Director, Sage Studio","assets/images/founder/founder_portrait.jpg","https://www.youtube.com/watch?v=Wf0E_0XOzIc","sagestudio.ke@gmail.com","+254 794 001715","Kamakis, Ruiru, Kenya","Monday \u2013 Friday: 09:00 \u2013 17:00 EAT (By private appointment only)",B.R0,B.QG)
+B.R_=s(["All our sofa cushion are spring based, in the case you want simple cushion or fibre that is available, or indicated","We have various types of fabrics to choose from.","Production timeline is 4 - 8 weeks, but could vary.","70% is required to process your order and 30% balance to be paid upon delivery.","Design changes will incur extra charges.","Customized designs or measurements will incur different prices depending on the design and/or measurements.","Prices on catalog are based on the measurements stated and/or fabric and wood type","Prices on the products exclude delivery charges"],t.s)
+B.T6=s(["ss-sel-001","ss-zol-020"],t.s)
+B.EW=new A.Ut("DESIGNED INTENTIONALLY. CRAFTED BEAUTIFULLY.","We are a furniture design studio based in Nairobi, Kenya. Our designs are inspired by contemporary African proportions.","assets/images/products/hero_sofa.jpg",!1,"","EXPLORE COLLECTION","/shop",B.Pz,"Our Story","MADE FOR BEAUTIFULLY LIVED SPACES","At Sage, we believe the spaces we live in quietly shape the way we experience life.","At Sage, we believe the spaces we live in quietly shape the way we experience life. What began as a passion for creating beautiful furniture has grown into a deeper pursuit, designing pieces that bring warmth, comfort, and intention into everyday living.\n\nWe create furniture not simply to fill spaces, but to transform them into places of connection, rest, and beautiful moments.\n\nEvery Sage piece is thoughtfully crafted with an appreciation for detail, quality craftsmanship, and the belief that home should feel like an extension of who you are.\n\nMore than furniture, Sage is about creating spaces people genuinely love coming back to.\n\nDesigned intentionally. Crafted beautifully. Made for beautifully lived spaces.","The Story Behind Sage\n\nSage began with my own home and a desire to create spaces that felt as good as they looked.\n\nWhen furnishing my space, I discovered that a home is about more than beautiful furniture. It is about the feeling a space creates, the memories it holds and the way it welcomes you back, day after day. That experience shaped my approach to design and became the foundation of Sage Studio.\n\nThe first Sage piece, the Bosibori Sofa, was designed for me. I wanted something that offered comfort, character and a sense of belonging. Today, that same thinking guides how I approach every design, balancing function, form, materials and the individuality of the people who will live with each piece.\n\nI draw inspiration from the richness of African culture, craftsmanship and the stories embedded in the things we create. Through Sage, I hope to reinterpret these influences into thoughtful furniture and interiors that feel personal, enduring and beautifully lived in.\n\nBosibori Maureen\nFounder & Creative Director, Sage Studio","assets/images/founder/founder_portrait.jpg","https://www.youtube.com/watch?v=Wf0E_0XOzIc","sagestudio.ke@gmail.com","+254 794 001715","Kamakis, Ruiru, Kenya","Monday \u2013 Friday: 09:00 \u2013 17:00 EAT (By private appointment only)",B.R_,B.T6)
 B.a0M=new A.G(0,32)
 B.a0N=new A.G(1e5,1e5)
 B.EX=new A.G(10,10)
