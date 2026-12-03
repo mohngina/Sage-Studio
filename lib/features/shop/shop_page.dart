@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import '../../core/routing/app_router.dart';
+import '../../core/services/site_cms_service.dart';
 import '../../core/theme/design_tokens.dart';
 import '../../core/theme/typography.dart';
 import '../../core/widgets/thin_rule.dart';
@@ -112,7 +113,7 @@ class _ShopPageState extends State<ShopPage> {
     }
 
     // 3. Top-level Shop Catalogue (Categories view - 2 Clans per Row)
-    const clans = ProductData.sampleClans;
+    final clans = SiteCmsService.instance.activeClans;
     final filteredClans = _selectedCategory == 'ALL'
         ? clans
         : clans.where((c) => c.department.toUpperCase().contains(_selectedCategory.split(' ')[0])).toList();

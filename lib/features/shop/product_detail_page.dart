@@ -8,7 +8,7 @@ import '../../core/widgets/sage_button.dart';
 import '../../core/widgets/hover_image.dart';
 import '../../core/widgets/info_centre_modal.dart';
 import '../../models/product_model.dart';
-import '../../data/product_data.dart';
+import '../../core/services/site_cms_service.dart';
 import 'cart_controller.dart';
 import 'widgets/cart_drawer.dart';
 import 'widgets/favourite_button.dart';
@@ -52,8 +52,9 @@ class _ProductDetailPageState extends State<ProductDetailPage> {
     final isMobile = Breakpoints.isMobile(context);
     final isCompact = screenWidth < 600;
     final product = widget.product;
-    final otherProductsInClan =
-        ProductData.sampleProducts.where((p) => p.id != product.id && p.clan == product.clan).toList();
+    final otherProductsInClan = SiteCmsService.instance.activeProducts
+        .where((p) => p.id != product.id && p.clan == product.clan)
+        .toList();
 
     return SingleChildScrollView(
       child: Column(

@@ -26,12 +26,14 @@ class AuthService extends ChangeNotifier {
   AuthService._();
   static final AuthService instance = AuthService._();
 
+  static const String defaultAdminEmail = 'sagestudio.ke@gmail.com';
   static const _postAuthRouteKey = 'sage_post_auth_route';
 
   AuthStatus _status = AuthStatus.unconfigured;
   bool _clientInitialised = false;
   User? _user;
   bool _passwordRecovery = false;
+  bool _isAdmin = false;
   String? _initError;
   StreamSubscription<AuthState>? _sub;
   final List<FutureOr<void> Function()> _signOutHooks = [];
@@ -47,7 +49,34 @@ class AuthService extends ChangeNotifier {
   bool get isClientReady => _clientInitialised;
   bool get isSignedIn => _status == AuthStatus.signedIn && _user != null;
   bool get isPasswordRecovery => _passwordRecovery;
+  bool get isAdmin => isSignedIn && _isAdmin;
+  bool get isDefaultAdminEmail =>
+      (_user?.email ?? '').trim().toLowerCase() == defaultAdminEmail;
   String? get initError => _initError;
+
+  Future<void> refreshAdminStatus() async {
+    if (!_clientInitialised || _user == null) {
+      if (_isAdmin) {
+        _isAdmin = false;
+        notifyListeners();
+      }
+      return;
+    }
+    try {
+      final row = await Supabase.instance.client
+          .from('profiles')
+          .select('role')
+          .eq('id', _user!.id)
+          .maybeSingle();
+      final next = (row?['role']?.toString() ?? '') == 'admin';
+      if (next != _isAdmin) {
+        _isAdmin = next;
+        notifyListeners();
+      }
+    } catch (_) {
+      // Non-fatal: keep existing _isAdmin state.
+    }
+  }
 
   String get displayName {
     final meta = _user?.userMetadata ?? const {};
@@ -156,6 +185,7 @@ class AuthService extends ChangeNotifier {
   void addSignInHook(FutureOr<void> Function(User user) hook) => _signInHooks.add(hook);
 
   Future<void> _runSignOutHooks() async {
+    _isAdmin = false;
     for (final hook in List.of(_signOutHooks)) {
       try {
         await hook();
@@ -164,11 +194,15 @@ class AuthService extends ChangeNotifier {
   }
 
   Future<void> _runSignInHooks(User user) async {
-    for (final hook in List.of(_signInHooks)) {
-      try {
-        await hook(user);
-      } catch (_) {}
-    }
+    await Future.wait([
+      for (final hook in List.of(_signInHooks))
+        Future<void>(() async {
+          try {
+            await hook(user);
+          } catch (_) {}
+        }),
+      refreshAdminStatus(),
+    ]);
   }
 
   String? get _redirectUrl {
@@ -180,19 +214,28 @@ class AuthService extends ChangeNotifier {
   /// Remember where to return the visitor after sign-in (survives the full
   /// page redirect used by Google OAuth and email links).
   Future<void> rememberReturnRoute(String? route) async {
-    final prefs = await SharedPreferences.getInstance();
-    if (route == null || route.isEmpty || route.startsWith('/sign-in')) {
-      await prefs.remove(_postAuthRouteKey);
-    } else {
-      await prefs.setString(_postAuthRouteKey, route);
+    try {
+      final prefs = await SharedPreferences.getInstance().timeout(const Duration(seconds: 2));
+      if (route == null || route.isEmpty || route.startsWith('/sign-in')) {
+        await prefs.remove(_postAuthRouteKey);
+      } else {
+        await prefs.setString(_postAuthRouteKey, route);
+      }
+    } catch (e) {
+      debugPrint('[AuthService.rememberReturnRoute] skipped: $e');
     }
   }
 
   Future<String?> _takeStoredRoute() async {
-    final prefs = await SharedPreferences.getInstance();
-    final route = prefs.getString(_postAuthRouteKey);
-    await prefs.remove(_postAuthRouteKey);
-    return route;
+    try {
+      final prefs = await SharedPreferences.getInstance().timeout(const Duration(seconds: 2));
+      final route = prefs.getString(_postAuthRouteKey);
+      await prefs.remove(_postAuthRouteKey);
+      return route;
+    } catch (e) {
+      debugPrint('[AuthService._takeStoredRoute] skipped: $e');
+      return null;
+    }
   }
 
   Future<String?> takeReturnRoute() => _takeStoredRoute();
@@ -203,8 +246,13 @@ class AuthService extends ChangeNotifier {
   Future<AuthResult> signInWithPassword(String email, String password) async {
     if (!isConfigured) return _notConfigured();
     try {
-      await _auth.signInWithPassword(email: email.trim(), password: password);
+      await _auth
+          .signInWithPassword(email: email.trim(), password: password)
+          .timeout(const Duration(seconds: 25));
       return const AuthResult.success('Welcome back.');
+    } on TimeoutException {
+      return const AuthResult.failure(
+          'Sign-in timed out while waiting for the server. Check your connection and try again.');
     } on AuthException catch (e) {
       return AuthResult.failure(_friendly(e));
     } catch (_) {
@@ -220,20 +268,25 @@ class AuthService extends ChangeNotifier {
   }) async {
     if (!isConfigured) return _notConfigured();
     try {
-      final res = await _auth.signUp(
-        email: email.trim(),
-        password: password,
-        data: {
-          'full_name': fullName.trim(),
-          'phone': phone.trim(),
-        },
-        emailRedirectTo: _redirectUrl,
-      );
+      final res = await _auth
+          .signUp(
+            email: email.trim(),
+            password: password,
+            data: {
+              'full_name': fullName.trim(),
+              'phone': phone.trim(),
+            },
+            emailRedirectTo: _redirectUrl,
+          )
+          .timeout(const Duration(seconds: 25));
       if (res.session == null) {
         return const AuthResult.success(
             'Account created. Please check your inbox and confirm your email address to finish signing in.');
       }
       return const AuthResult.success('Your account has been created.');
+    } on TimeoutException {
+      return const AuthResult.failure(
+          'Account creation timed out while waiting for the server. Check your connection or Supabase email/SMTP settings and try again.');
     } on AuthException catch (e) {
       return AuthResult.failure(_friendly(e));
     } catch (_) {
@@ -258,7 +311,12 @@ class AuthService extends ChangeNotifier {
   Future<AuthResult> sendPasswordReset(String email) async {
     if (!isConfigured) return _notConfigured();
     try {
-      await _auth.resetPasswordForEmail(email.trim(), redirectTo: _redirectUrl);
+      await _auth
+          .resetPasswordForEmail(email.trim(), redirectTo: _redirectUrl)
+          .timeout(const Duration(seconds: 25));
+    } on TimeoutException {
+      return const AuthResult.failure(
+          'Password reset timed out while waiting for the server. Please try again.');
     } on AuthException catch (e) {
       if (e.statusCode == '429') return AuthResult.failure(_friendly(e));
     } catch (_) {
@@ -272,10 +330,12 @@ class AuthService extends ChangeNotifier {
     if (!isConfigured) return _notConfigured();
     if (!isSignedIn) return const AuthResult.failure('Your reset link has expired. Please request a new one.');
     try {
-      await _auth.updateUser(UserAttributes(password: newPassword));
+      await _auth.updateUser(UserAttributes(password: newPassword)).timeout(const Duration(seconds: 25));
       _passwordRecovery = false;
       notifyListeners();
       return const AuthResult.success('Your password has been updated.');
+    } on TimeoutException {
+      return const AuthResult.failure('Updating password timed out. Please try again.');
     } on AuthException catch (e) {
       return AuthResult.failure(_friendly(e));
     } catch (_) {

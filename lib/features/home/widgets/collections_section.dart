@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import '../../../core/routing/app_router.dart';
+import '../../../core/services/site_cms_service.dart';
 import '../../../core/theme/design_tokens.dart';
 import '../../../core/theme/typography.dart';
 import '../../../core/responsive/breakpoints.dart';
 import '../../../core/widgets/section_heading.dart';
 import '../../../core/widgets/hover_image.dart';
-import '../../../data/product_data.dart';
 import '../../../models/product_model.dart';
 import '../../../core/widgets/sage_button.dart';
 
@@ -16,10 +16,8 @@ class CollectionsSection extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final isMobile = Breakpoints.isMobile(context);
-    const featuredProducts = [
-      ProductData.sageSelectPillowBrownDiamond,
-      ProductData.zola1Seater,
-    ];
+    final featuredProducts = SiteCmsService.instance.featuredProducts(count: 2);
+    if (featuredProducts.isEmpty) return const SizedBox.shrink();
 
     return Padding(
       padding: EdgeInsets.symmetric(
@@ -53,13 +51,15 @@ class CollectionsSection extends StatelessWidget {
                           onNavigate: onNavigate,
                         ),
                       ),
-                      const SizedBox(width: DesignTokens.xl),
-                      Expanded(
-                        child: _ProductCardLarge(
-                          product: featuredProducts[1],
-                          onNavigate: onNavigate,
+                      if (featuredProducts.length > 1) ...[
+                        const SizedBox(width: DesignTokens.xl),
+                        Expanded(
+                          child: _ProductCardLarge(
+                            product: featuredProducts[1],
+                            onNavigate: onNavigate,
+                          ),
                         ),
-                      ),
+                      ],
                     ],
                   ),
                 )
@@ -67,10 +67,11 @@ class CollectionsSection extends StatelessWidget {
                 Column(
                   children: [
                     Padding(
-                      padding: const EdgeInsets.only(bottom: DesignTokens.xl),
+                      padding: EdgeInsets.only(bottom: featuredProducts.length > 1 ? DesignTokens.xl : 0),
                       child: _ProductCardLarge(product: featuredProducts[0], onNavigate: onNavigate),
                     ),
-                    _ProductCardLarge(product: featuredProducts[1], onNavigate: onNavigate),
+                    if (featuredProducts.length > 1)
+                      _ProductCardLarge(product: featuredProducts[1], onNavigate: onNavigate),
                   ],
                 ),
             ],

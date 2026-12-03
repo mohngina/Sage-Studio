@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
-import '../../data/product_data.dart';
 import '../../models/product_model.dart';
+import '../services/site_cms_service.dart';
+import '../../features/admin/admin_page.dart';
 import '../../features/home/home_page.dart';
 import '../../features/services/services_page.dart';
 import '../../features/gallery/gallery_page.dart';
@@ -20,7 +21,7 @@ class AppRouter {
   static ClanCategory? findClan(String? raw) {
     final target = raw?.trim().toLowerCase();
     if (target == null || target.isEmpty) return null;
-    for (final clan in ProductData.sampleClans) {
+    for (final clan in SiteCmsService.instance.activeClans) {
       if (clanSlug(clan) == target ||
           clan.id.toLowerCase() == target ||
           clan.name.toLowerCase() == target ||
@@ -32,14 +33,9 @@ class AppRouter {
   }
 
   static Product? findProduct(String? raw) {
-    final target = raw?.trim().toLowerCase();
-    if (target == null || target.isEmpty) return null;
-    for (final p in ProductData.sampleProducts) {
-      if (p.id.toLowerCase() == target || p.code.toLowerCase() == target) {
-        return p;
-      }
-    }
-    return null;
+    final p = SiteCmsService.instance.findProduct(raw);
+    if (p == null || !p.active) return null;
+    return p;
   }
 
   static String clanRoute(ClanCategory clan) => '/shop/${clanSlug(clan)}';
@@ -117,7 +113,10 @@ class AppRouter {
           onNavigate: onNavigate,
           initialMode: authModeFromQuery(uri?.queryParameters['mode']),
           returnRoute: uri?.queryParameters['return'],
+          initialEmail: uri?.queryParameters['email'],
         );
+      case 'admin':
+        return AdminPage(onNavigate: onNavigate);
       case 'account':
         final tab = segments.length >= 2 ? segments[1] : uri?.queryParameters['tab'];
         return AccountPage(onNavigate: onNavigate, initialTab: tab);

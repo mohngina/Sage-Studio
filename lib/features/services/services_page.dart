@@ -6,7 +6,7 @@ import '../../core/responsive/responsive_layout.dart';
 import '../../core/widgets/thin_rule.dart';
 import '../../core/widgets/sage_button.dart';
 import '../../core/widgets/hover_image.dart';
-import '../../data/content_data.dart';
+import '../../core/services/site_cms_service.dart';
 import '../../models/service_model.dart';
 import '../home/widgets/footer_section.dart';
 
@@ -18,7 +18,7 @@ class ServicesPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final isMobile = Breakpoints.isMobile(context);
-    const services = ContentData.services;
+    final services = SiteCmsService.instance.activeServices;
 
     return SingleChildScrollView(
       child: Column(

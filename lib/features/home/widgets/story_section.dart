@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
+import '../../../core/services/site_cms_service.dart';
 import '../../../core/theme/design_tokens.dart';
 import '../../../core/theme/typography.dart';
 import '../../../core/responsive/breakpoints.dart';
 import '../../../core/responsive/responsive_layout.dart';
 import '../../../core/widgets/hover_image.dart';
 import '../../../core/widgets/sage_button.dart';
-import '../../../data/content_data.dart';
 
 class StorySection extends StatelessWidget {
   final Function(String) onNavigate;
@@ -14,6 +14,7 @@ class StorySection extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final isMobile = Breakpoints.isMobile(context);
+    final content = SiteCmsService.instance.content;
 
     return Container(
       color: DesignTokens.softBackground,
@@ -28,8 +29,8 @@ class StorySection extends StatelessWidget {
             mobile: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                const HoverImage(
-                  imageUrl: ContentData.founderImage,
+                HoverImage(
+                  imageUrl: content.founderImage,
                   aspectRatio: 3 / 4,
                 ),
                 const SizedBox(height: DesignTokens.xl),
@@ -39,10 +40,10 @@ class StorySection extends StatelessWidget {
             desktop: Row(
               crossAxisAlignment: CrossAxisAlignment.center,
               children: [
-                const Expanded(
+                Expanded(
                   flex: 5,
                   child: HoverImage(
-                    imageUrl: ContentData.founderImage,
+                    imageUrl: content.founderImage,
                     aspectRatio: 4 / 5,
                   ),
                 ),
@@ -75,7 +76,7 @@ class _StoryTextContent extends StatelessWidget {
         ),
         const SizedBox(height: DesignTokens.lg),
         Text(
-          ContentData.founderBioFull,
+          SiteCmsService.instance.content.founderBioFull,
           style: AppTypography.bodyLarge(color: DesignTokens.textPrimary),
         ),
         const SizedBox(height: DesignTokens.xxl),

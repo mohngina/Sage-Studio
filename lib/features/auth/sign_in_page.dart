@@ -33,8 +33,15 @@ class SignInPage extends StatefulWidget {
   /// Route to open after a successful sign-in (e.g. the product the visitor
   /// was viewing). Must be an internal path beginning with '/'.
   final String? returnRoute;
+  final String? initialEmail;
 
-  const SignInPage({super.key, required this.onNavigate, this.initialMode = AuthMode.signIn, this.returnRoute});
+  const SignInPage({
+    super.key,
+    required this.onNavigate,
+    this.initialMode = AuthMode.signIn,
+    this.returnRoute,
+    this.initialEmail,
+  });
 
   @override
   State<SignInPage> createState() => _SignInPageState();
@@ -43,7 +50,11 @@ class SignInPage extends StatefulWidget {
 class _SignInPageState extends State<SignInPage> {
   final _formKey = GlobalKey<FormState>();
   final _name = TextEditingController();
-  final _email = TextEditingController();
+  late final TextEditingController _email = TextEditingController(
+    text: (widget.initialEmail ?? '').trim().isNotEmpty
+        ? widget.initialEmail!.trim()
+        : (widget.returnRoute == '/admin' ? AuthService.defaultAdminEmail : ''),
+  );
   final _phone = TextEditingController();
   final _password = TextEditingController();
   final _confirm = TextEditingController();
@@ -96,30 +107,38 @@ class _SignInPageState extends State<SignInPage> {
     });
     final auth = AuthService.instance;
     AuthResult result;
-    switch (_mode) {
-      case AuthMode.signIn:
-        await auth.rememberReturnRoute(null);
-        result = await auth.signInWithPassword(_email.text, _password.text);
-        break;
-      case AuthMode.register:
-        await auth.rememberReturnRoute(_safeReturn ?? '/account');
-        result = await auth.register(
-          fullName: _name.text,
-          email: _email.text,
-          phone: _phone.text,
-          password: _password.text,
-        );
-        break;
-      case AuthMode.reset:
-        result = await auth.sendPasswordReset(_email.text);
-        break;
-      case AuthMode.updatePassword:
-        result = await auth.updatePassword(_password.text);
-        break;
+    try {
+      switch (_mode) {
+        case AuthMode.signIn:
+          await auth.rememberReturnRoute(null);
+          result = await auth.signInWithPassword(_email.text, _password.text);
+          break;
+        case AuthMode.register:
+          await auth.rememberReturnRoute(_safeReturn ?? '/account');
+          result = await auth.register(
+            fullName: _name.text,
+            email: _email.text,
+            phone: _phone.text,
+            password: _password.text,
+          );
+          break;
+        case AuthMode.reset:
+          result = await auth.sendPasswordReset(_email.text);
+          break;
+        case AuthMode.updatePassword:
+          result = await auth.updatePassword(_password.text);
+          break;
+      }
+    } catch (e) {
+      debugPrint('[SignInPage._submit] unexpected error: $e');
+      result = const AuthResult.failure('Something went wrong. Please try again.');
+    } finally {
+      if (mounted) {
+        setState(() => _busy = false);
+      }
     }
     if (!mounted) return;
     setState(() {
-      _busy = false;
       if (result.ok) {
         _success = result.message;
       } else {

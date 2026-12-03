@@ -1,10 +1,9 @@
 import '../../data/product_data.dart';
 import '../../models/product_model.dart';
+import 'site_cms_service.dart';
 
-/// Read-only lookups over the EXISTING catalogue in `ProductData`.
-///
-/// Supabase rows store only product ids (+ variant); everything displayed is
-/// resolved here so no product data is duplicated or invented.
+/// Live lookups over the product catalogue (synced with Supabase via [SiteCmsService],
+/// with static fallback to [ProductData]).
 class CatalogueLookup {
   CatalogueLookup._();
 
@@ -14,7 +13,8 @@ class CatalogueLookup {
 
   static final Map<String, Product> _byId = {for (final p in ProductData.sampleProducts) p.id: p};
 
-  static Product? byId(String productId) => _byId[productId];
+  static Product? byId(String productId) =>
+      SiteCmsService.instance.findProduct(productId) ?? _byId[productId];
 
   static bool hasVariants(Product p) => p.coverOnlyPriceKsh != null;
 
@@ -25,7 +25,7 @@ class CatalogueLookup {
       final suffix = '-$v';
       if (lineId.endsWith(suffix)) {
         final base = lineId.substring(0, lineId.length - suffix.length);
-        if (_byId.containsKey(base)) return (productId: base, variant: v);
+        if (byId(base) != null) return (productId: base, variant: v);
       }
     }
     return (productId: lineId, variant: standard);
@@ -34,7 +34,7 @@ class CatalogueLookup {
   /// Rebuilds the exact cart [Product] the existing UI would create for a
   /// product id + variant, or null if the product/variant no longer exists.
   static Product? resolve(String productId, String variant) {
-    final base = _byId[productId];
+    final base = byId(productId);
     if (base == null) return null;
     if (hasVariants(base)) {
       if (variant == coverOnly) return base.withPillowOption('Cover only');
@@ -50,5 +50,5 @@ class CatalogueLookup {
   }
 
   /// The base (non-variant) product for any cart line id.
-  static Product? baseForLineId(String lineId) => _byId[parseLineId(lineId).productId];
+  static Product? baseForLineId(String lineId) => byId(parseLineId(lineId).productId);
 }

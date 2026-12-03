@@ -138,6 +138,7 @@ class SiteHeader extends StatelessWidget implements PreferredSizeWidget {
                     const SizedBox(width: DesignTokens.md),
                     _FavouritesIconButton(onNavigate: onNavigate),
                     _AccountIconButton(onNavigate: onNavigate),
+                    _AdminNavButton(onNavigate: onNavigate),
                     _CartIconButton(onNavigate: onNavigate),
                   ],
                 )
@@ -150,6 +151,7 @@ class SiteHeader extends StatelessWidget implements PreferredSizeWidget {
                     ),
                     _FavouritesIconButton(onNavigate: onNavigate),
                     _AccountIconButton(onNavigate: onNavigate),
+                    _AdminNavButton(onNavigate: onNavigate),
                     _CartIconButton(onNavigate: onNavigate),
                     const SizedBox(width: DesignTokens.sm),
                     IconButton(
@@ -166,6 +168,37 @@ class SiteHeader extends StatelessWidget implements PreferredSizeWidget {
           ),
         ),
       ),
+    );
+  }
+}
+
+class _AdminNavButton extends StatelessWidget {
+  final Function(String) onNavigate;
+  const _AdminNavButton({required this.onNavigate});
+
+  @override
+  Widget build(BuildContext context) {
+    return ListenableBuilder(
+      listenable: AuthService.instance,
+      builder: (context, _) {
+        if (!AuthService.instance.isAdmin) return const SizedBox.shrink();
+        return Padding(
+          padding: const EdgeInsets.only(right: 4),
+          child: OutlinedButton(
+            style: OutlinedButton.styleFrom(
+              side: const BorderSide(color: DesignTokens.burntOrange, width: 1.0),
+              shape: const RoundedRectangleBorder(borderRadius: BorderRadius.zero),
+              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+              minimumSize: const Size(0, 32),
+            ),
+            onPressed: () => onNavigate('/admin'),
+            child: Text(
+              'ADMIN',
+              style: AppTypography.labelUppercase(color: DesignTokens.burntOrange).copyWith(fontSize: 11),
+            ),
+          ),
+        );
+      },
     );
   }
 }

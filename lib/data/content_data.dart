@@ -31,6 +31,7 @@ class ContentData {
       "The Story Behind Sage\n\nSage began with my own home and a desire to create spaces that felt as good as they looked.\n\nWhen furnishing my space, I discovered that a home is about more than beautiful furniture. It is about the feeling a space creates, the memories it holds and the way it welcomes you back, day after day. That experience shaped my approach to design and became the foundation of Sage Studio.\n\nThe first Sage piece, the Bosibori Sofa, was designed for me. I wanted something that offered comfort, character and a sense of belonging. Today, that same thinking guides how I approach every design, balancing function, form, materials and the individuality of the people who will live with each piece.\n\nI draw inspiration from the richness of African culture, craftsmanship and the stories embedded in the things we create. Through Sage, I hope to reinterpret these influences into thoughtful furniture and interiors that feel personal, enduring and beautifully lived in.\n\nBosibori Maureen\nFounder & Creative Director, Sage Studio";
 
   static const String founderImage = "assets/images/founder/founder_portrait.jpg";
+  static const String founderFilmUrl = "https://www.youtube.com/watch?v=Wf0E_0XOzIc";
 
   // Verbatim 8-Point Info Centre Terms from Brand Specification
   static const List<String> infoCentreItems = [

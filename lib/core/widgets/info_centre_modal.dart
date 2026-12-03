@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import '../theme/design_tokens.dart';
 import '../theme/typography.dart';
 import '../widgets/thin_rule.dart';
-import '../../data/content_data.dart';
+import '../services/site_cms_service.dart';
 
 class InfoCentreModal extends StatelessWidget {
   const InfoCentreModal({super.key});
@@ -16,7 +16,7 @@ class InfoCentreModal extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final items = ContentData.infoCentreItems;
+    final items = SiteCmsService.instance.content.infoCentreItems;
 
     return Dialog(
       backgroundColor: DesignTokens.primaryBackground,

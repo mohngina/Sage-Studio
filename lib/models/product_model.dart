@@ -25,6 +25,8 @@ class Product {
   final String availability;
   final List<String> details;
   final bool isNew;
+  final bool active;
+  final int sortOrder;
 
   const Product({
     required this.id,
@@ -53,6 +55,8 @@ class Product {
     this.availability = 'Made to order. Custom finishes available.',
     this.details = const [],
     this.isNew = false,
+    this.active = true,
+    this.sortOrder = 0,
   });
 
   double get price => priceKsh;
@@ -88,8 +92,174 @@ class Product {
       availability: availability,
       details: details,
       isNew: isNew,
+      active: active,
+      sortOrder: sortOrder,
     );
   }
+
+  Product copyWith({
+    String? id,
+    String? code,
+    String? title,
+    String? subtitle,
+    double? priceKsh,
+    double? customPriceUsd,
+    double? coverOnlyPriceKsh,
+    double? coverOnlyPriceUsd,
+    String? priceKshLabel,
+    String? priceUsdLabel,
+    String? mainImage,
+    String? hoverImage,
+    String? category,
+    String? clan,
+    String? description,
+    String? size,
+    String? length,
+    String? cushionType,
+    String? craftedIn,
+    List<String>? makers,
+    List<String>? materials,
+    String? woodType,
+    String? dimensions,
+    String? availability,
+    List<String>? details,
+    bool? isNew,
+    bool? active,
+    int? sortOrder,
+  }) =>
+      Product(
+        id: id ?? this.id,
+        code: code ?? this.code,
+        title: title ?? this.title,
+        subtitle: subtitle ?? this.subtitle,
+        priceKsh: priceKsh ?? this.priceKsh,
+        customPriceUsd: customPriceUsd ?? this.customPriceUsd,
+        coverOnlyPriceKsh: coverOnlyPriceKsh ?? this.coverOnlyPriceKsh,
+        coverOnlyPriceUsd: coverOnlyPriceUsd ?? this.coverOnlyPriceUsd,
+        priceKshLabel: priceKshLabel ?? this.priceKshLabel,
+        priceUsdLabel: priceUsdLabel ?? this.priceUsdLabel,
+        mainImage: mainImage ?? this.mainImage,
+        hoverImage: hoverImage ?? this.hoverImage,
+        category: category ?? this.category,
+        clan: clan ?? this.clan,
+        description: description ?? this.description,
+        size: size ?? this.size,
+        length: length ?? this.length,
+        cushionType: cushionType ?? this.cushionType,
+        craftedIn: craftedIn ?? this.craftedIn,
+        makers: makers ?? this.makers,
+        materials: materials ?? this.materials,
+        woodType: woodType ?? this.woodType,
+        dimensions: dimensions ?? this.dimensions,
+        availability: availability ?? this.availability,
+        details: details ?? this.details,
+        isNew: isNew ?? this.isNew,
+        active: active ?? this.active,
+        sortOrder: sortOrder ?? this.sortOrder,
+      );
+
+  static double? _toDoubleOrNull(dynamic v) =>
+      v == null ? null : (v is num ? v.toDouble() : double.tryParse(v.toString()));
+
+  static List<String> _toStringList(dynamic v) {
+    if (v is List) return v.map((e) => e.toString()).where((e) => e.trim().isNotEmpty).toList();
+    return const [];
+  }
+
+  factory Product.fromMap(Map<String, dynamic> m, {Product? fallback}) {
+    final mainImg = (m['image_path'] ?? '').toString().trim();
+    final hoverImg = (m['hover_image'] ?? '').toString().trim();
+    final fallbackMain = fallback?.mainImage ?? '';
+    final resolvedMain = mainImg.isNotEmpty ? mainImg : fallbackMain;
+    final resolvedHover = hoverImg.isNotEmpty
+        ? hoverImg
+        : ((fallback?.hoverImage ?? '').isNotEmpty ? fallback!.hoverImage : resolvedMain);
+    final makersList = _toStringList(m['makers']);
+    final materialsList = _toStringList(m['materials']);
+    final detailsList = _toStringList(m['details']);
+
+    return Product(
+      id: (m['product_id'] ?? fallback?.id ?? '').toString(),
+      code: (m['code'] ?? fallback?.code ?? '').toString(),
+      title: (m['title'] ?? fallback?.title ?? '').toString(),
+      subtitle: (m['subtitle'] ?? fallback?.subtitle ?? '').toString(),
+      priceKsh: _toDoubleOrNull(m['price_ksh']) ?? fallback?.priceKsh ?? 0,
+      customPriceUsd: _toDoubleOrNull(m['custom_price_usd']) ?? fallback?.customPriceUsd,
+      coverOnlyPriceKsh: _toDoubleOrNull(m['cover_only_price_ksh']) ?? fallback?.coverOnlyPriceKsh,
+      coverOnlyPriceUsd: _toDoubleOrNull(m['cover_only_price_usd']) ?? fallback?.coverOnlyPriceUsd,
+      priceKshLabel: (m['price_label'] as String?) ?? fallback?.priceKshLabel,
+      priceUsdLabel: (m['price_usd_label'] as String?) ?? fallback?.priceUsdLabel,
+      mainImage: resolvedMain,
+      hoverImage: resolvedHover,
+      category: (m['category']?.toString().trim().isNotEmpty ?? false)
+          ? m['category'].toString()
+          : (fallback?.category ?? 'SOFAS'),
+      clan: (m['clan']?.toString().trim().isNotEmpty ?? false)
+          ? m['clan'].toString()
+          : (fallback?.clan ?? 'The Bosibori Clan'),
+      description: (m['description']?.toString().trim().isNotEmpty ?? false)
+          ? m['description'].toString()
+          : (fallback?.description ?? ''),
+      size: (m['size']?.toString().trim().isNotEmpty ?? false)
+          ? m['size'].toString()
+          : (fallback?.size ?? 'Standard'),
+      length: (m['length']?.toString().trim().isNotEmpty ?? false)
+          ? m['length'].toString()
+          : (fallback?.length ?? 'Custom'),
+      cushionType: (m['cushion_type']?.toString().trim().isNotEmpty ?? false)
+          ? m['cushion_type'].toString()
+          : (fallback?.cushionType ?? 'Pocket springs & density foam'),
+      craftedIn: (m['crafted_in']?.toString().trim().isNotEmpty ?? false)
+          ? m['crafted_in'].toString()
+          : (fallback?.craftedIn ?? ''),
+      makers: makersList.isNotEmpty ? makersList : (fallback?.makers ?? const []),
+      materials: materialsList.isNotEmpty ? materialsList : (fallback?.materials ?? const []),
+      woodType: (m['wood_type']?.toString().trim().isNotEmpty ?? false)
+          ? m['wood_type'].toString()
+          : (fallback?.woodType ?? ''),
+      dimensions: (m['dimensions']?.toString().trim().isNotEmpty ?? false)
+          ? m['dimensions'].toString()
+          : (fallback?.dimensions ?? ''),
+      availability: (m['availability']?.toString().trim().isNotEmpty ?? false)
+          ? m['availability'].toString()
+          : (fallback?.availability ?? 'Made to order. Custom finishes available.'),
+      details: detailsList.isNotEmpty ? detailsList : (fallback?.details ?? const []),
+      isNew: m.containsKey('is_new') ? (m['is_new'] == true) : (fallback?.isNew ?? false),
+      active: m.containsKey('active') ? (m['active'] != false) : (fallback?.active ?? true),
+      sortOrder: (m['sort_order'] as num?)?.toInt() ?? (fallback?.sortOrder ?? 0),
+    );
+  }
+
+  Map<String, dynamic> toDbMap() => {
+        'product_id': id,
+        'code': code,
+        'title': title,
+        'subtitle': subtitle,
+        'clan': clan,
+        'image_path': mainImage,
+        'hover_image': hoverImage.isNotEmpty ? hoverImage : mainImage,
+        'price_ksh': priceKsh,
+        'custom_price_usd': customPriceUsd,
+        'cover_only_price_ksh': coverOnlyPriceKsh,
+        'cover_only_price_usd': coverOnlyPriceUsd,
+        'price_label': priceKshLabel,
+        'price_usd_label': priceUsdLabel,
+        'category': category,
+        'description': description,
+        'size': size,
+        'length': length,
+        'cushion_type': cushionType,
+        'crafted_in': craftedIn,
+        'makers': makers,
+        'materials': materials,
+        'wood_type': woodType,
+        'dimensions': dimensions,
+        'availability': availability,
+        'details': details,
+        'is_new': isNew,
+        'active': active,
+        'sort_order': sortOrder,
+      };
 }
 
 class ClanCategory {

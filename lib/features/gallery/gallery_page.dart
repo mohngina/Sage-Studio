@@ -6,7 +6,7 @@ import '../../core/responsive/responsive_layout.dart';
 import '../../core/widgets/signature_watermark.dart';
 import '../../core/widgets/thin_rule.dart';
 import '../../core/widgets/image_frame.dart';
-import '../../data/gallery_data.dart';
+import '../../core/services/site_cms_service.dart';
 import '../../models/gallery_model.dart';
 import '../home/widgets/footer_section.dart';
 
@@ -69,7 +69,7 @@ class GalleryPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final isMobile = Breakpoints.isMobile(context);
-    final items = GalleryData.items;
+    final items = SiteCmsService.instance.activeGalleryItems;
 
     return SingleChildScrollView(
       child: Column(

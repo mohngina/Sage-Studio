@@ -6,7 +6,8 @@ import '../../core/responsive/responsive_layout.dart';
 import '../../core/widgets/signature_watermark.dart';
 import '../../core/widgets/thin_rule.dart';
 import '../../core/widgets/sage_button.dart';
-import '../../data/content_data.dart';
+import '../../core/widgets/youtube_player_widget.dart';
+import '../../core/services/site_cms_service.dart';
 import '../home/widgets/footer_section.dart';
 
 class FounderPage extends StatefulWidget {
@@ -24,7 +25,9 @@ class _FounderPageState extends State<FounderPage> {
   Widget build(BuildContext context) {
     final isMobile = Breakpoints.isMobile(context);
 
-    return SingleChildScrollView(
+    return ListenableBuilder(
+      listenable: SiteCmsService.instance,
+      builder: (context, _) => SingleChildScrollView(
       child: Column(
         children: [
           Padding(
@@ -95,6 +98,7 @@ class _FounderPageState extends State<FounderPage> {
           FooterSection(onNavigate: widget.onNavigate),
         ],
       ),
+    ),
     );
   }
 }
@@ -113,13 +117,13 @@ class _FounderPortraitFrame extends StatelessWidget {
       child: Stack(
         fit: StackFit.expand,
         children: [
-          ContentData.founderImage.startsWith('http')
+          SiteCmsService.instance.content.founderImage.startsWith('http')
               ? Image.network(
-                  ContentData.founderImage,
+                  SiteCmsService.instance.content.founderImage,
                   fit: BoxFit.cover,
                 )
               : Image.asset(
-                  ContentData.founderImage,
+                  SiteCmsService.instance.content.founderImage,
                   fit: BoxFit.cover,
                 ),
           Container(
@@ -141,12 +145,12 @@ class _FounderPortraitFrame extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  ContentData.founderTitle,
+                  SiteCmsService.instance.content.founderTitle,
                   style: AppTypography.heroTitle(color: Colors.white).copyWith(fontSize: 44),
                 ),
                 const SizedBox(height: 4),
                 Text(
-                  ContentData.founderSubtitle,
+                  SiteCmsService.instance.content.founderSubtitle,
                   style: AppTypography.labelUppercase(color: Colors.white.withValues(alpha: 0.85)),
                 ),
               ],
@@ -214,7 +218,7 @@ class _FounderContentColumn extends StatelessWidget {
         const SizedBox(height: DesignTokens.xxl),
         if (activeTab == 0) ...[
           Text(
-            ContentData.founderEssay,
+            SiteCmsService.instance.content.founderEssay,
             style: AppTypography.bodyLarge(color: DesignTokens.textPrimary),
           ),
           const SizedBox(height: DesignTokens.xxl),
@@ -224,36 +228,8 @@ class _FounderContentColumn extends StatelessWidget {
             onTap: () => onNavigate('/contact'),
           ),
         ] else ...[
-          Container(
-            height: 320,
-            color: Colors.black,
-            child: Stack(
-              alignment: Alignment.center,
-              children: [
-                Image.network(
-                  'https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=1000&q=80',
-                  fit: BoxFit.cover,
-                  width: double.infinity,
-                  height: double.infinity,
-                ),
-                Container(color: Colors.black.withValues(alpha: 0.4)),
-                Column(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Container(
-                      padding: const EdgeInsets.all(DesignTokens.md),
-                      decoration: const BoxDecoration(
-                        color: DesignTokens.burntOrange,
-                        shape: BoxShape.circle,
-                      ),
-                      child: const Icon(Icons.play_arrow, color: Colors.white, size: 32),
-                    ),
-                    const SizedBox(height: DesignTokens.md),
-                    Text('WATCH "TACTILE STILLNESS" (3:45)', style: AppTypography.labelUppercase(color: Colors.white)),
-                  ],
-                ),
-              ],
-            ),
+          YouTubeEmbedPlayer(
+            videoUrl: SiteCmsService.instance.content.founderFilmUrl,
           ),
         ],
       ],
