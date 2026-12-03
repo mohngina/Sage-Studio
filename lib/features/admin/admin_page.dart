@@ -966,7 +966,7 @@ class _HomeAndOffersTabState extends State<_HomeAndOffersTab> {
         TextField(
           controller: _featuredIds,
           decoration: const InputDecoration(
-            labelText: 'Featured Product IDs on Home Page (comma-separated, e.g. ss-pillow-003, ss-zol-001)',
+            labelText: 'Featured Product IDs on Home Page (comma-separated, e.g. ss-sel-001, ss-zol-020)',
             border: OutlineInputBorder(),
           ),
         ),

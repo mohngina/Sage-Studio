@@ -56,7 +56,7 @@ class SiteContentState {
     this.location = ContentData.location,
     this.studioHours = ContentData.studioHours,
     this.infoCentreItems = ContentData.infoCentreItems,
-    this.featuredProductIds = const ['ss-pillow-003', 'ss-zol-001'],
+    this.featuredProductIds = const ['ss-sel-001', 'ss-zol-020'],
   });
 
   SiteContentState copyWith({
