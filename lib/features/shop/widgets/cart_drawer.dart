@@ -142,6 +142,15 @@ class CartDrawer extends StatelessWidget {
                                       Text(item.product.subtitle,
                                           style: AppTypography.bodySmall(color: DesignTokens.oliveAccent)),
                                       const SizedBox(height: 4),
+                                      if (item.product.hasDiscount) ...[
+                                        Text(
+                                          'Was ${formatKsh(item.product.originalPriceKsh!)} • Save ${formatKsh(item.lineSavings)} (${item.product.discountPercent!.toStringAsFixed(0)}% OFF)',
+                                          style: AppTypography.bodySmall(color: DesignTokens.textMuted).copyWith(
+                                            fontSize: 11,
+                                          ),
+                                        ),
+                                        const SizedBox(height: 2),
+                                      ],
                                       Text(
                                         'Unit: ${formatKsh(item.product.priceKsh)} • Line: ${formatKsh(item.lineTotal)}',
                                         style: AppTypography.bodySmall(color: DesignTokens.burntOrange)
@@ -175,6 +184,35 @@ class CartDrawer extends StatelessWidget {
                 ),
                 if (cart.items.isNotEmpty) ...[
                   const ThinRule(verticalMargin: DesignTokens.md),
+                  if (cart.totalSavings > 0) ...[
+                    Row(
+                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                      children: [
+                        Text('Original Total', style: AppTypography.bodySmall(color: DesignTokens.textMuted)),
+                        Text(
+                          formatKsh(cart.originalTotalPrice),
+                          style: AppTypography.bodySmall(color: DesignTokens.textMuted).copyWith(
+                            decoration: TextDecoration.lineThrough,
+                          ),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 4),
+                    Row(
+                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                      children: [
+                        Text('Offer Savings',
+                            style: AppTypography.bodySmall(color: DesignTokens.oliveAccent)
+                                .copyWith(fontWeight: FontWeight.bold)),
+                        Text(
+                          '- ${formatKsh(cart.totalSavings)}',
+                          style: AppTypography.bodySmall(color: DesignTokens.oliveAccent)
+                              .copyWith(fontWeight: FontWeight.bold),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 6),
+                  ],
                   Row(
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [

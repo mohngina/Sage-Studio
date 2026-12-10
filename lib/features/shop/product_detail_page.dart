@@ -7,6 +7,7 @@ import '../../core/widgets/thin_rule.dart';
 import '../../core/widgets/sage_button.dart';
 import '../../core/widgets/hover_image.dart';
 import '../../core/widgets/info_centre_modal.dart';
+import '../../models/portal_models.dart';
 import '../../models/product_model.dart';
 import '../../core/services/site_cms_service.dart';
 import 'cart_controller.dart';
@@ -209,6 +210,22 @@ class _ProductImageSection extends StatelessWidget {
                 ),
               ),
             ),
+            if (product.hasDiscount)
+              Positioned(
+                top: 16,
+                right: 16,
+                child: Container(
+                  padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+                  color: DesignTokens.burntOrange,
+                  child: Text(
+                    '${product.discountPercent!.toStringAsFixed(0)}% OFF',
+                    style: AppTypography.labelUppercase(color: Colors.white).copyWith(
+                      fontSize: 11,
+                      fontWeight: FontWeight.bold,
+                    ),
+                  ),
+                ),
+              ),
           ],
         ),
         if (otherProducts.isNotEmpty) ...[
@@ -321,8 +338,37 @@ class _ProductInfo extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text('PRICE', style: AppTypography.labelUppercase(color: DesignTokens.textMuted)),
+              Row(
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                children: [
+                  Text('PRICE', style: AppTypography.labelUppercase(color: DesignTokens.textMuted)),
+                  if (product.hasDiscount)
+                    Container(
+                      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+                      color: DesignTokens.burntOrange,
+                      child: Text(
+                        '${product.discountPercent!.toStringAsFixed(0)}% OFF',
+                        style: AppTypography.labelUppercase(color: Colors.white).copyWith(
+                          fontSize: 10,
+                          fontWeight: FontWeight.bold,
+                        ),
+                      ),
+                    ),
+                ],
+              ),
               const SizedBox(height: 6),
+              if (product.hasDiscount) ...[
+                Text(
+                  hasPillowOptions && product.originalCoverOnlyPriceKsh != null
+                      ? 'Original: ${formatKsh(product.originalPriceKsh!)} (Cover & Insert) | ${formatKsh(product.originalCoverOnlyPriceKsh!)} (Cover only)'
+                      : 'Original Price: ${formatKsh(product.originalPriceKsh!)}',
+                  style: AppTypography.bodySmall(color: DesignTokens.textMuted).copyWith(
+                    decoration: TextDecoration.lineThrough,
+                    fontSize: 13,
+                  ),
+                ),
+                const SizedBox(height: 2),
+              ],
               SizedBox(
                 width: double.infinity,
                 child: FittedBox(
@@ -337,6 +383,18 @@ class _ProductInfo extends StatelessWidget {
                   ),
                 ),
               ),
+              if (product.hasDiscount) ...[
+                const SizedBox(height: 4),
+                Text(
+                  hasPillowOptions
+                      ? 'You save ${formatKsh(selectedOption == 'Cover only' ? product.coverOnlySavingsKsh : product.savingsKsh)} on $selectedOption (${product.discountPercent!.toStringAsFixed(0)}% OFF)'
+                      : 'You save ${formatKsh(product.savingsKsh)} (${product.discountPercent!.toStringAsFixed(0)}% OFF)',
+                  style: AppTypography.bodySmall(color: DesignTokens.oliveAccent).copyWith(
+                    fontWeight: FontWeight.bold,
+                    fontSize: 13,
+                  ),
+                ),
+              ],
               const SizedBox(height: 4),
               SizedBox(
                 width: double.infinity,

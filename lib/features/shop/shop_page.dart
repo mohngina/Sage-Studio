@@ -8,6 +8,7 @@ import '../../core/widgets/hover_image.dart';
 import '../../core/widgets/info_centre_modal.dart';
 import '../../core/widgets/sage_button.dart';
 import '../../data/product_data.dart';
+import '../../models/portal_models.dart';
 import '../../models/product_model.dart';
 import 'cart_controller.dart';
 import 'product_detail_page.dart';
@@ -498,6 +499,15 @@ class _ClanCategoryCardState extends State<_ClanCategoryCard> {
     final pricesUsd = clan.products.map((p) => p.priceUsd).toList();
     final minPriceKsh = pricesKsh.isEmpty ? 0.0 : pricesKsh.reduce((a, b) => a < b ? a : b);
     final minPriceUsd = pricesUsd.isEmpty ? 0.0 : pricesUsd.reduce((a, b) => a < b ? a : b);
+    final maxDiscount = clan.products.fold<double>(
+      0.0,
+      (best, p) => (p.hasDiscount && p.discountPercent! > best) ? p.discountPercent! : best,
+    );
+    final discountedOriginals = clan.products
+        .where((p) => p.hasDiscount && p.originalPriceKsh != null)
+        .map((p) => p.originalPriceKsh!)
+        .toList();
+    final minOriginalKsh = discountedOriginals.isEmpty ? null : discountedOriginals.reduce((a, b) => a < b ? a : b);
     final modelCount = clan.products.length;
 
     final cardPadding = isCompactCard ? DesignTokens.lg : DesignTokens.xl;
@@ -581,14 +591,42 @@ class _ClanCategoryCardState extends State<_ClanCategoryCard> {
                         Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Text(
-                              'PRICING',
-                              style: AppTypography.labelUppercase(color: DesignTokens.textMuted).copyWith(fontSize: 9),
+                            Row(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                Text(
+                                  'PRICING',
+                                  style: AppTypography.labelUppercase(color: DesignTokens.textMuted).copyWith(fontSize: 9),
+                                ),
+                                if (maxDiscount > 0) ...[
+                                  const SizedBox(width: 6),
+                                  Container(
+                                    padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                                    color: DesignTokens.burntOrange,
+                                    child: Text(
+                                      clan.products.any((p) => p.hasDiscount && p.discountPercent != maxDiscount)
+                                          ? 'UP TO ${maxDiscount.toStringAsFixed(0)}% OFF'
+                                          : '${maxDiscount.toStringAsFixed(0)}% OFF',
+                                      style: AppTypography.labelUppercase(color: Colors.white).copyWith(fontSize: 9),
+                                    ),
+                                  ),
+                                ],
+                              ],
                             ),
                             const SizedBox(height: 2),
+                            if (minOriginalKsh != null && minOriginalKsh > minPriceKsh)
+                              Text(
+                                'Was ${formatKsh(minOriginalKsh)}',
+                                style: AppTypography.bodySmall(color: DesignTokens.textMuted).copyWith(
+                                  decoration: TextDecoration.lineThrough,
+                                  fontSize: 11,
+                                ),
+                              ),
                             Text(
-                              'From KSH ${minPriceKsh.toStringAsFixed(0)} (USD ${minPriceUsd.toStringAsFixed(0)})',
-                              style: AppTypography.cardTitle().copyWith(fontSize: isCompactCard ? 14 : 15),
+                              'From ${formatKsh(minPriceKsh)} (USD ${minPriceUsd.toStringAsFixed(0)})',
+                              style: AppTypography.cardTitle(
+                                color: maxDiscount > 0 ? DesignTokens.burntOrange : DesignTokens.textPrimary,
+                              ).copyWith(fontSize: isCompactCard ? 14 : 15),
                             ),
                           ],
                         ),
@@ -699,6 +737,22 @@ class _SofaModelCardState extends State<_SofaModelCard> {
                           ),
                         ),
                       ),
+                      if (p.hasDiscount)
+                        Positioned(
+                          top: 12,
+                          right: 12,
+                          child: Container(
+                            padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                            color: DesignTokens.burntOrange,
+                            child: Text(
+                              '${p.discountPercent!.toStringAsFixed(0)}% OFF',
+                              style: AppTypography.labelUppercase(color: Colors.white).copyWith(
+                                fontSize: 10,
+                                fontWeight: FontWeight.bold,
+                              ),
+                            ),
+                          ),
+                        ),
                       Positioned(
                         bottom: 12,
                         right: 12,
@@ -745,6 +799,23 @@ class _SofaModelCardState extends State<_SofaModelCard> {
                               child: Column(
                                 crossAxisAlignment: CrossAxisAlignment.end,
                                 children: [
+                                  if (p.hasDiscount) ...[
+                                    FittedBox(
+                                      fit: BoxFit.scaleDown,
+                                      alignment: Alignment.centerRight,
+                                      child: Text(
+                                        hasPillowOptions
+                                            ? 'Was ${formatKsh(_selectedOption == 'Cover only' ? (p.originalCoverOnlyPriceKsh ?? p.originalPriceKsh!) : p.originalPriceKsh!)}'
+                                            : 'Was ${formatKsh(p.originalPriceKsh!)}',
+                                        maxLines: 1,
+                                        textAlign: TextAlign.end,
+                                        style: AppTypography.bodySmall(color: DesignTokens.textMuted).copyWith(
+                                          decoration: TextDecoration.lineThrough,
+                                          fontSize: 11,
+                                        ),
+                                      ),
+                                    ),
+                                  ],
                                   FittedBox(
                                     fit: BoxFit.scaleDown,
                                     alignment: Alignment.centerRight,
@@ -759,24 +830,41 @@ class _SofaModelCardState extends State<_SofaModelCard> {
                                       ),
                                     ),
                                   ),
-                                  FittedBox(
-                                    fit: BoxFit.scaleDown,
-                                    alignment: Alignment.centerRight,
-                                    child: Text(
-                                      p.priceUsdLabel != null
-                                          ? (p.priceUsdLabel!.startsWith('Sale') ||
-                                                  p.priceUsdLabel!.startsWith('Discount')
-                                              ? p.priceUsdLabel!
-                                              : 'USD ${p.priceUsdLabel}')
-                                          : 'USD ${p.priceUsd.toStringAsFixed(0)}',
-                                      maxLines: 1,
-                                      textAlign: TextAlign.end,
-                                      style: AppTypography.bodySmall(color: DesignTokens.textMuted).copyWith(
-                                        fontWeight: FontWeight.w600,
-                                        fontSize: p.priceUsdLabel != null ? 10 : 12,
+                                  if (p.hasDiscount)
+                                    FittedBox(
+                                      fit: BoxFit.scaleDown,
+                                      alignment: Alignment.centerRight,
+                                      child: Text(
+                                        hasPillowOptions
+                                            ? 'Save ${formatKsh(_selectedOption == 'Cover only' ? p.coverOnlySavingsKsh : p.savingsKsh)} (${p.discountPercent!.toStringAsFixed(0)}% OFF)'
+                                            : 'Save ${formatKsh(p.savingsKsh)} (${p.discountPercent!.toStringAsFixed(0)}% OFF)',
+                                        maxLines: 1,
+                                        textAlign: TextAlign.end,
+                                        style: AppTypography.bodySmall(color: DesignTokens.oliveAccent).copyWith(
+                                          fontWeight: FontWeight.bold,
+                                          fontSize: 10,
+                                        ),
+                                      ),
+                                    )
+                                  else
+                                    FittedBox(
+                                      fit: BoxFit.scaleDown,
+                                      alignment: Alignment.centerRight,
+                                      child: Text(
+                                        p.priceUsdLabel != null
+                                            ? (p.priceUsdLabel!.startsWith('Sale') ||
+                                                    p.priceUsdLabel!.startsWith('Discount')
+                                                ? p.priceUsdLabel!
+                                                : 'USD ${p.priceUsdLabel}')
+                                            : 'USD ${p.priceUsd.toStringAsFixed(0)}',
+                                        maxLines: 1,
+                                        textAlign: TextAlign.end,
+                                        style: AppTypography.bodySmall(color: DesignTokens.textMuted).copyWith(
+                                          fontWeight: FontWeight.w600,
+                                          fontSize: p.priceUsdLabel != null ? 10 : 12,
+                                        ),
                                       ),
                                     ),
-                                  ),
                                 ],
                               ),
                             ),

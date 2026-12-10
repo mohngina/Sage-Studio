@@ -19,6 +19,8 @@ class CartItem {
   String get baseProductId => CatalogueLookup.parseLineId(product.id).productId;
   String get variant => CatalogueLookup.parseLineId(product.id).variant;
   double get lineTotal => product.price * quantity;
+  double get originalLineTotal => (product.originalPriceKsh ?? product.price) * quantity;
+  double get lineSavings => (originalLineTotal - lineTotal).clamp(0.0, double.infinity);
 }
 
 class CartController extends ChangeNotifier {
@@ -47,6 +49,8 @@ class CartController extends ChangeNotifier {
   bool contains(String productId) => _items.any((item) => item.product.id == productId);
 
   double get totalPrice => _items.fold(0.0, (sum, item) => sum + (item.product.price * item.quantity));
+  double get originalTotalPrice => _items.fold(0.0, (sum, item) => sum + item.originalLineTotal);
+  double get totalSavings => _items.fold(0.0, (sum, item) => sum + item.lineSavings);
 
   bool get _useRemote => AuthService.instance.isSignedIn && AuthService.instance.isConfigured;
 

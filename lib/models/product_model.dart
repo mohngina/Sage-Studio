@@ -4,9 +4,12 @@ class Product {
   final String title;
   final String subtitle;
   final double priceKsh;
+  final double? originalPriceKsh;
   final double? customPriceUsd;
   final double? coverOnlyPriceKsh;
+  final double? originalCoverOnlyPriceKsh;
   final double? coverOnlyPriceUsd;
+  final double? discountPercent;
   final String? priceKshLabel;
   final String? priceUsdLabel;
   final String mainImage;
@@ -34,9 +37,12 @@ class Product {
     required this.title,
     required this.subtitle,
     required this.priceKsh,
+    this.originalPriceKsh,
     this.customPriceUsd,
     this.coverOnlyPriceKsh,
+    this.originalCoverOnlyPriceKsh,
     this.coverOnlyPriceUsd,
+    this.discountPercent,
     this.priceKshLabel,
     this.priceUsdLabel,
     required this.mainImage,
@@ -61,11 +67,22 @@ class Product {
 
   double get price => priceKsh;
   double get priceUsd => customPriceUsd ?? (priceKsh / 130.0);
+  bool get hasDiscount =>
+      discountPercent != null &&
+      discountPercent! > 0 &&
+      originalPriceKsh != null &&
+      originalPriceKsh! > priceKsh;
+  double get savingsKsh => hasDiscount ? (originalPriceKsh! - priceKsh) : 0.0;
+  double get coverOnlySavingsKsh =>
+      (hasDiscount && originalCoverOnlyPriceKsh != null && coverOnlyPriceKsh != null)
+          ? (originalCoverOnlyPriceKsh! - coverOnlyPriceKsh!)
+          : 0.0;
 
   Product withPillowOption(String option) {
     if (coverOnlyPriceKsh == null) return this;
     final isCoverOnly = option == 'Cover only';
     final selectedKsh = isCoverOnly ? coverOnlyPriceKsh! : priceKsh;
+    final selectedOriginalKsh = isCoverOnly ? originalCoverOnlyPriceKsh : originalPriceKsh;
     final selectedUsd = isCoverOnly ? (coverOnlyPriceUsd ?? (coverOnlyPriceKsh! / 130.0).roundToDouble()) : priceUsd;
     return Product(
       id: '$id-${isCoverOnly ? "cover-only" : "cover-insert"}',
@@ -73,9 +90,12 @@ class Product {
       title: title,
       subtitle: '$subtitle ($option)',
       priceKsh: selectedKsh,
+      originalPriceKsh: selectedOriginalKsh,
       customPriceUsd: selectedUsd,
       coverOnlyPriceKsh: coverOnlyPriceKsh,
+      originalCoverOnlyPriceKsh: originalCoverOnlyPriceKsh,
       coverOnlyPriceUsd: coverOnlyPriceUsd,
+      discountPercent: discountPercent,
       mainImage: mainImage,
       hoverImage: hoverImage,
       category: category,
@@ -103,9 +123,12 @@ class Product {
     String? title,
     String? subtitle,
     double? priceKsh,
+    double? originalPriceKsh,
     double? customPriceUsd,
     double? coverOnlyPriceKsh,
+    double? originalCoverOnlyPriceKsh,
     double? coverOnlyPriceUsd,
+    double? discountPercent,
     String? priceKshLabel,
     String? priceUsdLabel,
     String? mainImage,
@@ -133,9 +156,12 @@ class Product {
         title: title ?? this.title,
         subtitle: subtitle ?? this.subtitle,
         priceKsh: priceKsh ?? this.priceKsh,
+        originalPriceKsh: originalPriceKsh ?? this.originalPriceKsh,
         customPriceUsd: customPriceUsd ?? this.customPriceUsd,
         coverOnlyPriceKsh: coverOnlyPriceKsh ?? this.coverOnlyPriceKsh,
+        originalCoverOnlyPriceKsh: originalCoverOnlyPriceKsh ?? this.originalCoverOnlyPriceKsh,
         coverOnlyPriceUsd: coverOnlyPriceUsd ?? this.coverOnlyPriceUsd,
+        discountPercent: discountPercent ?? this.discountPercent,
         priceKshLabel: priceKshLabel ?? this.priceKshLabel,
         priceUsdLabel: priceUsdLabel ?? this.priceUsdLabel,
         mainImage: mainImage ?? this.mainImage,
@@ -178,17 +204,40 @@ class Product {
     final materialsList = _toStringList(m['materials']);
     final detailsList = _toStringList(m['details']);
 
+    final remotePrice = _toDoubleOrNull(m['price_ksh']);
+    final remoteCoverOnly = _toDoubleOrNull(m['cover_only_price_ksh']);
+    final remoteDiscount = _toDoubleOrNull(m['discount_percent']);
+    final isStalePreOfferRemote = fallback != null &&
+        fallback.hasDiscount &&
+        remoteDiscount == null &&
+        remotePrice != null &&
+        (remotePrice - fallback.originalPriceKsh!).abs() < 1.0;
+
     return Product(
       id: (m['product_id'] ?? fallback?.id ?? '').toString(),
       code: (m['code'] ?? fallback?.code ?? '').toString(),
       title: (m['title'] ?? fallback?.title ?? '').toString(),
       subtitle: (m['subtitle'] ?? fallback?.subtitle ?? '').toString(),
-      priceKsh: _toDoubleOrNull(m['price_ksh']) ?? fallback?.priceKsh ?? 0,
-      customPriceUsd: _toDoubleOrNull(m['custom_price_usd']) ?? fallback?.customPriceUsd,
-      coverOnlyPriceKsh: _toDoubleOrNull(m['cover_only_price_ksh']) ?? fallback?.coverOnlyPriceKsh,
-      coverOnlyPriceUsd: _toDoubleOrNull(m['cover_only_price_usd']) ?? fallback?.coverOnlyPriceUsd,
-      priceKshLabel: (m['price_label'] as String?) ?? fallback?.priceKshLabel,
-      priceUsdLabel: (m['price_usd_label'] as String?) ?? fallback?.priceUsdLabel,
+      priceKsh: isStalePreOfferRemote ? fallback.priceKsh : (remotePrice ?? fallback?.priceKsh ?? 0),
+      originalPriceKsh: _toDoubleOrNull(m['original_price_ksh']) ?? fallback?.originalPriceKsh,
+      customPriceUsd: isStalePreOfferRemote
+          ? fallback.customPriceUsd
+          : (_toDoubleOrNull(m['custom_price_usd']) ?? fallback?.customPriceUsd),
+      coverOnlyPriceKsh: isStalePreOfferRemote
+          ? fallback.coverOnlyPriceKsh
+          : (remoteCoverOnly ?? fallback?.coverOnlyPriceKsh),
+      originalCoverOnlyPriceKsh:
+          _toDoubleOrNull(m['original_cover_only_price_ksh']) ?? fallback?.originalCoverOnlyPriceKsh,
+      coverOnlyPriceUsd: isStalePreOfferRemote
+          ? fallback.coverOnlyPriceUsd
+          : (_toDoubleOrNull(m['cover_only_price_usd']) ?? fallback?.coverOnlyPriceUsd),
+      discountPercent: remoteDiscount ?? fallback?.discountPercent,
+      priceKshLabel: isStalePreOfferRemote
+          ? fallback.priceKshLabel
+          : ((m['price_label'] as String?) ?? fallback?.priceKshLabel),
+      priceUsdLabel: isStalePreOfferRemote
+          ? fallback.priceUsdLabel
+          : ((m['price_usd_label'] as String?) ?? fallback?.priceUsdLabel),
       mainImage: resolvedMain,
       hoverImage: resolvedHover,
       category: (m['category']?.toString().trim().isNotEmpty ?? false)

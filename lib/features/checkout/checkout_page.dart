@@ -572,6 +572,8 @@ class _CheckoutPageState extends State<CheckoutPage> {
 
   Widget _buildSummary(CartController cart) {
     final subtotal = cart.totalPrice;
+    final originalSubtotal = cart.originalTotalPrice;
+    final totalSavings = cart.totalSavings;
     final fee = _settings.deliveryFeeKsh;
     final total = subtotal + (fee ?? 0);
 
@@ -610,19 +612,67 @@ class _CheckoutPageState extends State<CheckoutPage> {
                               style: AppTypography.bodyMedium(color: DesignTokens.textPrimary)
                                   .copyWith(fontWeight: FontWeight.w600)),
                           Text('${item.product.subtitle} • Qty ${item.quantity}', style: AppTypography.bodySmall()),
-                          Text('Unit: ${formatKsh(item.product.priceKsh)}', style: AppTypography.bodySmall()),
+                          if (item.product.hasDiscount) ...[
+                            Text(
+                              'Original: ${formatKsh(item.product.originalPriceKsh!)} • Save ${formatKsh(item.lineSavings)} (${item.product.discountPercent!.toStringAsFixed(0)}% OFF)',
+                              style: AppTypography.bodySmall(color: DesignTokens.oliveAccent).copyWith(fontSize: 11),
+                            ),
+                          ],
+                          Text('New Unit Price: ${formatKsh(item.product.priceKsh)}', style: AppTypography.bodySmall()),
                         ],
                       ),
                     ),
-                    Text(
-                      formatKsh(item.lineTotal),
-                      style: AppTypography.bodyMedium(color: DesignTokens.textPrimary)
-                          .copyWith(fontWeight: FontWeight.w600),
+                    Column(
+                      crossAxisAlignment: CrossAxisAlignment.end,
+                      children: [
+                        if (item.product.hasDiscount)
+                          Text(
+                            formatKsh(item.originalLineTotal),
+                            style: AppTypography.bodySmall(color: DesignTokens.textMuted).copyWith(
+                              decoration: TextDecoration.lineThrough,
+                              fontSize: 11,
+                            ),
+                          ),
+                        Text(
+                          formatKsh(item.lineTotal),
+                          style: AppTypography.bodyMedium(color: DesignTokens.textPrimary)
+                              .copyWith(fontWeight: FontWeight.w600),
+                        ),
+                      ],
                     ),
                   ],
                 ),
               )),
           const ThinRule(verticalMargin: DesignTokens.md),
+          if (totalSavings > 0) ...[
+            Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [
+                Text('Original Subtotal', style: AppTypography.bodySmall(color: DesignTokens.textMuted)),
+                Text(
+                  formatKsh(originalSubtotal),
+                  style: AppTypography.bodySmall(color: DesignTokens.textMuted).copyWith(
+                    decoration: TextDecoration.lineThrough,
+                  ),
+                ),
+              ],
+            ),
+            const SizedBox(height: DesignTokens.xs),
+            Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [
+                Text(
+                  'You Save (Offers)',
+                  style: AppTypography.bodyMedium(color: DesignTokens.oliveAccent).copyWith(fontWeight: FontWeight.bold),
+                ),
+                Text(
+                  '- ${formatKsh(totalSavings)}',
+                  style: AppTypography.bodyMedium(color: DesignTokens.oliveAccent).copyWith(fontWeight: FontWeight.bold),
+                ),
+              ],
+            ),
+            const SizedBox(height: DesignTokens.sm),
+          ],
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
